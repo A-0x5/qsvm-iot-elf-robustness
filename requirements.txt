@@ -1,0 +1,12 @@
+# Exact versions used for the pilot (Python 3.13). Other versions should give the same
+# conclusions, but floating-point details can differ; see REPRODUCE.md.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+joblib==1.6.0
+PyYAML==6.0.3
+autograd==1.9.1
+qiskit==2.6.2
+lief>=0.14
