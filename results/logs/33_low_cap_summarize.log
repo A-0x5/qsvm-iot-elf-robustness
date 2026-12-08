@@ -1,0 +1,25 @@
+caps present: [np.float64(0.005), np.float64(0.01), np.float64(0.02), np.float64(0.03), np.float64(0.05), np.float64(0.1), np.float64(0.25), np.float64(0.5)]
+experiments/33_low_cap_adaptive.py:103: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  g["success"] = g.success.fillna(False).astype(bool)
+--- censored coded 1.0  (main)
+  logreg|raw             y=-4.473  cap(mean)=0.0606  censored=0.000  floor@0.005=0.017  floor@0.05=0.749  wider±0.110  n=429
+  logreg|pca8            y=-2.601  cap(mean)=0.1860  censored=0.000  floor@0.005=0.000  floor@0.05=0.030  wider±0.294  n=423
+  svm_rbf|raw            y=-4.777  cap(mean)=0.0494  censored=0.000  floor@0.005=0.006  floor@0.05=0.767  wider±0.120  n=427
+  svm_rbf|pca8           y=-4.172  cap(mean)=0.0648  censored=0.000  floor@0.005=0.002  floor@0.05=0.690  wider±0.135  n=426
+  rf|raw                 y=-1.904  cap(mean)=0.3164  censored=0.009  floor@0.005=0.004  floor@0.05=0.041  wider±0.228  n=423
+  rf|pca8                y=-3.944  cap(mean)=0.0782  censored=0.000  floor@0.005=0.026  floor@0.05=0.420  wider±0.113  n=427
+  qsvm_fidelity|pca8     y=-4.119  cap(mean)=0.0665  censored=0.000  floor@0.005=0.000  floor@0.05=0.675  wider±0.139  n=426
+  qsvm_projected|pca8    y=-4.160  cap(mean)=0.0641  censored=0.000  floor@0.005=0.000  floor@0.05=0.728  wider±0.101  n=426
+  qsvm_fidelity|pca8     - svm_rbf|pca8: +0.050 oct  wider±0.099  [-0.041,+0.125]  pairs=461  -> indistinguishable
+  qsvm_projected|pca8    - svm_rbf|pca8: +0.010 oct  wider±0.159  [-0.104,+0.131]  pairs=461  -> indistinguishable
+experiments/33_low_cap_adaptive.py:103: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  g["success"] = g.success.fillna(False).astype(bool)
+--- censored coded 2.0  (sensitivity)
+  logreg|raw             y=-4.473  cap(mean)=0.0606  censored=0.000  floor@0.005=0.017  floor@0.05=0.749  wider±0.112  n=429
+  logreg|pca8            y=-2.601  cap(mean)=0.1860  censored=0.000  floor@0.005=0.000  floor@0.05=0.030  wider±0.294  n=423
+  svm_rbf|raw            y=-4.777  cap(mean)=0.0494  censored=0.000  floor@0.005=0.006  floor@0.05=0.767  wider±0.121  n=427
+  svm_rbf|pca8           y=-4.172  cap(mean)=0.0648  censored=0.000  floor@0.005=0.002  floor@0.05=0.690  wider±0.135  n=426
+  rf|raw                 y=-1.895  cap(mean)=0.3251  censored=0.009  floor@0.005=0.004  floor@0.05=0.041  wider±0.234  n=423
+  rf|pca8                y=-3.944  cap(mean)=0.0782  censored=0.000  floor@0.005=0.026  floor@0.05=0.420  wider±0.115  n=427
+  qsvm_fidelity|pca8     y=-4.119  cap(mean)=0.0665  censored=0.000  floor@0.005=0.000  floor@0.05=0.675  wider±0.139  n=426
+  qsvm_projected|pca8    y=-4.160  cap(mean)=0.0641  censored=0.000  floor@0.005=0.000  floor@0.05=0.728  wider±0.101  n=426

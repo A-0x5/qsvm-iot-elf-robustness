@@ -1,0 +1,33 @@
+                attack  budget  n_total  n_ok  n_inapplicable  n_verify_fail  median_size_ratio
+  overlay_benign_bytes    0.05     2228  2155              73              0           1.050000
+  overlay_benign_bytes    0.10     2228  2155              73              0           1.100000
+  overlay_benign_bytes    0.25     2228  2155              73              0           1.250000
+  overlay_benign_bytes    0.50     2228  2155              73              0           1.500000
+  overlay_benign_bytes    1.00     2228  2155              73              0           2.000000
+  overlay_benign_bytes    2.00     2228  2155              73              0           3.000000
+overlay_benign_strings    0.05     2228  2155              73              0           1.050000
+overlay_benign_strings    0.10     2228  2155              73              0           1.100000
+overlay_benign_strings    0.25     2228  2155              73              0           1.250000
+overlay_benign_strings    0.50     2228  2155              73              0           1.500000
+overlay_benign_strings    1.00     2228  2155              73              0           2.000000
+overlay_benign_strings    2.00     2228  2155              73              0           3.000000
+        overlay_random    0.05     2228  2155              73              0           1.050000
+        overlay_random    0.10     2228  2155              73              0           1.100000
+        overlay_random    0.25     2228  2155              73              0           1.250000
+        overlay_random    0.50     2228  2155              73              0           1.500000
+        overlay_random    1.00     2228  2155              73              0           2.000000
+        overlay_random    2.00     2228  2155              73              0           3.000000
+        section_inject    0.05     2228  2100             128              0           1.056753
+        section_inject    0.10     2228  2100             128              0           1.106754
+        section_inject    0.25     2228  2100             128              0           1.256742
+        section_inject    0.50     2228  2100             128              0           1.506740
+        section_inject    1.00     2228  2100             128              0           2.006764
+        section_inject    2.00     2228  2100             128              0           3.006753
+
+reasons (inapplicable / verify_fail):
+status        reason                
+inapplicable  bad_section_table          318
+              no_usable_section_name      12
+              segment_beyond_eof        1752
+
+rows=53472 accepted=51390 features=(51390, 549)

@@ -1,0 +1,25 @@
+donors=300 (53.5 MB), donor strings=211018
+shard 1/23 done in 22s  {'ok': 2250, 'inapplicable': 150}
+shard 2/23 done in 20s  {'ok': 2328, 'inapplicable': 72}
+shard 3/23 done in 28s  {'ok': 2292, 'inapplicable': 108}
+shard 4/23 done in 31s  {'ok': 2364, 'inapplicable': 36}
+shard 5/23 done in 34s  {'ok': 2394, 'inapplicable': 6}
+shard 6/23 done in 27s  {'ok': 2364, 'inapplicable': 36}
+shard 7/23 done in 19s  {'ok': 2274, 'inapplicable': 126}
+shard 8/23 done in 29s  {'ok': 2346, 'inapplicable': 54}
+shard 9/23 done in 17s  {'ok': 2298, 'inapplicable': 102}
+shard 10/23 done in 28s  {'ok': 2280, 'inapplicable': 120}
+shard 11/23 done in 35s  {'ok': 2346, 'inapplicable': 54}
+shard 12/23 done in 28s  {'ok': 2262, 'inapplicable': 138}
+shard 13/23 done in 23s  {'ok': 2274, 'inapplicable': 126}
+shard 14/23 done in 20s  {'ok': 2250, 'inapplicable': 150}
+shard 15/23 done in 21s  {'ok': 2292, 'inapplicable': 108}
+shard 16/23 done in 24s  {'ok': 2340, 'inapplicable': 60}
+shard 17/23 done in 31s  {'ok': 2388, 'inapplicable': 12}
+shard 18/23 done in 19s  {'ok': 2310, 'inapplicable': 90}
+shard 19/23 done in 28s  {'ok': 2238, 'inapplicable': 162}
+shard 20/23 done in 70s  {'ok': 2316, 'inapplicable': 84}
+shard 21/23 done in 24s  {'ok': 2244, 'inapplicable': 156}
+shard 22/23 done in 15s  {'ok': 2316, 'inapplicable': 84}
+shard 23/23 done in 5s  {'ok': 624, 'inapplicable': 48}
+ALL SHARDS DONE

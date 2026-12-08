@@ -1,0 +1,1 @@
+files 5395; without PT_LOAD 0; with a PT_LOAD range beyond the end of the file 75 (malware 73); files with several PT_LOAD headers 5395; merged ranges differ from headers in 1171

@@ -1,0 +1,10 @@
+part,model_or_group,target,accuracy,balanced_accuracy
+A_trivial,majority_class,malware,0.5870,0.5000
+A_trivial,rule_EXEC_is_malware,malware,0.9509,0.9451
+B_predict_linkage,byte_hist,linkage,,0.9839
+B_predict_linkage,byte_entropy,linkage,,0.9784
+B_predict_linkage,global,linkage,,0.9379
+B_predict_linkage,section,linkage,,0.9798
+B_predict_linkage,strings,linkage,,0.9665
+B_predict_linkage,ALL,linkage,,0.9850
+C_within_DYN,ALL,malware,,0.8300

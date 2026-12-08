@@ -94,13 +94,6 @@ Full tables: `results/tables/main_summary.csv`, `robustness_*.csv`, `vqc_*.csv`.
 Malware was handled only in an isolated environment and never executed. Only SHA-256 hashes were
 sent to VirusTotal. Use this code for research on detector robustness and defences only.
 
-## Citation
-
-If you use this material, cite the proposal:
-
-> A. Ali, *Robustness of Quantum-Kernel Classifiers Against Loader-Preserving Append-Only Attacks
-> on ARM-32 IoT ELF Malware*, Research Proposal, MSc in Cybersecurity, Al-Baha University, 2026.
-
 ## Licence
 
 Code: MIT (see `LICENSE`). Result tables: CC BY 4.0.

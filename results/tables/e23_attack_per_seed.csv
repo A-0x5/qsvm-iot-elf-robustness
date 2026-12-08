@@ -1,0 +1,10 @@
+model,seed,changed,n_files,asr_stored_on_common,asr_equal_budget_on_common,diff
+qsvm_projected|pca8,42,True,397,0.97229,0.98489,0.01259
+qsvm_projected|pca8,123,False,410,0.99024,0.99024,0.00000
+qsvm_projected|pca8,2025,True,405,0.96296,0.97531,0.01235
+svm_rbf|pca8,42,False,406,0.95567,0.95567,0.00000
+svm_rbf|pca8,123,False,410,0.97317,0.97317,0.00000
+svm_rbf|pca8,2025,False,410,0.98293,0.98293,0.00000
+rf|raw,42,True,399,0.16792,0.12281,-0.04511
+rf|raw,123,True,406,0.14039,0.06158,-0.07882
+rf|raw,2025,True,406,0.12808,0.06158,-0.06650

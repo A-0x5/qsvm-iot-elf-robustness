@@ -1,0 +1,51 @@
+  pairs 500/2210 (7s)
+  pairs 1000/2210 (19s)
+  pairs 1500/2210 (23s)
+  pairs 2000/2210 (35s)
+built 2083 pairs in 38s; changed 2081
+[seed 42] test malware with section_inject pair available: 410
+  logreg         raw   detected-clean=398 flips=0
+  logreg         pca8  detected-clean=386 flips=0
+  svm_rbf        raw   detected-clean=397 flips=0
+  svm_rbf        pca8  detected-clean=389 flips=0
+  rf             raw   detected-clean=393 flips=0
+  rf             pca8  detected-clean=388 flips=0
+  qsvm_fidelity  pca8  detected-clean=388 flips=0
+  qsvm_projected pca8  detected-clean=395 flips=0
+[seed 123] test malware with section_inject pair available: 420
+  logreg         raw   detected-clean=408 flips=0
+  logreg         pca8  detected-clean=396 flips=0
+  svm_rbf        raw   detected-clean=407 flips=0
+  svm_rbf        pca8  detected-clean=404 flips=0
+  rf             raw   detected-clean=401 flips=0
+  rf             pca8  detected-clean=402 flips=0
+  qsvm_fidelity  pca8  detected-clean=408 flips=0
+  qsvm_projected pca8  detected-clean=409 flips=0
+[seed 2025] test malware with section_inject pair available: 412
+  logreg         raw   detected-clean=406 flips=0
+  logreg         pca8  detected-clean=390 flips=0
+  svm_rbf        raw   detected-clean=404 flips=0
+  svm_rbf        pca8  detected-clean=387 flips=0
+  rf             raw   detected-clean=398 flips=0
+  rf             pca8  detected-clean=393 flips=0
+  qsvm_fidelity  pca8  detected-clean=395 flips=0
+  qsvm_projected pca8  detected-clean=395 flips=0
+[seed 7] test malware with section_inject pair available: 412
+  logreg         raw   detected-clean=403 flips=0
+  logreg         pca8  detected-clean=390 flips=0
+  svm_rbf        raw   detected-clean=402 flips=0
+  svm_rbf        pca8  detected-clean=398 flips=0
+  rf             raw   detected-clean=397 flips=0
+  rf             pca8  detected-clean=396 flips=0
+  qsvm_fidelity  pca8  detected-clean=397 flips=0
+  qsvm_projected pca8  detected-clean=397 flips=1
+[seed 999] test malware with section_inject pair available: 421
+  logreg         raw   detected-clean=415 flips=0
+  logreg         pca8  detected-clean=401 flips=0
+  svm_rbf        raw   detected-clean=414 flips=0
+  svm_rbf        pca8  detected-clean=408 flips=0
+  rf             raw   detected-clean=412 flips=0
+  rf             pca8  detected-clean=412 flips=0
+  qsvm_fidelity  pca8  detected-clean=412 flips=0
+  qsvm_projected pca8  detected-clean=408 flips=0
+TOTAL flips across 40 (model,seed) cells: 1

@@ -1,0 +1,5 @@
+coding,contrast,diff_octaves,unique_est,lo_wider,hi_wider,half_wider,t_half,half_unique,half_cluster,n_pairs,n_files,verdict
+main,qsvm_fidelity|pca8 - svm_rbf|pca8,0.06914,0.05961,-0.02148,0.15976,0.09062,0.09062,0.02451,0.06128,2047,1410,indistinguishable
+main,qsvm_projected|pca8 - svm_rbf|pca8,0.00052,0.00169,-0.13657,0.13761,0.13709,0.13709,0.02694,0.08921,2048,1409,indistinguishable
+sensitivity,qsvm_fidelity|pca8 - svm_rbf|pca8,0.06914,0.05961,-0.02148,0.15976,0.09062,0.09062,0.02441,0.06120,2047,1410,indistinguishable
+sensitivity,qsvm_projected|pca8 - svm_rbf|pca8,0.00052,0.00169,-0.13657,0.13761,0.13709,0.13709,0.02690,0.08896,2048,1409,indistinguishable

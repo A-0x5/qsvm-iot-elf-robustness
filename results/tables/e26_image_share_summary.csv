@@ -1,0 +1,4 @@
+group,n,median,mean,share_with_bytes_outside
+all,5395,0.835163,0.758658,0.982762
+benign,3167,0.844392,0.708040,0.999368
+malware,2228,0.804789,0.830608,0.959156

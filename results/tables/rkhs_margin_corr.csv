@@ -1,0 +1,7 @@
+setting,model,spearman_margin_vs_cap_needed,p,n
+dyn,qsvm_fidelity|pca8,0.001767,0.9817,171
+dyn,qsvm_projected|pca8,0.3864,1.942e-07,170
+dyn,svm_rbf|pca8,0.156,0.04105,172
+full,qsvm_fidelity|pca8,-0.1232,2.119e-08,2056
+full,qsvm_projected|pca8,-0.04246,0.05417,2057
+full,svm_rbf|pca8,-0.1346,8.188e-10,2064

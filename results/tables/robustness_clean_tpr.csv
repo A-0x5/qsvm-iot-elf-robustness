@@ -1,0 +1,17 @@
+setting,mid,tpr_clean_mean,tpr_clean_ci95,n_seeds
+dyn,logreg|pca8,0.8000,0.0142,5
+dyn,logreg|raw,0.8974,0.0390,5
+dyn,qsvm_fidelity|pca8,0.8821,0.0944,5
+dyn,qsvm_projected|pca8,0.8718,0.0872,5
+dyn,rf|pca8,0.6564,0.0971,5
+dyn,rf|raw,0.6923,0.1212,5
+dyn,svm_rbf|pca8,0.8821,0.0917,5
+dyn,svm_rbf|raw,0.8205,0.0780,5
+full,logreg|pca8,0.9560,0.0098,5
+full,logreg|raw,0.9762,0.0119,5
+full,qsvm_fidelity|pca8,0.9636,0.0156,5
+full,qsvm_projected|pca8,0.9640,0.0122,5
+full,rf|pca8,0.9510,0.0158,5
+full,rf|raw,0.9587,0.0146,5
+full,svm_rbf|pca8,0.9672,0.0092,5
+full,svm_rbf|raw,0.9654,0.0119,5

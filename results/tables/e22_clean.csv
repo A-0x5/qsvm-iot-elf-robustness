@@ -1,0 +1,5 @@
+metric,product_mean,fidelity_mean,diff_mean,t_half,n_splits,within_001
+balanced_accuracy,0.96149,0.96713,-0.00563,0.00329,5,True
+roc_auc,0.98641,0.98802,-0.00162,0.00257,5,True
+pr_auc,0.97977,0.98472,-0.00495,0.00690,5,False
+mcc,0.91995,0.93371,-0.01376,0.00611,5,False

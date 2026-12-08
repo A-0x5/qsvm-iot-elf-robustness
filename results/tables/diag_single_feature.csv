@@ -1,0 +1,5 @@
+setting,attribute,bal_acc_mean,bal_acc_ci95
+dyn,file_entropy,0.7727,0.0582
+dyn,file_size,0.7837,0.0516
+full,file_entropy,0.8732,0.0092
+full,file_size,0.6317,0.0386

@@ -1,0 +1,141 @@
+[seed 42 round 1] attacked 400 training malware x 4 models in 58s
+[seed 42 round 1] trained qsvm_fidelity|pca8 on 5111 samples (2178 malware) in 1s
+[seed 42 round 1] trained qsvm_projected|pca8 on 5111 samples (2178 malware) in 2s
+[seed 42 round 1] trained svm_rbf|pca8 on 5112 samples (2179 malware) in 0s
+[seed 42 round 1] trained rf|raw on 5116 samples (2183 malware) in 13s
+[seed 42 round 1] done in 84s
+[seed 42 round 2] attacked 400 training malware x 4 models in 259s
+[seed 42 round 2] trained qsvm_fidelity|pca8 on 5910 samples (2577 malware) in 2s
+[seed 42 round 2] trained qsvm_projected|pca8 on 5908 samples (2575 malware) in 2s
+[seed 42 round 2] trained svm_rbf|pca8 on 5910 samples (2577 malware) in 0s
+[seed 42 round 2] trained rf|raw on 5916 samples (2583 malware) in 17s
+[seed 42 round 2] done in 290s
+  seed 42 chunk 1/15 42s  ES ASR {'qsvm_fidelity|pca8': 0.12, 'qsvm_projected|pca8': 0.08, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.1}
+  seed 42 chunk 2/15 53s  ES ASR {'qsvm_fidelity|pca8': 0.14, 'qsvm_projected|pca8': 0.08, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.18}
+  seed 42 chunk 3/15 27s  ES ASR {'qsvm_fidelity|pca8': 0.28, 'qsvm_projected|pca8': 0.06, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.17}
+  seed 42 chunk 4/15 22s  ES ASR {'qsvm_fidelity|pca8': 0.2, 'qsvm_projected|pca8': 0.1, 'rf|raw': 0.05, 'svm_rbf|pca8': 0.1}
+  seed 42 chunk 5/15 56s  ES ASR {'qsvm_fidelity|pca8': 0.18, 'qsvm_projected|pca8': 0.1, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.15}
+  seed 42 chunk 6/15 25s  ES ASR {'qsvm_fidelity|pca8': 0.3, 'qsvm_projected|pca8': 0.25, 'rf|raw': 0.1, 'svm_rbf|pca8': 0.2}
+  seed 42 chunk 7/15 23s  ES ASR {'qsvm_fidelity|pca8': 0.08, 'qsvm_projected|pca8': 0.1, 'rf|raw': 0.1, 'svm_rbf|pca8': 0.18}
+  seed 42 chunk 8/15 32s  ES ASR {'qsvm_fidelity|pca8': 0.15, 'qsvm_projected|pca8': 0.08, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.08}
+  seed 42 chunk 9/15 17s  ES ASR {'qsvm_fidelity|pca8': 0.19, 'qsvm_projected|pca8': 0.22, 'rf|raw': 0.08, 'svm_rbf|pca8': 0.17}
+  seed 42 chunk 10/15 40s  ES ASR {'qsvm_fidelity|pca8': 0.12, 'qsvm_projected|pca8': 0.02, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.1}
+  seed 42 chunk 11/15 30s  ES ASR {'qsvm_fidelity|pca8': 0.15, 'qsvm_projected|pca8': 0.1, 'rf|raw': 0.08, 'svm_rbf|pca8': 0.15}
+  seed 42 chunk 12/15 28s  ES ASR {'qsvm_fidelity|pca8': 0.03, 'qsvm_projected|pca8': 0.06, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.06}
+  seed 42 chunk 13/15 82s  ES ASR {'qsvm_fidelity|pca8': 0.19, 'qsvm_projected|pca8': 0.19, 'rf|raw': 0.06, 'svm_rbf|pca8': 0.14}
+  seed 42 chunk 14/15 31s  ES ASR {'qsvm_fidelity|pca8': 0.15, 'qsvm_projected|pca8': 0.08, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.12}
+  seed 42 chunk 15/15 23s  ES ASR {'qsvm_fidelity|pca8': 0.18, 'qsvm_projected|pca8': 0.17, 'rf|raw': 0.05, 'svm_rbf|pca8': 0.2}
+[seed 123 round 1] attacked 400 training malware x 4 models in 54s
+[seed 123 round 1] trained qsvm_fidelity|pca8 on 5115 samples (2182 malware) in 1s
+[seed 123 round 1] trained qsvm_projected|pca8 on 5113 samples (2180 malware) in 1s
+[seed 123 round 1] trained svm_rbf|pca8 on 5112 samples (2179 malware) in 0s
+[seed 123 round 1] trained rf|raw on 5116 samples (2183 malware) in 13s
+[seed 123 round 1] done in 80s
+[seed 123 round 2] attacked 400 training malware x 4 models in 233s
+[seed 123 round 2] trained qsvm_fidelity|pca8 on 5909 samples (2576 malware) in 2s
+[seed 123 round 2] trained qsvm_projected|pca8 on 5906 samples (2573 malware) in 2s
+[seed 123 round 2] trained svm_rbf|pca8 on 5903 samples (2570 malware) in 0s
+[seed 123 round 2] trained rf|raw on 5916 samples (2583 malware) in 16s
+[seed 123 round 2] done in 261s
+  seed 123 chunk 1/15 23s  ES ASR {'qsvm_fidelity|pca8': 0.14, 'qsvm_projected|pca8': 0.19, 'rf|raw': 0.08, 'svm_rbf|pca8': 0.31}
+  seed 123 chunk 2/15 22s  ES ASR {'qsvm_fidelity|pca8': 0.28, 'qsvm_projected|pca8': 0.19, 'rf|raw': 0.2, 'svm_rbf|pca8': 0.14}
+  seed 123 chunk 3/15 44s  ES ASR {'qsvm_fidelity|pca8': 0.15, 'qsvm_projected|pca8': 0.2, 'rf|raw': 0.1, 'svm_rbf|pca8': 0.22}
+  seed 123 chunk 4/15 19s  ES ASR {'qsvm_fidelity|pca8': 0.28, 'qsvm_projected|pca8': 0.14, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.11}
+  seed 123 chunk 5/15 24s  ES ASR {'qsvm_fidelity|pca8': 0.17, 'qsvm_projected|pca8': 0.14, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.08}
+  seed 123 chunk 6/15 24s  ES ASR {'qsvm_fidelity|pca8': 0.25, 'qsvm_projected|pca8': 0.18, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.12}
+  seed 123 chunk 7/15 20s  ES ASR {'qsvm_fidelity|pca8': 0.28, 'qsvm_projected|pca8': 0.18, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.18}
+  seed 123 chunk 8/15 26s  ES ASR {'qsvm_fidelity|pca8': 0.17, 'qsvm_projected|pca8': 0.19, 'rf|raw': 0.03, 'svm_rbf|pca8': 0.14}
+  seed 123 chunk 9/15 27s  ES ASR {'qsvm_fidelity|pca8': 0.08, 'qsvm_projected|pca8': 0.02, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.1}
+  seed 123 chunk 10/15 21s  ES ASR {'qsvm_fidelity|pca8': 0.22, 'qsvm_projected|pca8': 0.3, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.18}
+  seed 123 chunk 11/15 22s  ES ASR {'qsvm_fidelity|pca8': 0.18, 'qsvm_projected|pca8': 0.05, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.15}
+  seed 123 chunk 12/15 29s  ES ASR {'qsvm_fidelity|pca8': 0.15, 'qsvm_projected|pca8': 0.05, 'rf|raw': 0.1, 'svm_rbf|pca8': 0.08}
+  seed 123 chunk 13/15 22s  ES ASR {'qsvm_fidelity|pca8': 0.1, 'qsvm_projected|pca8': 0.1, 'rf|raw': 0.02, 'svm_rbf|pca8': 0.15}
+  seed 123 chunk 14/15 23s  ES ASR {'qsvm_fidelity|pca8': 0.08, 'qsvm_projected|pca8': 0.12, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.1}
+  seed 123 chunk 15/15 17s  ES ASR {'qsvm_fidelity|pca8': 0.25, 'qsvm_projected|pca8': 0.25, 'rf|raw': 0.03, 'svm_rbf|pca8': 0.31}
+[seed 2025 round 1] attacked 400 training malware x 4 models in 56s
+[seed 2025 round 1] trained qsvm_fidelity|pca8 on 5110 samples (2177 malware) in 2s
+[seed 2025 round 1] trained qsvm_projected|pca8 on 5104 samples (2171 malware) in 2s
+[seed 2025 round 1] trained svm_rbf|pca8 on 5109 samples (2176 malware) in 0s
+[seed 2025 round 1] trained rf|raw on 5116 samples (2183 malware) in 13s
+[seed 2025 round 1] done in 83s
+[seed 2025 round 2] attacked 400 training malware x 4 models in 244s
+[seed 2025 round 2] trained qsvm_fidelity|pca8 on 5909 samples (2576 malware) in 2s
+[seed 2025 round 2] trained qsvm_projected|pca8 on 5901 samples (2568 malware) in 2s
+[seed 2025 round 2] trained svm_rbf|pca8 on 5907 samples (2574 malware) in 0s
+[seed 2025 round 2] trained rf|raw on 5916 samples (2583 malware) in 17s
+[seed 2025 round 2] done in 273s
+  seed 2025 chunk 1/15 30s  ES ASR {'qsvm_fidelity|pca8': 0.2, 'qsvm_projected|pca8': 0.12, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.18}
+  seed 2025 chunk 2/15 32s  ES ASR {'qsvm_fidelity|pca8': 0.15, 'qsvm_projected|pca8': 0.08, 'rf|raw': 0.05, 'svm_rbf|pca8': 0.2}
+  seed 2025 chunk 3/15 30s  ES ASR {'qsvm_fidelity|pca8': 0.08, 'qsvm_projected|pca8': 0.1, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.08}
+  seed 2025 chunk 4/15 23s  ES ASR {'qsvm_fidelity|pca8': 0.3, 'qsvm_projected|pca8': 0.18, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.25}
+  seed 2025 chunk 5/15 20s  ES ASR {'qsvm_fidelity|pca8': 0.17, 'qsvm_projected|pca8': 0.08, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.11}
+  seed 2025 chunk 6/15 25s  ES ASR {'qsvm_fidelity|pca8': 0.2, 'qsvm_projected|pca8': 0.05, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.08}
+  seed 2025 chunk 7/15 20s  ES ASR {'qsvm_fidelity|pca8': 0.1, 'qsvm_projected|pca8': 0.1, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.12}
+  seed 2025 chunk 8/15 18s  ES ASR {'qsvm_fidelity|pca8': 0.28, 'qsvm_projected|pca8': 0.15, 'rf|raw': 0.08, 'svm_rbf|pca8': 0.25}
+  seed 2025 chunk 9/15 27s  ES ASR {'qsvm_fidelity|pca8': 0.22, 'qsvm_projected|pca8': 0.1, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.1}
+  seed 2025 chunk 10/15 24s  ES ASR {'qsvm_fidelity|pca8': 0.11, 'qsvm_projected|pca8': 0.15, 'rf|raw': 0.06, 'svm_rbf|pca8': 0.08}
+  seed 2025 chunk 11/15 24s  ES ASR {'qsvm_fidelity|pca8': 0.35, 'qsvm_projected|pca8': 0.18, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.2}
+  seed 2025 chunk 12/15 67s  ES ASR {'qsvm_fidelity|pca8': 0.08, 'qsvm_projected|pca8': 0.15, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.1}
+  seed 2025 chunk 13/15 32s  ES ASR {'qsvm_fidelity|pca8': 0.11, 'qsvm_projected|pca8': 0.11, 'rf|raw': 0.08, 'svm_rbf|pca8': 0.14}
+  seed 2025 chunk 14/15 22s  ES ASR {'qsvm_fidelity|pca8': 0.22, 'qsvm_projected|pca8': 0.08, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.14}
+  seed 2025 chunk 15/15 23s  ES ASR {'qsvm_fidelity|pca8': 0.25, 'qsvm_projected|pca8': 0.05, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.12}
+[seed 7 round 1] attacked 400 training malware x 4 models in 56s
+[seed 7 round 1] trained qsvm_fidelity|pca8 on 5113 samples (2180 malware) in 1s
+[seed 7 round 1] trained qsvm_projected|pca8 on 5112 samples (2179 malware) in 1s
+[seed 7 round 1] trained svm_rbf|pca8 on 5103 samples (2170 malware) in 1s
+[seed 7 round 1] trained rf|raw on 5116 samples (2183 malware) in 13s
+[seed 7 round 1] done in 83s
+[seed 7 round 2] attacked 400 training malware x 4 models in 233s
+[seed 7 round 2] trained qsvm_fidelity|pca8 on 5912 samples (2579 malware) in 2s
+[seed 7 round 2] trained qsvm_projected|pca8 on 5911 samples (2578 malware) in 2s
+[seed 7 round 2] trained svm_rbf|pca8 on 5897 samples (2564 malware) in 2s
+[seed 7 round 2] trained rf|raw on 5916 samples (2583 malware) in 16s
+[seed 7 round 2] done in 263s
+  seed 7 chunk 1/15 25s  ES ASR {'qsvm_fidelity|pca8': 0.12, 'qsvm_projected|pca8': 0.18, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.08}
+  seed 7 chunk 2/15 26s  ES ASR {'qsvm_fidelity|pca8': 0.28, 'qsvm_projected|pca8': 0.25, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.08}
+  seed 7 chunk 3/15 26s  ES ASR {'qsvm_fidelity|pca8': 0.25, 'qsvm_projected|pca8': 0.09, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.06}
+  seed 7 chunk 4/15 27s  ES ASR {'qsvm_fidelity|pca8': 0.17, 'qsvm_projected|pca8': 0.11, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.19}
+  seed 7 chunk 5/15 18s  ES ASR {'qsvm_fidelity|pca8': 0.25, 'qsvm_projected|pca8': 0.22, 'rf|raw': 0.05, 'svm_rbf|pca8': 0.15}
+  seed 7 chunk 6/15 28s  ES ASR {'qsvm_fidelity|pca8': 0.28, 'qsvm_projected|pca8': 0.22, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.18}
+  seed 7 chunk 7/15 18s  ES ASR {'qsvm_fidelity|pca8': 0.32, 'qsvm_projected|pca8': 0.32, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.22}
+  seed 7 chunk 8/15 17s  ES ASR {'qsvm_fidelity|pca8': 0.22, 'qsvm_projected|pca8': 0.2, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.25}
+  seed 7 chunk 9/15 24s  ES ASR {'qsvm_fidelity|pca8': 0.1, 'qsvm_projected|pca8': 0.1, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.1}
+  seed 7 chunk 10/15 20s  ES ASR {'qsvm_fidelity|pca8': 0.17, 'qsvm_projected|pca8': 0.08, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.11}
+  seed 7 chunk 11/15 35s  ES ASR {'qsvm_fidelity|pca8': 0.12, 'qsvm_projected|pca8': 0.08, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.02}
+  seed 7 chunk 12/15 22s  ES ASR {'qsvm_fidelity|pca8': 0.3, 'qsvm_projected|pca8': 0.22, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.28}
+  seed 7 chunk 13/15 18s  ES ASR {'qsvm_fidelity|pca8': 0.28, 'qsvm_projected|pca8': 0.31, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.28}
+  seed 7 chunk 14/15 19s  ES ASR {'qsvm_fidelity|pca8': 0.22, 'qsvm_projected|pca8': 0.18, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.03}
+  seed 7 chunk 15/15 23s  ES ASR {'qsvm_fidelity|pca8': 0.12, 'qsvm_projected|pca8': 0.12, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.1}
+[seed 999 round 1] attacked 400 training malware x 4 models in 52s
+[seed 999 round 1] trained qsvm_fidelity|pca8 on 5115 samples (2182 malware) in 1s
+[seed 999 round 1] trained qsvm_projected|pca8 on 5112 samples (2179 malware) in 1s
+[seed 999 round 1] trained svm_rbf|pca8 on 5115 samples (2182 malware) in 0s
+[seed 999 round 1] trained rf|raw on 5116 samples (2183 malware) in 15s
+[seed 999 round 1] done in 79s
+[seed 999 round 2] attacked 400 training malware x 4 models in 208s
+[seed 999 round 2] trained qsvm_fidelity|pca8 on 5912 samples (2579 malware) in 2s
+[seed 999 round 2] trained qsvm_projected|pca8 on 5905 samples (2572 malware) in 2s
+[seed 999 round 2] trained svm_rbf|pca8 on 5914 samples (2581 malware) in 0s
+[seed 999 round 2] trained rf|raw on 5916 samples (2583 malware) in 16s
+[seed 999 round 2] done in 235s
+  seed 999 chunk 1/15 22s  ES ASR {'qsvm_fidelity|pca8': 0.3, 'qsvm_projected|pca8': 0.22, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.3}
+  seed 999 chunk 2/15 20s  ES ASR {'qsvm_fidelity|pca8': 0.22, 'qsvm_projected|pca8': 0.09, 'rf|raw': 0.06, 'svm_rbf|pca8': 0.36}
+  seed 999 chunk 3/15 26s  ES ASR {'qsvm_fidelity|pca8': 0.1, 'qsvm_projected|pca8': 0.08, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.25}
+  seed 999 chunk 4/15 19s  ES ASR {'qsvm_fidelity|pca8': 0.18, 'qsvm_projected|pca8': 0.12, 'rf|raw': 0.02, 'svm_rbf|pca8': 0.3}
+  seed 999 chunk 5/15 20s  ES ASR {'qsvm_fidelity|pca8': 0.25, 'qsvm_projected|pca8': 0.12, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.32}
+  seed 999 chunk 6/15 22s  ES ASR {'qsvm_fidelity|pca8': 0.2, 'qsvm_projected|pca8': 0.12, 'rf|raw': 0.1, 'svm_rbf|pca8': 0.3}
+  seed 999 chunk 7/15 25s  ES ASR {'qsvm_fidelity|pca8': 0.25, 'qsvm_projected|pca8': 0.08, 'rf|raw': 0.1, 'svm_rbf|pca8': 0.32}
+  seed 999 chunk 8/15 23s  ES ASR {'qsvm_fidelity|pca8': 0.18, 'qsvm_projected|pca8': 0.08, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.18}
+  seed 999 chunk 9/15 28s  ES ASR {'qsvm_fidelity|pca8': 0.18, 'qsvm_projected|pca8': 0.02, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.28}
+  seed 999 chunk 10/15 27s  ES ASR {'qsvm_fidelity|pca8': 0.22, 'qsvm_projected|pca8': 0.1, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.25}
+  seed 999 chunk 11/15 42s  ES ASR {'qsvm_fidelity|pca8': 0.2, 'qsvm_projected|pca8': 0.12, 'rf|raw': 0.05, 'svm_rbf|pca8': 0.42}
+  seed 999 chunk 12/15 43s  ES ASR {'qsvm_fidelity|pca8': 0.12, 'qsvm_projected|pca8': 0.08, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.28}
+  seed 999 chunk 13/15 28s  ES ASR {'qsvm_fidelity|pca8': 0.12, 'qsvm_projected|pca8': 0.12, 'rf|raw': 0.02, 'svm_rbf|pca8': 0.28}
+  seed 999 chunk 14/15 19s  ES ASR {'qsvm_fidelity|pca8': 0.32, 'qsvm_projected|pca8': 0.3, 'rf|raw': 0.1, 'svm_rbf|pca8': 0.5}
+  seed 999 chunk 15/15 30s  ES ASR {'qsvm_fidelity|pca8': 0.15, 'qsvm_projected|pca8': 0.1, 'rf|raw': 0.0, 'svm_rbf|pca8': 0.2}
+  seed 42 q384: 480 re-attacks in 327s
+  seed 123 q384: 480 re-attacks in 281s
+  seed 2025 q384: 480 re-attacks in 313s
+  seed 7 q384: 480 re-attacks in 268s
+  seed 999 q384: 480 re-attacks in 275s
+ALL_DONE

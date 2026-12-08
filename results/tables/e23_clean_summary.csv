@@ -1,0 +1,4 @@
+model,delta_mean,delta_maxabs,sd_draws_mean,changed_frac,n_seeds,clean_within_0.005
+qsvm_projected|pca8,-0.00049,0.00299,0.00205,0.68333,3,True
+rf|raw,0.00056,0.00371,0.00000,1.00000,3,True
+svm_rbf|pca8,-0.00028,0.00134,0.00140,0.26667,3,True

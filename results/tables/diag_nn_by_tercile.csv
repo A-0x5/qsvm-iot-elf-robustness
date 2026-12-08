@@ -1,0 +1,19 @@
+setting,model,tercile,n,sim_lo,sim_hi,bal_acc,n_mal,acc
+full,SVM-RBF (8-D),T1 (least similar),1799,0.3254,0.9201,0.8516,216,0.9394
+full,SVM-RBF (8-D),T2,1798,0.9201,0.9933,0.9829,871,0.9828
+full,SVM-RBF (8-D),T3 (most similar),1798,0.9933,1.0000,0.9667,1138,0.9744
+full,QSVM-F (8-D),T1 (least similar),1799,0.3254,0.9201,0.8423,216,0.9405
+full,QSVM-F (8-D),T2,1798,0.9201,0.9933,0.9872,871,0.9872
+full,QSVM-F (8-D),T3 (most similar),1798,0.9933,1.0000,0.9692,1138,0.9755
+full,QSVM-P (8-D),T1 (least similar),1799,0.3254,0.9201,0.8403,216,0.9405
+full,QSVM-P (8-D),T2,1798,0.9201,0.9933,0.9835,871,0.9833
+full,QSVM-P (8-D),T3 (most similar),1798,0.9933,1.0000,0.9650,1138,0.9722
+dyn,SVM-RBF (8-D),T1 (least similar),1098,0.3748,0.8077,0.6780,26,0.9208
+dyn,SVM-RBF (8-D),T2,1098,0.8081,0.9830,0.7434,17,0.9508
+dyn,SVM-RBF (8-D),T3 (most similar),1099,0.9832,1.0000,0.9551,152,0.9227
+dyn,QSVM-F (8-D),T1 (least similar),1098,0.3748,0.8077,0.6733,26,0.9117
+dyn,QSVM-F (8-D),T2,1098,0.8081,0.9830,0.7673,17,0.9408
+dyn,QSVM-F (8-D),T3 (most similar),1099,0.9832,1.0000,0.9508,152,0.9199
+dyn,QSVM-P (8-D),T1 (least similar),1098,0.3748,0.8077,0.6634,26,0.9290
+dyn,QSVM-P (8-D),T2,1098,0.8081,0.9830,0.7145,17,0.9508
+dyn,QSVM-P (8-D),T3 (most similar),1099,0.9832,1.0000,0.9578,152,0.9272

@@ -1,0 +1,140 @@
+=== cap=0.005 seed=42 ===
+[full seed=42 cap=0.005] attacked-candidate malware=439 selected=100 chunks=5
+  chunk 1/5  24s  ASR {'es': 0.006, 'random': 0.006}
+  chunk 2/5  23s  ASR {'es': 0.0, 'random': 0.0}
+  chunk 3/5  10s  ASR {'es': 0.007, 'random': 0.0}
+  chunk 4/5  10s  ASR {'es': 0.013, 'random': 0.013}
+  chunk 5/5  10s  ASR {'es': 0.006, 'random': 0.006}
+=== cap=0.005 seed=123 ===
+[full seed=123 cap=0.005] attacked-candidate malware=440 selected=100 chunks=5
+  chunk 1/5  10s  ASR {'es': 0.0, 'random': 0.0}
+  chunk 2/5  10s  ASR {'es': 0.041, 'random': 0.034}
+  chunk 3/5  10s  ASR {'es': 0.0, 'random': 0.0}
+  chunk 4/5  10s  ASR {'es': 0.013, 'random': 0.013}
+  chunk 5/5  11s  ASR {'es': 0.019, 'random': 0.013}
+=== cap=0.005 seed=2025 ===
+[full seed=2025 cap=0.005] attacked-candidate malware=441 selected=100 chunks=5
+  chunk 1/5  11s  ASR {'es': 0.0, 'random': 0.0}
+  chunk 2/5  11s  ASR {'es': 0.013, 'random': 0.013}
+  chunk 3/5  9s  ASR {'es': 0.027, 'random': 0.027}
+  chunk 4/5  11s  ASR {'es': 0.0, 'random': 0.0}
+  chunk 5/5  10s  ASR {'es': 0.0, 'random': 0.0}
+=== cap=0.005 seed=7 ===
+[full seed=7 cap=0.005] attacked-candidate malware=441 selected=100 chunks=5
+  chunk 1/5  11s  ASR {'es': 0.007, 'random': 0.007}
+  chunk 2/5  11s  ASR {'es': 0.0, 'random': 0.0}
+  chunk 3/5  11s  ASR {'es': 0.006, 'random': 0.006}
+  chunk 4/5  10s  ASR {'es': 0.0, 'random': 0.0}
+  chunk 5/5  10s  ASR {'es': 0.0, 'random': 0.0}
+=== cap=0.005 seed=999 ===
+[full seed=999 cap=0.005] attacked-candidate malware=441 selected=100 chunks=5
+  chunk 1/5  10s  ASR {'es': 0.0, 'random': 0.0}
+  chunk 2/5  9s  ASR {'es': 0.007, 'random': 0.007}
+  chunk 3/5  10s  ASR {'es': 0.0, 'random': 0.0}
+  chunk 4/5  9s  ASR {'es': 0.032, 'random': 0.025}
+  chunk 5/5  10s  ASR {'es': 0.006, 'random': 0.0}
+=== cap=0.01 seed=42 ===
+[full seed=42 cap=0.01] attacked-candidate malware=439 selected=100 chunks=5
+  chunk 1/5  10s  ASR {'es': 0.05, 'random': 0.038}
+  chunk 2/5  12s  ASR {'es': 0.069, 'random': 0.069}
+  chunk 3/5  10s  ASR {'es': 0.014, 'random': 0.007}
+  chunk 4/5  9s  ASR {'es': 0.039, 'random': 0.039}
+  chunk 5/5  10s  ASR {'es': 0.019, 'random': 0.019}
+=== cap=0.01 seed=123 ===
+[full seed=123 cap=0.01] attacked-candidate malware=440 selected=100 chunks=5
+  chunk 1/5  10s  ASR {'es': 0.0, 'random': 0.0}
+  chunk 2/5  9s  ASR {'es': 0.088, 'random': 0.081}
+  chunk 3/5  9s  ASR {'es': 0.0, 'random': 0.0}
+  chunk 4/5  10s  ASR {'es': 0.044, 'random': 0.038}
+  chunk 5/5  11s  ASR {'es': 0.057, 'random': 0.044}
+=== cap=0.01 seed=2025 ===
+[full seed=2025 cap=0.01] attacked-candidate malware=441 selected=100 chunks=5
+  chunk 1/5  11s  ASR {'es': 0.025, 'random': 0.019}
+  chunk 2/5  11s  ASR {'es': 0.031, 'random': 0.025}
+  chunk 3/5  10s  ASR {'es': 0.067, 'random': 0.04}
+  chunk 4/5  11s  ASR {'es': 0.0, 'random': 0.0}
+  chunk 5/5  11s  ASR {'es': 0.013, 'random': 0.013}
+=== cap=0.01 seed=7 ===
+[full seed=7 cap=0.01] attacked-candidate malware=441 selected=100 chunks=5
+  chunk 1/5  13s  ASR {'es': 0.02, 'random': 0.02}
+  chunk 2/5  12s  ASR {'es': 0.012, 'random': 0.006}
+  chunk 3/5  11s  ASR {'es': 0.044, 'random': 0.038}
+  chunk 4/5  11s  ASR {'es': 0.013, 'random': 0.006}
+  chunk 5/5  11s  ASR {'es': 0.039, 'random': 0.013}
+=== cap=0.01 seed=999 ===
+[full seed=999 cap=0.01] attacked-candidate malware=441 selected=100 chunks=5
+  chunk 1/5  11s  ASR {'es': 0.006, 'random': 0.0}
+  chunk 2/5  9s  ASR {'es': 0.041, 'random': 0.034}
+  chunk 3/5  12s  ASR {'es': 0.0, 'random': 0.0}
+  chunk 4/5  11s  ASR {'es': 0.082, 'random': 0.057}
+  chunk 5/5  10s  ASR {'es': 0.032, 'random': 0.032}
+=== cap=0.02 seed=42 ===
+[full seed=42 cap=0.02] attacked-candidate malware=439 selected=100 chunks=5
+  chunk 1/5  10s  ASR {'es': 0.1, 'random': 0.1}
+  chunk 2/5  12s  ASR {'es': 0.156, 'random': 0.144}
+  chunk 3/5  11s  ASR {'es': 0.076, 'random': 0.055}
+  chunk 4/5  11s  ASR {'es': 0.078, 'random': 0.052}
+  chunk 5/5  11s  ASR {'es': 0.104, 'random': 0.091}
+=== cap=0.02 seed=123 ===
+[full seed=123 cap=0.02] attacked-candidate malware=440 selected=100 chunks=5
+  chunk 1/5  11s  ASR {'es': 0.057, 'random': 0.044}
+  chunk 2/5  10s  ASR {'es': 0.162, 'random': 0.128}
+  chunk 3/5  10s  ASR {'es': 0.062, 'random': 0.038}
+  chunk 4/5  11s  ASR {'es': 0.088, 'random': 0.075}
+  chunk 5/5  11s  ASR {'es': 0.101, 'random': 0.089}
+=== cap=0.02 seed=2025 ===
+[full seed=2025 cap=0.02] attacked-candidate malware=441 selected=100 chunks=5
+  chunk 1/5  10s  ASR {'es': 0.062, 'random': 0.056}
+  chunk 2/5  11s  ASR {'es': 0.126, 'random': 0.113}
+  chunk 3/5  10s  ASR {'es': 0.133, 'random': 0.093}
+  chunk 4/5  12s  ASR {'es': 0.044, 'random': 0.025}
+  chunk 5/5  10s  ASR {'es': 0.063, 'random': 0.032}
+=== cap=0.02 seed=7 ===
+[full seed=7 cap=0.02] attacked-candidate malware=441 selected=100 chunks=5
+  chunk 1/5  11s  ASR {'es': 0.065, 'random': 0.052}
+  chunk 2/5  11s  ASR {'es': 0.088, 'random': 0.075}
+  chunk 3/5  12s  ASR {'es': 0.095, 'random': 0.082}
+  chunk 4/5  11s  ASR {'es': 0.11, 'random': 0.091}
+  chunk 5/5  11s  ASR {'es': 0.164, 'random': 0.132}
+=== cap=0.02 seed=999 ===
+[full seed=999 cap=0.02] attacked-candidate malware=441 selected=100 chunks=5
+  chunk 1/5  11s  ASR {'es': 0.057, 'random': 0.051}
+  chunk 2/5  9s  ASR {'es': 0.109, 'random': 0.095}
+  chunk 3/5  11s  ASR {'es': 0.044, 'random': 0.038}
+  chunk 4/5  9s  ASR {'es': 0.108, 'random': 0.114}
+  chunk 5/5  11s  ASR {'es': 0.089, 'random': 0.082}
+=== cap=0.03 seed=42 ===
+[full seed=42 cap=0.03] attacked-candidate malware=439 selected=100 chunks=5
+  chunk 1/5  11s  ASR {'es': 0.219, 'random': 0.212}
+  chunk 2/5  12s  ASR {'es': 0.262, 'random': 0.25}
+  chunk 3/5  10s  ASR {'es': 0.186, 'random': 0.179}
+  chunk 4/5  10s  ASR {'es': 0.156, 'random': 0.156}
+  chunk 5/5  10s  ASR {'es': 0.169, 'random': 0.162}
+=== cap=0.03 seed=123 ===
+[full seed=123 cap=0.03] attacked-candidate malware=440 selected=100 chunks=5
+  chunk 1/5  11s  ASR {'es': 0.184, 'random': 0.171}
+  chunk 2/5  9s  ASR {'es': 0.291, 'random': 0.277}
+  chunk 3/5  8s  ASR {'es': 0.238, 'random': 0.215}
+  chunk 4/5  11s  ASR {'es': 0.208, 'random': 0.201}
+  chunk 5/5  11s  ASR {'es': 0.253, 'random': 0.228}
+=== cap=0.03 seed=2025 ===
+[full seed=2025 cap=0.03] attacked-candidate malware=441 selected=100 chunks=5
+  chunk 1/5  10s  ASR {'es': 0.175, 'random': 0.156}
+  chunk 2/5  10s  ASR {'es': 0.245, 'random': 0.226}
+  chunk 3/5  9s  ASR {'es': 0.247, 'random': 0.207}
+  chunk 4/5  11s  ASR {'es': 0.15, 'random': 0.125}
+  chunk 5/5  10s  ASR {'es': 0.177, 'random': 0.146}
+=== cap=0.03 seed=7 ===
+[full seed=7 cap=0.03] attacked-candidate malware=441 selected=100 chunks=5
+  chunk 1/5  10s  ASR {'es': 0.15, 'random': 0.131}
+  chunk 2/5  11s  ASR {'es': 0.156, 'random': 0.138}
+  chunk 3/5  11s  ASR {'es': 0.171, 'random': 0.146}
+  chunk 4/5  11s  ASR {'es': 0.26, 'random': 0.24}
+  chunk 5/5  9s  ASR {'es': 0.322, 'random': 0.283}
+=== cap=0.03 seed=999 ===
+[full seed=999 cap=0.03] attacked-candidate malware=441 selected=100 chunks=5
+  chunk 1/5  10s  ASR {'es': 0.177, 'random': 0.171}
+  chunk 2/5  10s  ASR {'es': 0.252, 'random': 0.245}
+  chunk 3/5  10s  ASR {'es': 0.222, 'random': 0.203}
+  chunk 4/5  9s  ASR {'es': 0.234, 'random': 0.228}
+  chunk 5/5  9s  ASR {'es': 0.215, 'random': 0.203}

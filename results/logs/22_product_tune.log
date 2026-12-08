@@ -1,0 +1,5 @@
+[product seed=42] bal_acc=0.9610 auc=0.9889 best={"bandwidth": 0.5, "C": 1000, "gamma_mult": null, "gamma": null} (20.4s)
+[product seed=123] bal_acc=0.9624 auc=0.9843 best={"bandwidth": 1.0, "C": 100, "gamma_mult": null, "gamma": null} (20.9s)
+[product seed=2025] bal_acc=0.9658 auc=0.9879 best={"bandwidth": 0.5, "C": 100, "gamma_mult": null, "gamma": null} (20.3s)
+[product seed=7] bal_acc=0.9571 auc=0.9834 best={"bandwidth": 1.0, "C": 10, "gamma_mult": null, "gamma": null} (21.7s)
+[product seed=999] bal_acc=0.9612 auc=0.9876 best={"bandwidth": 0.5, "C": 1000, "gamma_mult": null, "gamma": null} (21.1s)

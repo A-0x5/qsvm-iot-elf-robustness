@@ -1,0 +1,3 @@
+contrast,mean,t_lo,t_hi,n_splits
+qsvm_fidelity|pca8 - svm_rbf|pca8 (grouped),0.00295,-0.00449,0.01038,5
+qsvm_projected|pca8 - svm_rbf|pca8 (grouped),0.00443,-0.00139,0.01024,5

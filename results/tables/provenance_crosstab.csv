@@ -1,0 +1,10 @@
+cls,group,e_type,n
+benign,bare_md5,DYN,2451
+benign,bare_md5,EXEC,39
+benign,virusshare_name,DYN,647
+benign,virusshare_name,EXEC,30
+malware,bare_md5,DYN,1
+malware,bare_md5,EXEC,1524
+malware,other_name,EXEC,36
+malware,virusshare_name,DYN,195
+malware,virusshare_name,EXEC,472

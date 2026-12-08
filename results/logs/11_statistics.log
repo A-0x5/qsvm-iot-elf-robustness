@@ -1,0 +1,42 @@
+A) clean paired bootstrap (balanced accuracy difference, candidate - SVM-RBF):
+setting               model    reference  bal_acc_diff  ci_low  ci_high  p_boot  n_benign  n_malware
+   full  qsvm_fidelity|pca8 svm_rbf|pca8        0.0015 -0.0021   0.0051  0.4137      2136       1523
+   full qsvm_projected|pca8 svm_rbf|pca8       -0.0006 -0.0042   0.0031  0.7665      2136       1523
+   full             rf|pca8 svm_rbf|pca8       -0.0050 -0.0099  -0.0002  0.0409      2136       1523
+   full         logreg|pca8 svm_rbf|pca8       -0.0411 -0.0485  -0.0339  0.0000      2136       1523
+    dyn  qsvm_fidelity|pca8 svm_rbf|pca8       -0.0036 -0.0232   0.0159  0.7115      2086        134
+    dyn qsvm_projected|pca8 svm_rbf|pca8       -0.0047 -0.0253   0.0153  0.6400      2086        134
+    dyn             rf|pca8 svm_rbf|pca8       -0.0824 -0.1172  -0.0495  0.0000      2086        134
+    dyn         logreg|pca8 svm_rbf|pca8       -0.0680 -0.1055  -0.0311  0.0002      2086        134
+
+B) robustness: 216 paired tests; significant after Holm: 88; significant AND same sign in all seeds: 27
+setting               model                     scope                 attack  budget  asr_model  asr_reference   diff  ci_low  ci_high  p_holm  n_samples
+   full  qsvm_fidelity|pca8             single attack   overlay_benign_bytes    1.00      0.889          0.804  0.085   0.064    0.106   0.005       1421
+   full  qsvm_fidelity|pca8             single attack         section_inject    1.00      0.905          0.822  0.083   0.063    0.104   0.005       1383
+   full  qsvm_fidelity|pca8 oracle (best of variants)         overlay_random    0.25      0.043          0.215 -0.172  -0.191   -0.152   0.005       1421
+   full  qsvm_fidelity|pca8 oracle (best of variants)         section_inject    1.00      0.984          0.948  0.036   0.024    0.047   0.005       1383
+   full  qsvm_fidelity|pca8 oracle (best of variants)             any_attack    0.50      0.981          0.998 -0.017  -0.024   -0.010   0.005       1421
+   full qsvm_projected|pca8             single attack         overlay_random    0.25      0.019          0.213 -0.194  -0.213   -0.175   0.005       1420
+   full qsvm_projected|pca8             single attack         overlay_random    0.50      0.066          0.415 -0.349  -0.374   -0.325   0.005       1420
+   full qsvm_projected|pca8             single attack         overlay_random    1.00      0.113          0.387 -0.274  -0.299   -0.250   0.005       1420
+   full qsvm_projected|pca8             single attack   overlay_benign_bytes    0.05      0.032          0.014  0.018   0.009    0.028   0.005       1420
+   full qsvm_projected|pca8             single attack   overlay_benign_bytes    2.00      0.814          0.932 -0.117  -0.138   -0.097   0.005       1420
+   full qsvm_projected|pca8             single attack         section_inject    0.05      0.086          0.033  0.052   0.038    0.066   0.005       1381
+   full qsvm_projected|pca8             single attack         section_inject    2.00      0.832          0.934 -0.102  -0.122   -0.081   0.005       1381
+   full qsvm_projected|pca8 oracle (best of variants)         overlay_random    0.25      0.022          0.216 -0.194  -0.213   -0.175   0.005       1420
+   full qsvm_projected|pca8 oracle (best of variants)         overlay_random    0.50      0.073          0.454 -0.382  -0.407   -0.357   0.005       1420
+   full qsvm_projected|pca8 oracle (best of variants)         overlay_random    1.00      0.136          0.493 -0.357  -0.382   -0.332   0.005       1420
+   full qsvm_projected|pca8 oracle (best of variants)         overlay_random    2.00      0.143          0.543 -0.401  -0.427   -0.374   0.005       1420
+   full qsvm_projected|pca8 oracle (best of variants)   overlay_benign_bytes    0.05      0.032          0.014  0.018   0.009    0.027   0.005       1420
+   full qsvm_projected|pca8 oracle (best of variants)         section_inject    0.05      0.086          0.033  0.052   0.038    0.066   0.005       1381
+   full qsvm_projected|pca8 oracle (best of variants)             any_attack    0.05      0.136          0.056  0.079   0.062    0.097   0.005       1420
+   full qsvm_projected|pca8 oracle (best of variants)             any_attack    0.50      0.977          0.998 -0.021  -0.029   -0.014   0.005       1420
+    dyn  qsvm_fidelity|pca8             single attack         overlay_random    2.00      0.380          0.234  0.147   0.091    0.207   0.005        117
+    dyn  qsvm_fidelity|pca8             single attack overlay_benign_strings    0.10      0.695          0.270  0.425   0.339    0.512   0.005        117
+    dyn  qsvm_fidelity|pca8 oracle (best of variants) overlay_benign_strings    0.10      0.695          0.270  0.425   0.340    0.512   0.005        117
+    dyn  qsvm_fidelity|pca8 oracle (best of variants)             any_attack    0.10      0.769          0.392  0.377   0.286    0.469   0.005        117
+    dyn qsvm_projected|pca8             single attack overlay_benign_strings    0.10      0.610          0.266  0.344   0.265    0.426   0.005        115
+    dyn qsvm_projected|pca8 oracle (best of variants) overlay_benign_strings    0.10      0.610          0.266  0.344   0.267    0.425   0.005        115
+    dyn qsvm_projected|pca8 oracle (best of variants)             any_attack    0.10      0.722          0.388  0.334   0.251    0.418   0.005        115
+
+uncorrected p < 0.05: 117 of 216

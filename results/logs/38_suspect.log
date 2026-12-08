@@ -1,0 +1,18 @@
+seed 42: train 4273 test 1071 (20s)
+seed 123: train 4273 test 1071 (9s)
+seed 2025: train 4273 test 1071 (9s)
+seed 7: train 4276 test 1068 (10s)
+seed 999: train 4279 test 1065 (11s)
+            model  exclude  balanced_accuracy  balanced_accuracy_ci95  recall_tpr  recall_tpr_ci95     fpr  fpr_ci95  roc_auc  roc_auc_ci95
+0          logreg  suspect             0.9341                  0.0057      0.9569           0.0095  0.0887    0.0035   0.9765        0.0057
+1   qsvm_fidelity  suspect             0.9733                  0.0046      0.9681           0.0121  0.0215    0.0099   0.9886        0.0021
+2  qsvm_projected  suspect             0.9708                  0.0042      0.9649           0.0119  0.0234    0.0071   0.9878        0.0038
+3              rf  suspect             0.9697                  0.0074      0.9622           0.0121  0.0228    0.0082   0.9948        0.0019
+4         svm_rbf  suspect             0.9717                  0.0075      0.9694           0.0102  0.0260    0.0114   0.9885        0.0054
+budget_cap       0.05   0.10   0.25   0.50
+model                                     
+logreg          0.004  0.009  0.023  0.236
+qsvm_fidelity   0.070  0.386  0.765  0.940
+qsvm_projected  0.092  0.369  0.696  0.953
+rf              0.031  0.135  0.492  0.785
+svm_rbf         0.040  0.310  0.780  0.966

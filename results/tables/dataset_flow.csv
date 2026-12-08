@@ -1,0 +1,7 @@
+step,total,benign,malware,removed
+Initial (ARM.rar),5484,3214,2270,
+C1 valid ELF,5454,3214,2240,30.0
+C2 ARM 32-bit,5454,3214,2240,0.0
+C3 little-endian,5443,3214,2229,11.0
+C4 EXEC/DYN only,5396,3167,2229,47.0
+C5 unique SHA-256,5395,3167,2228,1.0

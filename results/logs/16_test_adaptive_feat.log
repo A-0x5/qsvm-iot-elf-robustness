@@ -1,0 +1,5 @@
+fast == real extractor on 720 (file, genome) pairs (60 malware): max relative difference 3.00e-16; mean time fast 3.5 ms vs real 14.3 ms
+
+real	0m16.649s
+user	0m15.912s
+sys	0m0.339s

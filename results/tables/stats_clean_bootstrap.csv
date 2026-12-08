@@ -1,0 +1,9 @@
+setting,model,reference,bal_acc_diff,ci_low,ci_high,p_boot,n_benign,n_malware
+full,qsvm_fidelity|pca8,svm_rbf|pca8,0.001495,-0.002143,0.005136,0.4137,2136,1523
+full,qsvm_projected|pca8,svm_rbf|pca8,-0.0005653,-0.004237,0.003098,0.7665,2136,1523
+full,rf|pca8,svm_rbf|pca8,-0.004959,-0.009857,-0.0002148,0.0409,2136,1523
+full,logreg|pca8,svm_rbf|pca8,-0.04113,-0.04853,-0.03393,5e-05,2136,1523
+dyn,qsvm_fidelity|pca8,svm_rbf|pca8,-0.003613,-0.02316,0.01592,0.7115,2086,134
+dyn,qsvm_projected|pca8,svm_rbf|pca8,-0.004746,-0.02532,0.01528,0.64,2086,134
+dyn,rf|pca8,svm_rbf|pca8,-0.08243,-0.1172,-0.04954,5e-05,2086,134
+dyn,logreg|pca8,svm_rbf|pca8,-0.06801,-0.1055,-0.03111,0.0002,2086,134

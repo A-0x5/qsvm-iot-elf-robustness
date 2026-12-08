@@ -1,0 +1,161 @@
+experiments/20_integrity_analysis.py:114: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  A["success"] = A.success.fillna(False).astype(bool)
+(a1) adaptive ASR on clean-detected, applicable files (full set)
+  asr_es                logreg|raw                                    cap=0.1   est=+0.957  t±0.010  unique±0.011  cluster±0.011
+  asr_es                logreg|raw                                    cap=0.25  est=+0.999  t±0.002  unique±0.002  cluster±0.001
+  asr_es                logreg|pca8                                   cap=0.1   est=+0.415  t±0.186  unique±0.025  cluster±0.116
+  asr_es                logreg|pca8                                   cap=0.25  est=+0.997  t±0.001  unique±0.003  cluster±0.002
+  asr_es                svm_rbf|raw                                   cap=0.1   est=+0.980  t±0.007  unique±0.007  cluster±0.008
+  asr_es                svm_rbf|raw                                   cap=0.25  est=+1.000  t±0.000  unique±0.000  cluster±0.000
+  asr_es                svm_rbf|pca8                                  cap=0.1   est=+0.975  t±0.020  unique±0.008  cluster±0.014
+  asr_es                svm_rbf|pca8                                  cap=0.25  est=+1.000  t±0.000  unique±0.000  cluster±0.000
+  asr_es                rf|raw                                        cap=0.1   est=+0.141  t±0.035  unique±0.018  cluster±0.027
+  asr_es                rf|raw                                        cap=0.25  est=+0.655  t±0.082  unique±0.023  cluster±0.055
+  asr_es                rf|pca8                                       cap=0.1   est=+0.980  t±0.008  unique±0.007  cluster±0.008
+  asr_es                rf|pca8                                       cap=0.25  est=+1.000  t±0.000  unique±0.000  cluster±0.000
+  asr_es                qsvm_fidelity|pca8                            cap=0.1   est=+0.973  t±0.020  unique±0.008  cluster±0.014
+  asr_es                qsvm_fidelity|pca8                            cap=0.25  est=+1.000  t±0.000  unique±0.000  cluster±0.000
+  asr_es                qsvm_projected|pca8                           cap=0.1   est=+0.980  t±0.017  unique±0.007  cluster±0.012
+  asr_es                qsvm_projected|pca8                           cap=0.25  est=+1.000  t±0.000  unique±0.000  cluster±0.000
+(a2) paired kernel minus SVM-RBF(8-D), files detected clean by both
+  asr_diff_vs_rbf8      qsvm_fidelity|pca8 - svm_rbf|pca8             cap=0.05  est=-0.067  t±0.096  unique±0.020  cluster±0.063
+  asr_diff_vs_rbf8      qsvm_fidelity|pca8 - svm_rbf|pca8             cap=0.1   est=-0.002  t±0.021  unique±0.009  cluster±0.016
+  asr_diff_vs_rbf8      qsvm_fidelity|pca8 - svm_rbf|pca8             cap=0.25  est=+0.000  t±0.000  unique±0.000  cluster±0.000
+  asr_diff_vs_rbf8      qsvm_projected|pca8 - svm_rbf|pca8            cap=0.05  est=-0.007  t±0.135  unique±0.024  cluster±0.088
+  asr_diff_vs_rbf8      qsvm_projected|pca8 - svm_rbf|pca8            cap=0.1   est=+0.006  t±0.021  unique±0.008  cluster±0.015
+  asr_diff_vs_rbf8      qsvm_projected|pca8 - svm_rbf|pca8            cap=0.25  est=+0.000  t±0.000  unique±0.000  cluster±0.000
+(b) 2x2 input-space contrasts (files detected clean by all four models)
+  2x2                   rf: 549-D minus 8-D                           cap=0.05  est=-0.379  t±0.118  unique±0.025  cluster±0.077
+  2x2                   svm_rbf: 549-D minus 8-D                      cap=0.05  est=+0.058  t±0.058  unique±0.018  cluster±0.039
+  2x2                   interaction (rf - svm_rbf)                    cap=0.05  est=-0.437  t±0.104  unique±0.030  cluster±0.070
+  2x2                   rf: 549-D minus 8-D                           cap=0.1   est=-0.855  t±0.027  unique±0.018  cluster±0.023
+  2x2                   svm_rbf: 549-D minus 8-D                      cap=0.1   est=+0.005  t±0.017  unique±0.007  cluster±0.012
+  2x2                   interaction (rf - svm_rbf)                    cap=0.1   est=-0.860  t±0.032  unique±0.020  cluster±0.026
+  2x2                   rf: 549-D minus 8-D                           cap=0.25  est=-0.352  t±0.084  unique±0.024  cluster±0.056
+  2x2                   svm_rbf: 549-D minus 8-D                      cap=0.25  est=+0.000  t±0.000  unique±0.000  cluster±0.000
+  2x2                   interaction (rf - svm_rbf)                    cap=0.25  est=-0.352  t±0.084  unique±0.024  cluster±0.057
+  2x2                   rf: 549-D minus 8-D                           cap=0.5   est=-0.017  t±0.016  unique±0.006  cluster±0.011
+  2x2                   svm_rbf: 549-D minus 8-D                      cap=0.5   est=+0.000  t±0.000  unique±0.000  cluster±0.000
+  2x2                   interaction (rf - svm_rbf)                    cap=0.5   est=-0.017  t±0.016  unique±0.006  cluster±0.011
+experiments/20_integrity_analysis.py:135: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  D["success"] = D.success.fillna(False).astype(bool)
+(a3) E18 detection under attack (clean misses = evasions), defended versus undefended on the same files
+  dua_undefended        qsvm_fidelity|pca8                            cap=0.1   est=+0.027  t±0.019  unique±0.012  cluster±0.016
+  dua_defended          qsvm_fidelity|pca8                            cap=0.1   est=+0.924  t±0.035  unique±0.020  cluster±0.029
+  dua_gain              qsvm_fidelity|pca8                            cap=0.1   est=+0.897  t±0.053  unique±0.023  cluster±0.040
+  dua_undefended        qsvm_fidelity|pca8                            cap=0.25  est=+0.000  t±0.000  unique±0.000  cluster±0.000
+  dua_defended          qsvm_fidelity|pca8                            cap=0.25  est=+0.725  t±0.071  unique±0.033  cluster±0.055
+  dua_gain              qsvm_fidelity|pca8                            cap=0.25  est=+0.725  t±0.071  unique±0.034  cluster±0.055
+  dua_undefended        qsvm_projected|pca8                           cap=0.1   est=+0.024  t±0.016  unique±0.011  cluster±0.015
+  dua_defended          qsvm_projected|pca8                           cap=0.1   est=+0.943  t±0.027  unique±0.018  cluster±0.023
+  dua_gain              qsvm_projected|pca8                           cap=0.1   est=+0.919  t±0.034  unique±0.021  cluster±0.029
+  dua_undefended        qsvm_projected|pca8                           cap=0.25  est=+0.000  t±0.000  unique±0.000  cluster±0.000
+  dua_defended          qsvm_projected|pca8                           cap=0.25  est=+0.804  t±0.083  unique±0.030  cluster±0.059
+  dua_gain              qsvm_projected|pca8                           cap=0.25  est=+0.804  t±0.083  unique±0.030  cluster±0.059
+  dua_undefended        svm_rbf|pca8                                  cap=0.1   est=+0.025  t±0.018  unique±0.013  cluster±0.016
+  dua_defended          svm_rbf|pca8                                  cap=0.1   est=+0.903  t±0.025  unique±0.022  cluster±0.027
+  dua_gain              svm_rbf|pca8                                  cap=0.1   est=+0.877  t±0.009  unique±0.026  cluster±0.025
+  dua_undefended        svm_rbf|pca8                                  cap=0.25  est=+0.000  t±0.000  unique±0.000  cluster±0.000
+  dua_defended          svm_rbf|pca8                                  cap=0.25  est=+0.767  t±0.086  unique±0.032  cluster±0.061
+  dua_gain              svm_rbf|pca8                                  cap=0.25  est=+0.767  t±0.086  unique±0.031  cluster±0.061
+  dua_undefended        rf|raw                                        cap=0.1   est=+0.836  t±0.042  unique±0.028  cluster±0.037
+  dua_defended          rf|raw                                        cap=0.1   est=+0.955  t±0.020  unique±0.016  cluster±0.019
+  dua_gain              rf|raw                                        cap=0.1   est=+0.119  t±0.049  unique±0.025  cluster±0.039
+  dua_undefended        rf|raw                                        cap=0.25  est=+0.331  t±0.121  unique±0.035  cluster±0.083
+  dua_defended          rf|raw                                        cap=0.25  est=+0.944  t±0.022  unique±0.018  cluster±0.021
+  dua_gain              rf|raw                                        cap=0.25  est=+0.613  t±0.116  unique±0.037  cluster±0.080
+  dua_def_diff_vs_rbf8  qsvm_fidelity|pca8 - svm_rbf|pca8             cap=0.1   est=+0.021  t±0.059  unique±0.020  cluster±0.041
+  dua_def_diff_vs_rbf8  qsvm_fidelity|pca8 - svm_rbf|pca8             cap=0.25  est=-0.041  t±0.117  unique±0.034  cluster±0.080
+  dua_def_diff_vs_rbf8  qsvm_projected|pca8 - svm_rbf|pca8            cap=0.1   est=+0.040  t±0.039  unique±0.019  cluster±0.031
+  dua_def_diff_vs_rbf8  qsvm_projected|pca8 - svm_rbf|pca8            cap=0.25  est=+0.037  t±0.138  unique±0.032  cluster±0.091
+experiments/20_integrity_analysis.py:149: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  G["success"] = G.success.fillna(False).astype(bool)
+(a4) E19B out-of-family adaptive attacker (four new sources)
+  ood_dua_undefended    qsvm_fidelity|pca8                            cap=0.1   est=+0.029  t±0.016  unique±0.012  cluster±0.016
+  ood_dua_defended      qsvm_fidelity|pca8                            cap=0.1   est=+0.119  t±0.041  unique±0.024  cluster±0.035
+  ood_dua_gain          qsvm_fidelity|pca8                            cap=0.1   est=+0.089  t±0.027  unique±0.024  cluster±0.029
+  ood_dua_undefended    qsvm_fidelity|pca8                            cap=0.25  est=+0.000  t±0.000  unique±0.000  cluster±0.000
+  ood_dua_defended      qsvm_fidelity|pca8                            cap=0.25  est=+0.005  t±0.004  unique±0.005  cluster±0.006
+  ood_dua_gain          qsvm_fidelity|pca8                            cap=0.25  est=+0.005  t±0.004  unique±0.005  cluster±0.006
+  ood_dua_undefended    qsvm_projected|pca8                           cap=0.1   est=+0.035  t±0.029  unique±0.015  cluster±0.023
+  ood_dua_defended      qsvm_projected|pca8                           cap=0.1   est=+0.189  t±0.060  unique±0.029  cluster±0.047
+  ood_dua_gain          qsvm_projected|pca8                           cap=0.1   est=+0.155  t±0.088  unique±0.029  cluster±0.061
+  ood_dua_undefended    qsvm_projected|pca8                           cap=0.25  est=+0.000  t±0.000  unique±0.000  cluster±0.000
+  ood_dua_defended      qsvm_projected|pca8                           cap=0.25  est=+0.023  t±0.017  unique±0.010  cluster±0.015
+  ood_dua_gain          qsvm_projected|pca8                           cap=0.25  est=+0.023  t±0.017  unique±0.010  cluster±0.015
+  ood_dua_undefended    svm_rbf|pca8                                  cap=0.1   est=+0.020  t±0.015  unique±0.011  cluster±0.014
+  ood_dua_defended      svm_rbf|pca8                                  cap=0.1   est=+0.092  t±0.038  unique±0.022  cluster±0.032
+  ood_dua_gain          svm_rbf|pca8                                  cap=0.1   est=+0.072  t±0.037  unique±0.021  cluster±0.030
+  ood_dua_undefended    svm_rbf|pca8                                  cap=0.25  est=+0.000  t±0.000  unique±0.000  cluster±0.000
+  ood_dua_defended      svm_rbf|pca8                                  cap=0.25  est=+0.001  t±0.004  unique±0.001  cluster±0.003
+  ood_dua_gain          svm_rbf|pca8                                  cap=0.25  est=+0.001  t±0.004  unique±0.001  cluster±0.003
+  ood_dua_undefended    rf|raw                                        cap=0.1   est=+0.895  t±0.031  unique±0.024  cluster±0.029
+  ood_dua_defended      rf|raw                                        cap=0.1   est=+0.951  t±0.017  unique±0.016  cluster±0.019
+  ood_dua_gain          rf|raw                                        cap=0.1   est=+0.056  t±0.019  unique±0.018  cluster±0.020
+  ood_dua_undefended    rf|raw                                        cap=0.25  est=+0.507  t±0.068  unique±0.038  cluster±0.055
+  ood_dua_defended      rf|raw                                        cap=0.25  est=+0.933  t±0.027  unique±0.019  cluster±0.025
+  ood_dua_gain          rf|raw                                        cap=0.25  est=+0.427  t±0.048  unique±0.037  cluster±0.047
+              model                 attack  budget  auroc  pr_auc  recall_at_1pct_fpr  n_pos_mean  n_seeds  auroc_t_half
+        logreg|pca8                  clean     0.0  0.974   0.954               0.547       445.0        5         0.006
+        logreg|pca8 overlay_benign_strings     0.1  0.972   0.939               0.365       430.6        5         0.005
+        logreg|pca8 overlay_benign_strings     0.5  0.970   0.917               0.210       430.6        5         0.006
+        logreg|pca8         overlay_random     0.1  0.977   0.953               0.538       430.6        5         0.004
+        logreg|pca8         overlay_random     0.5  0.982   0.958               0.551       430.6        5         0.003
+         logreg|raw                  clean     0.0  0.997   0.995               0.947       445.0        5         0.001
+         logreg|raw overlay_benign_strings     0.1  0.996   0.994               0.920       430.6        5         0.001
+         logreg|raw overlay_benign_strings     0.5  0.994   0.989               0.885       430.6        5         0.004
+         logreg|raw         overlay_random     0.1  0.997   0.995               0.947       430.6        5         0.001
+         logreg|raw         overlay_random     0.5  0.997   0.996               0.955       430.6        5         0.001
+ qsvm_fidelity|pca8                  clean     0.0  0.988   0.985               0.862       445.0        5         0.003
+ qsvm_fidelity|pca8 overlay_benign_strings     0.1  0.962   0.950               0.568       430.6        5         0.014
+ qsvm_fidelity|pca8 overlay_benign_strings     0.5  0.872   0.780               0.035       430.6        5         0.040
+ qsvm_fidelity|pca8         overlay_random     0.1  0.986   0.983               0.811       430.6        5         0.003
+ qsvm_fidelity|pca8         overlay_random     0.5  0.958   0.929               0.314       430.6        5         0.016
+qsvm_projected|pca8                  clean     0.0  0.987   0.980               0.887       445.0        5         0.004
+qsvm_projected|pca8 overlay_benign_strings     0.1  0.948   0.934               0.588       430.6        5         0.027
+qsvm_projected|pca8 overlay_benign_strings     0.5  0.866   0.755               0.018       430.6        5         0.040
+qsvm_projected|pca8         overlay_random     0.1  0.986   0.981               0.849       430.6        5         0.005
+qsvm_projected|pca8         overlay_random     0.5  0.983   0.970               0.677       430.6        5         0.011
+            rf|pca8                  clean     0.0  0.994   0.992               0.912       445.0        5         0.002
+            rf|pca8 overlay_benign_strings     0.1  0.982   0.970               0.596       430.6        5         0.002
+            rf|pca8 overlay_benign_strings     0.5  0.959   0.864               0.006       430.6        5         0.010
+            rf|pca8         overlay_random     0.1  0.986   0.975               0.713       430.6        5         0.001
+            rf|pca8         overlay_random     0.5  0.983   0.966               0.333       430.6        5         0.002
+             rf|raw                  clean     0.0  0.997   0.996               0.946       445.0        5         0.001
+             rf|raw overlay_benign_strings     0.1  0.995   0.992               0.921       430.6        5         0.001
+             rf|raw overlay_benign_strings     0.5  0.983   0.936               0.457       430.6        5         0.003
+             rf|raw         overlay_random     0.1  0.996   0.995               0.935       430.6        5         0.001
+             rf|raw         overlay_random     0.5  0.996   0.994               0.929       430.6        5         0.001
+       svm_rbf|pca8                  clean     0.0  0.988   0.986               0.884       445.0        5         0.005
+       svm_rbf|pca8 overlay_benign_strings     0.1  0.966   0.954               0.568       430.6        5         0.014
+       svm_rbf|pca8 overlay_benign_strings     0.5  0.862   0.759               0.008       430.6        5         0.164
+       svm_rbf|pca8         overlay_random     0.1  0.983   0.980               0.780       430.6        5         0.003
+       svm_rbf|pca8         overlay_random     0.5  0.955   0.921               0.399       430.6        5         0.044
+        svm_rbf|raw                  clean     0.0  0.996   0.995               0.938       445.0        5         0.002
+        svm_rbf|raw overlay_benign_strings     0.1  0.990   0.985               0.746       430.6        5         0.006
+        svm_rbf|raw overlay_benign_strings     0.5  0.928   0.850               0.002       430.6        5         0.096
+        svm_rbf|raw         overlay_random     0.1  0.996   0.994               0.921       430.6        5         0.002
+        svm_rbf|raw         overlay_random     0.5  0.992   0.987               0.757       430.6        5         0.004
+   attribute                 attack  budget  recall  bal_acc  n_mean  n_seeds
+file_entropy                  clean     0.0   0.938    0.873   445.0        5
+file_entropy   overlay_benign_bytes     0.1   0.813    0.811   430.6        5
+file_entropy   overlay_benign_bytes     0.5   0.504    0.656   430.6        5
+file_entropy overlay_benign_strings     0.1   0.779    0.793   430.6        5
+file_entropy overlay_benign_strings     0.5   0.293    0.550   430.6        5
+file_entropy         overlay_random     0.1   0.411    0.610   430.6        5
+file_entropy         overlay_random     0.5   0.308    0.558   430.6        5
+file_entropy         section_inject     0.1   0.799    0.804   419.4        5
+file_entropy         section_inject     0.5   0.511    0.660   419.4        5
+   file_size                  clean     0.0   0.918    0.632   445.0        5
+   file_size   overlay_benign_bytes     0.1   0.917    0.631   430.6        5
+   file_size   overlay_benign_bytes     0.5   0.894    0.619   430.6        5
+   file_size overlay_benign_strings     0.1   0.917    0.631   430.6        5
+   file_size overlay_benign_strings     0.5   0.894    0.619   430.6        5
+   file_size         overlay_random     0.1   0.917    0.631   430.6        5
+   file_size         overlay_random     0.5   0.894    0.619   430.6        5
+   file_size         section_inject     0.1   0.919    0.632   419.4        5
+   file_size         section_inject     0.5   0.897    0.621   419.4        5
+
+real	0m41.467s
+user	0m21.464s
+sys	0m0.428s

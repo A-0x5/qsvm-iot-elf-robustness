@@ -1,0 +1,129 @@
+setting,cap,diff_mean,n_seeds,diff_ci95,n_pairs,contrast,method
+dyn,0.0500,0.0346,5,0.0757,166,QSVM-F minus SVM-RBF (pca8),es
+dyn,0.1000,-0.0140,5,0.0610,166,QSVM-F minus SVM-RBF (pca8),es
+dyn,0.2500,0.0000,5,0.0000,166,QSVM-F minus SVM-RBF (pca8),es
+dyn,0.5000,0.0000,5,0.0000,166,QSVM-F minus SVM-RBF (pca8),es
+full,0.0500,-0.0666,5,0.0964,2047,QSVM-F minus SVM-RBF (pca8),es
+full,0.1000,-0.0019,5,0.0214,2047,QSVM-F minus SVM-RBF (pca8),es
+full,0.2500,0.0000,5,0.0000,2047,QSVM-F minus SVM-RBF (pca8),es
+full,0.5000,0.0000,5,0.0000,2047,QSVM-F minus SVM-RBF (pca8),es
+dyn,0.0500,-0.0535,5,0.2736,165,QSVM-P minus SVM-RBF (pca8),es
+dyn,0.1000,-0.0041,5,0.0930,165,QSVM-P minus SVM-RBF (pca8),es
+dyn,0.2500,0.0000,5,0.0000,165,QSVM-P minus SVM-RBF (pca8),es
+dyn,0.5000,0.0000,5,0.0000,165,QSVM-P minus SVM-RBF (pca8),es
+full,0.0500,-0.0071,5,0.1351,2048,QSVM-P minus SVM-RBF (pca8),es
+full,0.1000,0.0059,5,0.0207,2048,QSVM-P minus SVM-RBF (pca8),es
+full,0.2500,0.0000,5,0.0000,2048,QSVM-P minus SVM-RBF (pca8),es
+full,0.5000,0.0000,5,0.0000,2048,QSVM-P minus SVM-RBF (pca8),es
+dyn,0.0500,0.0797,5,0.2645,168,QSVM-F minus QSVM-P,es
+dyn,0.1000,-0.0101,5,0.0410,168,QSVM-F minus QSVM-P,es
+dyn,0.2500,0.0000,5,0.0000,168,QSVM-F minus QSVM-P,es
+dyn,0.5000,0.0000,5,0.0000,168,QSVM-F minus QSVM-P,es
+full,0.0500,-0.0588,5,0.1507,2047,QSVM-F minus QSVM-P,es
+full,0.1000,-0.0079,5,0.0073,2047,QSVM-F minus QSVM-P,es
+full,0.2500,0.0000,5,0.0000,2047,QSVM-F minus QSVM-P,es
+full,0.5000,0.0000,5,0.0000,2047,QSVM-F minus QSVM-P,es
+dyn,0.0500,-0.3390,5,0.1831,135,RF-549D minus SVM-RBF-549D,es
+dyn,0.1000,-0.1448,5,0.1652,135,RF-549D minus SVM-RBF-549D,es
+dyn,0.2500,0.0000,5,0.0000,135,RF-549D minus SVM-RBF-549D,es
+dyn,0.5000,0.0000,5,0.0000,135,RF-549D minus SVM-RBF-549D,es
+full,0.0500,-0.7553,5,0.0161,2028,RF-549D minus SVM-RBF-549D,es
+full,0.1000,-0.8451,5,0.0293,2028,RF-549D minus SVM-RBF-549D,es
+full,0.2500,-0.3472,5,0.0807,2028,RF-549D minus SVM-RBF-549D,es
+full,0.5000,-0.0163,5,0.0155,2028,RF-549D minus SVM-RBF-549D,es
+dyn,0.0500,0.0285,5,0.0825,166,QSVM-F minus SVM-RBF (pca8),random
+dyn,0.1000,-0.0142,5,0.0664,166,QSVM-F minus SVM-RBF (pca8),random
+dyn,0.2500,0.0000,5,0.0000,166,QSVM-F minus SVM-RBF (pca8),random
+dyn,0.5000,0.0000,5,0.0000,166,QSVM-F minus SVM-RBF (pca8),random
+full,0.0500,-0.1010,5,0.1082,2047,QSVM-F minus SVM-RBF (pca8),random
+full,0.1000,-0.0031,5,0.0507,2047,QSVM-F minus SVM-RBF (pca8),random
+full,0.2500,0.0000,5,0.0000,2047,QSVM-F minus SVM-RBF (pca8),random
+full,0.5000,0.0000,5,0.0000,2047,QSVM-F minus SVM-RBF (pca8),random
+dyn,0.0500,-0.0591,5,0.2901,165,QSVM-P minus SVM-RBF (pca8),random
+dyn,0.1000,-0.0051,5,0.1075,165,QSVM-P minus SVM-RBF (pca8),random
+dyn,0.2500,0.0000,5,0.0000,165,QSVM-P minus SVM-RBF (pca8),random
+dyn,0.5000,0.0000,5,0.0000,165,QSVM-P minus SVM-RBF (pca8),random
+full,0.0500,-0.0683,5,0.1513,2048,QSVM-P minus SVM-RBF (pca8),random
+full,0.1000,0.0125,5,0.0491,2048,QSVM-P minus SVM-RBF (pca8),random
+full,0.2500,0.0000,5,0.0000,2048,QSVM-P minus SVM-RBF (pca8),random
+full,0.5000,0.0000,5,0.0000,2048,QSVM-P minus SVM-RBF (pca8),random
+dyn,0.0500,0.0798,5,0.2686,168,QSVM-F minus QSVM-P,random
+dyn,0.1000,-0.0104,5,0.0533,168,QSVM-F minus QSVM-P,random
+dyn,0.2500,0.0000,5,0.0000,168,QSVM-F minus QSVM-P,random
+dyn,0.5000,0.0000,5,0.0000,168,QSVM-F minus QSVM-P,random
+full,0.0500,-0.0319,5,0.1492,2047,QSVM-F minus QSVM-P,random
+full,0.1000,-0.0158,5,0.0175,2047,QSVM-F minus QSVM-P,random
+full,0.2500,0.0000,5,0.0000,2047,QSVM-F minus QSVM-P,random
+full,0.5000,0.0000,5,0.0000,2047,QSVM-F minus QSVM-P,random
+dyn,0.0500,-0.4597,5,0.1431,135,RF-549D minus SVM-RBF-549D,random
+dyn,0.1000,-0.2974,5,0.1574,135,RF-549D minus SVM-RBF-549D,random
+dyn,0.2500,0.0000,5,0.0000,135,RF-549D minus SVM-RBF-549D,random
+dyn,0.5000,0.0000,5,0.0000,135,RF-549D minus SVM-RBF-549D,random
+full,0.0500,-0.7687,5,0.0165,2028,RF-549D minus SVM-RBF-549D,random
+full,0.1000,-0.9200,5,0.0109,2028,RF-549D minus SVM-RBF-549D,random
+full,0.2500,-0.7702,5,0.0381,2028,RF-549D minus SVM-RBF-549D,random
+full,0.5000,-0.2519,5,0.0481,2028,RF-549D minus SVM-RBF-549D,random
+dyn,0.0500,0.0736,5,0.0882,175,adaptive ES minus random search | logreg|raw,es-random
+dyn,0.1000,0.0737,5,0.0956,175,adaptive ES minus random search | logreg|raw,es-random
+dyn,0.2500,0.0176,5,0.0490,175,adaptive ES minus random search | logreg|raw,es-random
+dyn,0.5000,0.0059,5,0.0163,175,adaptive ES minus random search | logreg|raw,es-random
+full,0.0500,0.0184,5,0.0168,2080,adaptive ES minus random search | logreg|raw,es-random
+full,0.1000,0.0063,5,0.0075,2080,adaptive ES minus random search | logreg|raw,es-random
+full,0.2500,0.0010,5,0.0016,2080,adaptive ES minus random search | logreg|raw,es-random
+full,0.5000,0.0000,5,0.0000,2080,adaptive ES minus random search | logreg|raw,es-random
+dyn,0.0500,0.0067,5,0.0185,155,adaptive ES minus random search | logreg|pca8,es-random
+dyn,0.1000,0.0067,5,0.0185,155,adaptive ES minus random search | logreg|pca8,es-random
+dyn,0.2500,0.0133,5,0.0370,155,adaptive ES minus random search | logreg|pca8,es-random
+dyn,0.5000,0.0000,5,0.0000,155,adaptive ES minus random search | logreg|pca8,es-random
+full,0.0500,0.0035,5,0.0060,2038,adaptive ES minus random search | logreg|pca8,es-random
+full,0.1000,0.2207,5,0.1144,2038,adaptive ES minus random search | logreg|pca8,es-random
+full,0.2500,0.0044,5,0.0026,2038,adaptive ES minus random search | logreg|pca8,es-random
+full,0.5000,0.0000,5,0.0000,2038,adaptive ES minus random search | logreg|pca8,es-random
+dyn,0.0500,0.0000,5,0.0000,160,adaptive ES minus random search | svm_rbf|raw,es-random
+dyn,0.1000,0.0000,5,0.0000,160,adaptive ES minus random search | svm_rbf|raw,es-random
+dyn,0.2500,0.0000,5,0.0000,160,adaptive ES minus random search | svm_rbf|raw,es-random
+dyn,0.5000,0.0000,5,0.0000,160,adaptive ES minus random search | svm_rbf|raw,es-random
+full,0.0500,0.0053,5,0.0024,2058,adaptive ES minus random search | svm_rbf|raw,es-random
+full,0.1000,0.0058,5,0.0063,2058,adaptive ES minus random search | svm_rbf|raw,es-random
+full,0.2500,0.0000,5,0.0000,2058,adaptive ES minus random search | svm_rbf|raw,es-random
+full,0.5000,0.0000,5,0.0000,2058,adaptive ES minus random search | svm_rbf|raw,es-random
+dyn,0.0500,0.0412,5,0.0450,172,adaptive ES minus random search | svm_rbf|pca8,es-random
+dyn,0.1000,0.0161,5,0.0294,172,adaptive ES minus random search | svm_rbf|pca8,es-random
+dyn,0.2500,0.0000,5,0.0000,172,adaptive ES minus random search | svm_rbf|pca8,es-random
+dyn,0.5000,0.0000,5,0.0000,172,adaptive ES minus random search | svm_rbf|pca8,es-random
+full,0.0500,0.0330,5,0.0185,2064,adaptive ES minus random search | svm_rbf|pca8,es-random
+full,0.1000,0.0318,5,0.0420,2064,adaptive ES minus random search | svm_rbf|pca8,es-random
+full,0.2500,0.0000,5,0.0000,2064,adaptive ES minus random search | svm_rbf|pca8,es-random
+full,0.5000,0.0000,5,0.0000,2064,adaptive ES minus random search | svm_rbf|pca8,es-random
+dyn,0.0500,0.1207,5,0.0716,135,adaptive ES minus random search | rf|raw,es-random
+dyn,0.1000,0.1526,5,0.0847,135,adaptive ES minus random search | rf|raw,es-random
+dyn,0.2500,0.0000,5,0.0000,135,adaptive ES minus random search | rf|raw,es-random
+dyn,0.5000,0.0000,5,0.0000,135,adaptive ES minus random search | rf|raw,es-random
+full,0.0500,0.0215,5,0.0094,2044,adaptive ES minus random search | rf|raw,es-random
+full,0.1000,0.0821,5,0.0223,2044,adaptive ES minus random search | rf|raw,es-random
+full,0.2500,0.4195,5,0.0816,2044,adaptive ES minus random search | rf|raw,es-random
+full,0.5000,0.2339,5,0.0376,2044,adaptive ES minus random search | rf|raw,es-random
+dyn,0.0500,0.0469,5,0.0618,128,adaptive ES minus random search | rf|pca8,es-random
+dyn,0.1000,0.0000,5,0.0000,128,adaptive ES minus random search | rf|pca8,es-random
+dyn,0.2500,0.0000,5,0.0000,128,adaptive ES minus random search | rf|pca8,es-random
+dyn,0.5000,0.0000,5,0.0000,128,adaptive ES minus random search | rf|pca8,es-random
+full,0.0500,0.0502,5,0.0161,2030,adaptive ES minus random search | rf|pca8,es-random
+full,0.1000,0.0164,5,0.0128,2030,adaptive ES minus random search | rf|pca8,es-random
+full,0.2500,0.0000,5,0.0000,2030,adaptive ES minus random search | rf|pca8,es-random
+full,0.5000,0.0000,5,0.0000,2030,adaptive ES minus random search | rf|pca8,es-random
+dyn,0.0500,0.0405,5,0.0319,171,adaptive ES minus random search | qsvm_fidelity|pca8,es-random
+dyn,0.1000,0.0120,5,0.0389,171,adaptive ES minus random search | qsvm_fidelity|pca8,es-random
+dyn,0.2500,0.0000,5,0.0000,171,adaptive ES minus random search | qsvm_fidelity|pca8,es-random
+dyn,0.5000,0.0000,5,0.0000,171,adaptive ES minus random search | qsvm_fidelity|pca8,es-random
+full,0.0500,0.0679,5,0.0373,2056,adaptive ES minus random search | qsvm_fidelity|pca8,es-random
+full,0.1000,0.0333,5,0.0345,2056,adaptive ES minus random search | qsvm_fidelity|pca8,es-random
+full,0.2500,0.0000,5,0.0000,2056,adaptive ES minus random search | qsvm_fidelity|pca8,es-random
+full,0.5000,0.0000,5,0.0000,2056,adaptive ES minus random search | qsvm_fidelity|pca8,es-random
+dyn,0.0500,0.0404,5,0.0395,170,adaptive ES minus random search | qsvm_projected|pca8,es-random
+dyn,0.1000,0.0117,5,0.0199,170,adaptive ES minus random search | qsvm_projected|pca8,es-random
+dyn,0.2500,0.0000,5,0.0000,170,adaptive ES minus random search | qsvm_projected|pca8,es-random
+dyn,0.5000,0.0000,5,0.0000,170,adaptive ES minus random search | qsvm_projected|pca8,es-random
+full,0.0500,0.0952,5,0.0599,2057,adaptive ES minus random search | qsvm_projected|pca8,es-random
+full,0.1000,0.0254,5,0.0400,2057,adaptive ES minus random search | qsvm_projected|pca8,es-random
+full,0.2500,0.0000,5,0.0000,2057,adaptive ES minus random search | qsvm_projected|pca8,es-random
+full,0.5000,0.0000,5,0.0000,2057,adaptive ES minus random search | qsvm_projected|pca8,es-random

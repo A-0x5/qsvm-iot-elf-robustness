@@ -1,0 +1,122 @@
+out-of-family evaluation files per split: {7: 150, 42: 150, 123: 150, 999: 150, 2025: 150}
+
+-- (B) out-of-family adaptive attacker, ES --
+              model  cap  dua_u  dua_at  dua_diff  dua_diff_ci  inf_dua_u  inf_dua_at  inf_dua_diff  asr_u  asr_at  n_files
+ qsvm_fidelity|pca8 0.10  0.029   0.119     0.089        0.027      0.027       0.924         0.897  0.970   0.878      750
+ qsvm_fidelity|pca8 0.25  0.000   0.005     0.005        0.004      0.000       0.725         0.725  1.000   0.995      750
+qsvm_projected|pca8 0.10  0.035   0.189     0.155        0.088      0.024       0.943         0.919  0.964   0.804      750
+qsvm_projected|pca8 0.25  0.000   0.023     0.023        0.017      0.000       0.804         0.804  1.000   0.977      750
+             rf|raw 0.10  0.895   0.951     0.056        0.019      0.836       0.955         0.119  0.067   0.020      750
+             rf|raw 0.25  0.507   0.933     0.427        0.048      0.331       0.944         0.613  0.472   0.038      750
+       svm_rbf|pca8 0.10  0.020   0.092     0.072        0.037      0.025       0.903         0.877  0.979   0.906      750
+       svm_rbf|pca8 0.25  0.000   0.001     0.001        0.004      0.000       0.767         0.767  1.000   0.999      750
+
+-- (B) random-search control --
+              model  cap  dua_u  dua_at  dua_diff  dua_diff_ci  inf_dua_u  inf_dua_at
+ qsvm_fidelity|pca8 0.10  0.128   0.487     0.359        0.106      0.056       0.955
+ qsvm_fidelity|pca8 0.25  0.000   0.071     0.071        0.053      0.000       0.884
+qsvm_projected|pca8 0.10  0.183   0.603     0.420        0.101      0.043       0.960
+qsvm_projected|pca8 0.25  0.000   0.121     0.121        0.073      0.000       0.904
+             rf|raw 0.10  0.929   0.956     0.027        0.015      0.917       0.957
+             rf|raw 0.25  0.836   0.947     0.111        0.058      0.748       0.952
+       svm_rbf|pca8 0.10  0.103   0.344     0.241        0.044      0.057       0.959
+       svm_rbf|pca8 0.25  0.000   0.027     0.027        0.020      0.000       0.905
+
+-- dominant source of successful ES attacks --
+variant               model  cap  hist  ramp  words  zipf  n_success
+      d  qsvm_fidelity|pca8 0.10  0.02  0.00   0.02  0.96        642
+      d  qsvm_fidelity|pca8 0.25  0.09  0.01   0.03  0.86        727
+      d qsvm_projected|pca8 0.10  0.01  0.00   0.01  0.97        585
+      d qsvm_projected|pca8 0.25  0.08  0.01   0.02  0.89        710
+      d              rf|raw 0.10  0.13  0.40   0.00  0.47         15
+      d              rf|raw 0.25  0.29  0.11   0.04  0.57         28
+      d        svm_rbf|pca8 0.10  0.01  0.00   0.01  0.98        660
+      d        svm_rbf|pca8 0.25  0.05  0.00   0.05  0.91        728
+      u  qsvm_fidelity|pca8 0.10  0.12  0.01   0.14  0.73        703
+      u  qsvm_fidelity|pca8 0.25  0.19  0.01   0.02  0.78        725
+      u qsvm_projected|pca8 0.10  0.15  0.01   0.14  0.70        701
+      u qsvm_projected|pca8 0.25  0.25  0.01   0.01  0.73        727
+      u              rf|raw 0.10  0.08  0.06   0.10  0.75         48
+      u              rf|raw 0.25  0.32  0.00   0.02  0.66        339
+      u        svm_rbf|pca8 0.10  0.07  0.01   0.15  0.77        713
+      u        svm_rbf|pca8 0.25  0.15  0.00   0.05  0.79        728
+
+-- (A) fixed attacks: oracle and section_inject --
+              model                 scope  asr_undefended  asr_at   diff  diff_ci  n_files
+ qsvm_fidelity|pca8 section_inject b=0.05           0.066   0.004 -0.063    0.010     2017
+ qsvm_fidelity|pca8  section_inject b=0.1           0.276   0.010 -0.267    0.035     2017
+ qsvm_fidelity|pca8 section_inject b=0.25           0.512   0.039 -0.474    0.019     2017
+ qsvm_fidelity|pca8  section_inject b=0.5           0.663   0.082 -0.580    0.023     2017
+ qsvm_fidelity|pca8    section_inject b=1           0.902   0.254 -0.648    0.087     2017
+ qsvm_fidelity|pca8    section_inject b=2           0.930   0.590 -0.339    0.131     2017
+ qsvm_fidelity|pca8        oracle b<=0.05           0.090   0.009 -0.081    0.013     2071
+ qsvm_fidelity|pca8         oracle b<=0.1           0.413   0.018 -0.395    0.048     2071
+ qsvm_fidelity|pca8        oracle b<=0.25           0.789   0.068 -0.721    0.019     2071
+ qsvm_fidelity|pca8         oracle b<=0.5           0.983   0.167 -0.815    0.033     2071
+ qsvm_fidelity|pca8           oracle b<=1           1.000   0.626 -0.374    0.172     2071
+ qsvm_fidelity|pca8           oracle b<=2           1.000   0.958 -0.042    0.048     2071
+qsvm_projected|pca8 section_inject b=0.05           0.082   0.003 -0.079    0.019     2017
+qsvm_projected|pca8  section_inject b=0.1           0.266   0.010 -0.256    0.017     2017
+qsvm_projected|pca8 section_inject b=0.25           0.458   0.023 -0.435    0.026     2017
+qsvm_projected|pca8  section_inject b=0.5           0.615   0.054 -0.561    0.109     2017
+qsvm_projected|pca8    section_inject b=1           0.710   0.174 -0.536    0.171     2017
+qsvm_projected|pca8    section_inject b=2           0.825   0.494 -0.331    0.171     2017
+qsvm_projected|pca8        oracle b<=0.05           0.131   0.007 -0.124    0.030     2073
+qsvm_projected|pca8         oracle b<=0.1           0.384   0.017 -0.367    0.022     2073
+qsvm_projected|pca8        oracle b<=0.25           0.722   0.061 -0.661    0.092     2073
+qsvm_projected|pca8         oracle b<=0.5           0.978   0.131 -0.847    0.080     2073
+qsvm_projected|pca8           oracle b<=1           1.000   0.520 -0.480    0.271     2073
+qsvm_projected|pca8           oracle b<=2           1.000   0.883 -0.117    0.182     2073
+       svm_rbf|pca8 section_inject b=0.05           0.035   0.003 -0.032    0.024     2021
+       svm_rbf|pca8  section_inject b=0.1           0.199   0.009 -0.190    0.081     2021
+       svm_rbf|pca8 section_inject b=0.25           0.444   0.029 -0.415    0.080     2021
+       svm_rbf|pca8  section_inject b=0.5           0.635   0.057 -0.578    0.086     2021
+       svm_rbf|pca8    section_inject b=1           0.822   0.271 -0.551    0.082     2021
+       svm_rbf|pca8    section_inject b=2           0.935   0.681 -0.254    0.138     2021
+       svm_rbf|pca8        oracle b<=0.05           0.057   0.006 -0.051    0.034     2077
+       svm_rbf|pca8         oracle b<=0.1           0.343   0.017 -0.326    0.047     2077
+       svm_rbf|pca8        oracle b<=0.25           0.795   0.054 -0.741    0.105     2077
+       svm_rbf|pca8         oracle b<=0.5           0.997   0.126 -0.872    0.053     2077
+       svm_rbf|pca8           oracle b<=1           1.000   0.515 -0.485    0.285     2077
+       svm_rbf|pca8           oracle b<=2           1.000   0.892 -0.108    0.178     2077
+             rf|raw section_inject b=0.05           0.015   0.005 -0.010    0.007     2018
+             rf|raw  section_inject b=0.1           0.034   0.007 -0.027    0.012     2018
+             rf|raw section_inject b=0.25           0.181   0.011 -0.169    0.026     2018
+             rf|raw  section_inject b=0.5           0.635   0.017 -0.618    0.043     2018
+             rf|raw    section_inject b=1           0.955   0.046 -0.908    0.010     2018
+             rf|raw    section_inject b=2           0.999   0.332 -0.667    0.061     2018
+             rf|raw        oracle b<=0.05           0.027   0.007 -0.020    0.009     2061
+             rf|raw         oracle b<=0.1           0.055   0.008 -0.047    0.010     2061
+             rf|raw        oracle b<=0.25           0.263   0.013 -0.250    0.039     2061
+             rf|raw         oracle b<=0.5           0.825   0.024 -0.801    0.037     2061
+             rf|raw           oracle b<=1           1.000   0.083 -0.917    0.008     2061
+             rf|raw           oracle b<=2           1.000   0.540 -0.460    0.149     2061
+
+-- quantum minus SVM-RBF, DUA --
+                  scope  cap               model        minus  dua_diff  dua_diff_ci  n_seeds
+          in-family, AT 0.10  qsvm_fidelity|pca8 svm_rbf|pca8     0.021        0.059        5
+          in-family, AT 0.10 qsvm_projected|pca8 svm_rbf|pca8     0.040        0.039        5
+          in-family, AT 0.25  qsvm_fidelity|pca8 svm_rbf|pca8    -0.041        0.117        5
+          in-family, AT 0.25 qsvm_projected|pca8 svm_rbf|pca8     0.037        0.138        5
+new sources, undefended 0.10  qsvm_fidelity|pca8 svm_rbf|pca8     0.009        0.025        5
+new sources, undefended 0.10 qsvm_projected|pca8 svm_rbf|pca8     0.015        0.029        5
+new sources, undefended 0.25  qsvm_fidelity|pca8 svm_rbf|pca8     0.000        0.000        5
+new sources, undefended 0.25 qsvm_projected|pca8 svm_rbf|pca8     0.000        0.000        5
+        new sources, AT 0.10  qsvm_fidelity|pca8 svm_rbf|pca8     0.027        0.039        5
+        new sources, AT 0.10 qsvm_projected|pca8 svm_rbf|pca8     0.097        0.093        5
+        new sources, AT 0.25  qsvm_fidelity|pca8 svm_rbf|pca8     0.004        0.007        5
+        new sources, AT 0.25 qsvm_projected|pca8 svm_rbf|pca8     0.021        0.019        5
+
+-- (C) padded benign FPR (new sources) --
+                            fpr_padded        fpr_padded_ood       
+cap                               0.10   0.25           0.10   0.25
+model               variant                                        
+qsvm_fidelity|pca8  d            0.048  0.059          0.049  0.056
+                    u            0.028  0.029          0.028  0.031
+qsvm_projected|pca8 d            0.053  0.067          0.051  0.060
+                    u            0.029  0.031          0.029  0.041
+rf|raw              d            0.019  0.024          0.017  0.021
+                    u            0.017  0.013          0.019  0.015
+svm_rbf|pca8        d            0.047  0.059          0.051  0.053
+                    u            0.033  0.032          0.031  0.037
+written: gen_*.csv, tab_gen.tex, tab_gen_fixed.tex, fig_gen_in_vs_out_family.png

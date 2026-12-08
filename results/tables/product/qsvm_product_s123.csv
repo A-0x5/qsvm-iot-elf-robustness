@@ -1,0 +1,2 @@
+setting,seed,n_train,n_test,space,model,accuracy,balanced_accuracy,precision,recall_tpr,f1,mcc,roc_auc,pr_auc,best_params,cv_bal_acc,fit_seconds
+full,123,4316,1079,pca8,qsvm_product,0.962929,0.962425,0.951002,0.959551,0.955257,0.923640,0.984309,0.974582,"{""bandwidth"": 1.0, ""C"": 100, ""gamma_mult"": null, ""gamma"": null}",0.963408,20.900000

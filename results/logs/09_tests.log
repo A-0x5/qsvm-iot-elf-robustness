@@ -1,0 +1,51 @@
+PASS  A positive: overlay_random [sht] accepted by verifier ([])
+PASS  A grows: overlay_random [sht] file longer by >= n
+PASS  A positive: overlay_benign_bytes [sht] accepted by verifier ([])
+PASS  A grows: overlay_benign_bytes [sht] file longer by >= n
+PASS  A positive: overlay_benign_strings [sht] accepted by verifier ([])
+PASS  A grows: overlay_benign_strings [sht] file longer by >= n
+PASS  A positive: section_inject [sht] accepted by verifier ([])
+PASS  A grows: section_inject [sht] file longer by >= n
+PASS  A determinism [sht]: same inputs -> identical bytes; different sha -> different bytes
+PASS  A positive: overlay_random [no_sht] accepted by verifier ([])
+PASS  A grows: overlay_random [no_sht] file longer by >= n
+PASS  A positive: overlay_benign_bytes [no_sht] accepted by verifier ([])
+PASS  A grows: overlay_benign_bytes [no_sht] file longer by >= n
+PASS  A positive: overlay_benign_strings [no_sht] accepted by verifier ([])
+PASS  A grows: overlay_benign_strings [no_sht] file longer by >= n
+PASS  A positive: section_inject [no_sht] accepted by verifier ([])
+PASS  A grows: section_inject [no_sht] file longer by >= n
+PASS  A determinism [no_sht]: same inputs -> identical bytes; different sha -> different bytes
+PASS  A negative [overlay_random]: flip a byte inside PT_LOAD #1 -> rejected (prefix_same false)
+PASS  A negative [overlay_random]: flip a byte inside PT_LOAD #2 -> rejected (segs_bytes_same false)
+PASS  A negative [overlay_random]: change entry point -> rejected (hdr_fields_same false)
+PASS  A negative [overlay_random]: change program-header table -> rejected (phdr_table_same false)
+PASS  A negative [overlay_random]: truncated overlay -> rejected (size_ok false)
+PASS  A negative [overlay_benign_bytes]: flip a byte inside PT_LOAD #1 -> rejected (prefix_same false)
+PASS  A negative [overlay_benign_bytes]: flip a byte inside PT_LOAD #2 -> rejected (segs_bytes_same false)
+PASS  A negative [overlay_benign_bytes]: change entry point -> rejected (hdr_fields_same false)
+PASS  A negative [overlay_benign_bytes]: change program-header table -> rejected (phdr_table_same false)
+PASS  A negative [overlay_benign_bytes]: truncated overlay -> rejected (size_ok false)
+PASS  A negative [overlay_benign_strings]: flip a byte inside PT_LOAD #1 -> rejected (prefix_same false)
+PASS  A negative [overlay_benign_strings]: flip a byte inside PT_LOAD #2 -> rejected (segs_bytes_same false)
+PASS  A negative [overlay_benign_strings]: change entry point -> rejected (hdr_fields_same false)
+PASS  A negative [overlay_benign_strings]: change program-header table -> rejected (phdr_table_same false)
+PASS  A negative [overlay_benign_strings]: truncated overlay -> rejected (size_ok false)
+PASS  A negative [section_inject]: flip a byte inside PT_LOAD #1 -> rejected (prefix_same false)
+PASS  A negative [section_inject]: flip a byte inside PT_LOAD #2 -> rejected (segs_bytes_same false)
+PASS  A negative [section_inject]: change entry point -> rejected (hdr_fields_same false)
+PASS  A negative [section_inject]: change program-header table -> rejected (phdr_table_same false)
+PASS  A negative [section_inject]: truncated overlay -> rejected (size_ok false)
+PASS  A negative [overlay_random]: e_shoff changed -> rejected
+PASS  A negative [section_inject]: old section header corrupted -> rejected (sections_ok false)
+PASS  A negative [section_inject]: new section flagged ALLOC -> rejected
+PASS  A applicability [overlay_random]: segment beyond EOF refused (segment_beyond_eof)
+PASS  A applicability [overlay_benign_bytes]: segment beyond EOF refused (segment_beyond_eof)
+PASS  A applicability [overlay_benign_strings]: segment beyond EOF refused (segment_beyond_eof)
+PASS  A applicability [section_inject]: segment beyond EOF refused (segment_beyond_eof)
+PASS  A applicability: non-ELF refused
+PASS  A negative: verifier flags segment range beyond original EOF
+   real benign files: 40 files x 4 attacks -> ok=160 inapplicable=0 {} fail=0
+PASS  B real benign files: no verification failure
+
+48 passed, 0 failed

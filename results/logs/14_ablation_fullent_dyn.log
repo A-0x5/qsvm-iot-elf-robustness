@@ -1,0 +1,11 @@
+entanglement = full; circuit depth 67
+[dyn seed=42 fidelity ] bal_acc=0.8805 auc=0.9508 best={"bandwidth": 0.1, "C": 100, "gamma_mult": null, "gamma": null} (342.7s)
+[dyn seed=42 projected] bal_acc=0.8813 auc=0.9359 best={"bandwidth": 0.1, "C": 10, "gamma_mult": 4, "gamma": 17.025477} (362.5s)
+[dyn seed=123 fidelity ] bal_acc=0.8781 auc=0.9643 best={"bandwidth": 0.05, "C": 10000, "gamma_mult": null, "gamma": null} (343.2s)
+[dyn seed=123 projected] bal_acc=0.9021 auc=0.9557 best={"bandwidth": 0.1, "C": 10000, "gamma_mult": 0.25, "gamma": 1.118764} (364.5s)
+[dyn seed=2025 fidelity ] bal_acc=0.8788 auc=0.9619 best={"bandwidth": 0.1, "C": 10, "gamma_mult": null, "gamma": null} (332.1s)
+[dyn seed=2025 projected] bal_acc=0.8757 auc=0.9559 best={"bandwidth": 0.02, "C": 1, "gamma_mult": 16, "gamma": 457.453074} (354.9s)
+[dyn seed=7 fidelity ] bal_acc=0.9494 auc=0.9498 best={"bandwidth": 0.2, "C": 10, "gamma_mult": null, "gamma": null} (363.1s)
+[dyn seed=7 projected] bal_acc=0.9227 auc=0.9549 best={"bandwidth": 0.1, "C": 10, "gamma_mult": 1, "gamma": 3.649608} (387.3s)
+[dyn seed=999 fidelity ] bal_acc=0.9309 auc=0.9771 best={"bandwidth": 0.2, "C": 1, "gamma_mult": null, "gamma": null} (351.0s)
+[dyn seed=999 projected] bal_acc=0.9349 auc=0.9780 best={"bandwidth": 0.02, "C": 1, "gamma_mult": 16, "gamma": 479.534624} (373.1s)

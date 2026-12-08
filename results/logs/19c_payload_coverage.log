@@ -1,0 +1,18 @@
+                                                          group    n  median_entropy  share_entropy_lt3  median_top_share  share_top_byte_repeatable_among_lowent  n_lowent
+                      in-family training payloads (E18, sample) 3000           5.075              0.322             0.334                                   1.000       965
+          new-source successes vs AT qsvm_fidelity|pca8 cap 0.1  300           2.847              0.537             0.542                                   0.006       161
+         new-source successes vs AT qsvm_fidelity|pca8 cap 0.25  300           3.491              0.437             0.452                                   0.015       131
+         new-source successes vs AT qsvm_projected|pca8 cap 0.1  300           2.870              0.527             0.529                                   0.000       158
+        new-source successes vs AT qsvm_projected|pca8 cap 0.25  300           3.491              0.410             0.452                                   0.000       123
+                      new-source successes vs AT rf|raw cap 0.1   15           6.388              0.267             0.253                                   0.000         4
+                     new-source successes vs AT rf|raw cap 0.25   28           6.351              0.143             0.240                                   0.000         4
+                new-source successes vs AT svm_rbf|pca8 cap 0.1  300           2.869              0.543             0.537                                   0.012       163
+               new-source successes vs AT svm_rbf|pca8 cap 0.25  300           3.157              0.467             0.492                                   0.000       140
+  new-source successes vs undefended qsvm_fidelity|pca8 cap 0.1  300           3.642              0.413             0.441                                   0.024       124
+ new-source successes vs undefended qsvm_fidelity|pca8 cap 0.25  300           4.373              0.350             0.347                                   0.029       105
+ new-source successes vs undefended qsvm_projected|pca8 cap 0.1  300           3.629              0.433             0.441                                   0.023       130
+new-source successes vs undefended qsvm_projected|pca8 cap 0.25  300           4.307              0.380             0.356                                   0.026       114
+              new-source successes vs undefended rf|raw cap 0.1   48           4.286              0.271             0.323                                   0.000        13
+             new-source successes vs undefended rf|raw cap 0.25  300           6.397              0.130             0.196                                   0.026        39
+        new-source successes vs undefended svm_rbf|pca8 cap 0.1  300           3.043              0.490             0.506                                   0.041       147
+       new-source successes vs undefended svm_rbf|pca8 cap 0.25  300           4.178              0.357             0.372                                   0.019       107

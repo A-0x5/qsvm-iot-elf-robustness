@@ -1,0 +1,38 @@
+[dyn seed=42 raw  svm_rbf] bal_acc=0.8813 auc=0.9577 (64.8s)
+[dyn seed=42 pca8 svm_rbf] bal_acc=0.8941 auc=0.9443 (7.5s)
+[dyn seed=123 raw  svm_rbf] bal_acc=0.8829 auc=0.9799 (64.1s)
+[dyn seed=123 pca8 svm_rbf] bal_acc=0.9180 auc=0.9541 (7.5s)
+[dyn seed=2025 raw  svm_rbf] bal_acc=0.8581 auc=0.9782 (64.1s)
+[dyn seed=2025 pca8 svm_rbf] bal_acc=0.8668 auc=0.9503 (7.2s)
+[dyn seed=7 raw  svm_rbf] bal_acc=0.9261 auc=0.9804 (61.3s)
+[dyn seed=7 pca8 svm_rbf] bal_acc=0.9348 auc=0.9627 (7.4s)
+[dyn seed=999 raw  svm_rbf] bal_acc=0.9190 auc=0.9821 (64.1s)
+[dyn seed=999 pca8 svm_rbf] bal_acc=0.9278 auc=0.9786 (7.4s)
+[full seed=42 raw  svm_rbf] bal_acc=0.9674 auc=0.9956 (161.8s)
+[full seed=42 pca8 svm_rbf] bal_acc=0.9686 auc=0.9861 (18.1s)
+[full seed=123 raw  svm_rbf] bal_acc=0.9721 auc=0.9951 (159.8s)
+[full seed=123 pca8 svm_rbf] bal_acc=0.9613 auc=0.9819 (18.0s)
+[full seed=2025 raw  svm_rbf] bal_acc=0.9745 auc=0.9981 (162.4s)
+[full seed=2025 pca8 svm_rbf] bal_acc=0.9693 auc=0.9889 (18.4s)
+[full seed=7 raw  svm_rbf] bal_acc=0.9705 auc=0.9947 (162.5s)
+[full seed=7 pca8 svm_rbf] bal_acc=0.9582 auc=0.9887 (19.4s)
+[full seed=999 raw  svm_rbf] bal_acc=0.9777 auc=0.9962 (164.4s)
+[full seed=999 pca8 svm_rbf] bal_acc=0.9714 auc=0.9925 (19.9s)
+
+setting space                model  balanced_accuracy_mean  balanced_accuracy_ci95  f1_mean  roc_auc_mean  pr_auc_mean
+    dyn     -       majority_class                  0.5000                  0.0000   0.0000        0.5000       0.0592
+    dyn     - rule_EXEC_is_malware                  0.5000                  0.0000   0.0000        0.5000       0.0592
+    dyn  pca8               logreg                  0.8339                  0.0085   0.4102        0.9259       0.3928
+    dyn  pca8                   rf                  0.8237                  0.0479   0.7277        0.9784       0.8168
+    dyn  pca8              svm_rbf                  0.9083                  0.0345   0.6141        0.9580       0.5789
+    dyn   raw               logreg                  0.9202                  0.0233   0.6479        0.9742       0.7514
+    dyn   raw                   rf                  0.8420                  0.0606   0.7559        0.9874       0.8522
+    dyn   raw              svm_rbf                  0.8935                  0.0353   0.6971        0.9756       0.7711
+   full     -       majority_class                  0.5000                  0.0000   0.0000        0.5000       0.4124
+   full     - rule_EXEC_is_malware                  0.9451                  0.0000   0.9387        0.9451       0.9181
+   full  pca8               logreg                  0.9286                  0.0047   0.9119        0.9744       0.9544
+   full  pca8                   rf                  0.9619                  0.0088   0.9559        0.9941       0.9924
+   full  pca8              svm_rbf                  0.9658                  0.0070   0.9586        0.9876       0.9857
+   full   raw               logreg                  0.9736                  0.0059   0.9677        0.9965       0.9952
+   full   raw                   rf                  0.9716                  0.0038   0.9680        0.9972       0.9964
+   full   raw              svm_rbf                  0.9724                  0.0049   0.9680        0.9959       0.9947

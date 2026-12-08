@@ -1,0 +1,8 @@
+malware files in [4 KiB, 4 MB]: 2210
+applicable files 2138; inapplicable rows: {('-', 'segment_beyond_eof'): np.int64(72), ('section_inject', 'bad_section_table'): np.int64(53), ('section_inject', 'no_usable_section_name'): np.int64(2)}
+  adaptive_genome          files  2138  identical  2138  changed     0  max |change| 0  max #features changed 0
+  overlay_benign_bytes     files  2138  identical  2138  changed     0  max |change| 0  max #features changed 0
+  overlay_benign_strings   files  2138  identical  2138  changed     0  max |change| 0  max #features changed 0
+  overlay_random           files  2138  identical  2138  changed     0  max |change| 0  max #features changed 0
+  section_inject           files  2083  identical     2  changed  2081  max |change| 0.0148  max #features changed 41
+(60s)

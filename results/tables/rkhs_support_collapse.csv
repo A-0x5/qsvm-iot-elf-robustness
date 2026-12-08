@@ -1,0 +1,7 @@
+setting,model,bias,clean_mass_median,adv_mass_median,retained_median,retained_q25,retained_q75,share_retained_lt10,n_succ
+dyn,qsvm_fidelity|pca8,-37.7083,38.8977,36.3721,0.9259,0.8652,0.9635,0.0419,646
+dyn,qsvm_projected|pca8,-12.1509,13.2441,10.4737,0.7009,0.5097,0.8450,0.2193,633
+dyn,svm_rbf|pca8,-3.2775,4.3756,2.4940,0.6034,0.4601,0.7034,0.1857,645
+full,qsvm_fidelity|pca8,-0.7858,2.5872,0.1141,0.0462,-0.1166,0.1581,0.6243,7507
+full,qsvm_projected|pca8,-0.6096,2.2820,-0.1855,-0.0791,-0.2324,0.0924,0.7385,7643
+full,svm_rbf|pca8,-0.6530,2.3156,-0.0099,-0.0041,-0.1106,0.1323,0.6030,7672

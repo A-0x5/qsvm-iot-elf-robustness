@@ -1,0 +1,55 @@
+
+== held-out family: Mirai (n=769)
+         model space  recall_indist_mean  recall_heldout_mean  recall_heldout_ci95  tnr_mean  bal_acc_heldout_mean
+        logreg  pca8               0.996                0.997                0.004     0.893                 0.945
+        logreg   raw               1.000                0.989                0.004     0.967                 0.978
+ qsvm_fidelity  pca8               0.999                0.974                0.003     0.964                 0.969
+qsvm_projected  pca8               0.999                0.976                0.008     0.957                 0.966
+            rf  pca8               0.996                0.900                0.028     0.979                 0.940
+            rf   raw               0.999                0.994                0.001     0.987                 0.991
+       svm_rbf  pca8               0.997                0.954                0.019     0.963                 0.959
+       svm_rbf   raw               0.995                0.985                0.004     0.977                 0.981
+
+== held-out family: Gafgyt (n=753)
+         model space  recall_indist_mean  recall_heldout_mean  recall_heldout_ci95  tnr_mean  bal_acc_heldout_mean
+        logreg  pca8               0.996                1.000                0.001     0.892                 0.946
+        logreg   raw               1.000                0.999                0.000     0.966                 0.982
+ qsvm_fidelity  pca8               0.992                0.965                0.025     0.956                 0.961
+qsvm_projected  pca8               0.997                0.975                0.019     0.954                 0.965
+            rf  pca8               0.995                0.981                0.003     0.976                 0.978
+            rf   raw               1.000                0.996                0.000     0.986                 0.991
+       svm_rbf  pca8               0.998                0.984                0.006     0.962                 0.973
+       svm_rbf   raw               0.995                0.988                0.001     0.978                 0.983
+
+== held-out family: Tsunami (n=280)
+         model space  recall_indist_mean  recall_heldout_mean  recall_heldout_ci95  tnr_mean  bal_acc_heldout_mean
+        logreg  pca8               0.996                0.996                0.000     0.899                 0.948
+        logreg   raw               1.000                0.996                0.004     0.968                 0.982
+ qsvm_fidelity  pca8               0.996                0.983                0.015     0.969                 0.976
+qsvm_projected  pca8               0.996                0.993                0.008     0.966                 0.979
+            rf  pca8               0.992                0.996                0.002     0.975                 0.986
+            rf   raw               0.996                0.993                0.000     0.987                 0.990
+       svm_rbf  pca8               0.996                0.994                0.008     0.964                 0.979
+       svm_rbf   raw               0.996                0.996                0.000     0.979                 0.988
+
+== held-out family: Other (n=279)
+         model space  recall_indist_mean  recall_heldout_mean  recall_heldout_ci95  tnr_mean  bal_acc_heldout_mean
+        logreg  pca8               0.670                0.593                0.005     0.935                 0.764
+        logreg   raw               0.828                0.571                0.034     0.981                 0.776
+ qsvm_fidelity  pca8               0.764                0.507                0.014     0.980                 0.743
+qsvm_projected  pca8               0.746                0.516                0.027     0.976                 0.746
+            rf  pca8               0.685                0.457                0.014     0.981                 0.719
+            rf   raw               0.724                0.435                0.024     0.990                 0.713
+       svm_rbf  pca8               0.755                0.511                0.031     0.979                 0.745
+       svm_rbf   raw               0.795                0.472                0.016     0.987                 0.730
+
+== held-out family: Jiagu (n=94)
+         model space  recall_indist_mean  recall_heldout_mean  recall_heldout_ci95  tnr_mean  bal_acc_heldout_mean
+        logreg  pca8               1.000                0.989                0.000     0.903                 0.946
+        logreg   raw               0.945                0.732                0.011     0.984                 0.858
+ qsvm_fidelity  pca8               0.960                0.460                0.272     0.981                 0.720
+qsvm_projected  pca8               0.974                0.521                0.277     0.979                 0.750
+            rf  pca8               0.919                0.587                0.052     0.982                 0.784
+            rf   raw               0.873                0.604                0.045     0.991                 0.798
+       svm_rbf  pca8               1.000                0.643                0.291     0.975                 0.809
+       svm_rbf   raw               0.891                0.738                0.078     0.989                 0.864

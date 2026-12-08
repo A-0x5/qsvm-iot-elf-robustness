@@ -1,0 +1,4 @@
+[budget cv seed=42 svm_rbf] 49 configs in 76s
+[budget cv seed=42 rf] 36 configs in 5186s
+[budget cv seed=123 svm_rbf] 49 configs in 66s
+[budget cv seed=123 rf] 36 configs in 3248s

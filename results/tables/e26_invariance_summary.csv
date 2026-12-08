@@ -1,0 +1,6 @@
+variant,files,identical,changed,max_abs_change,median_features_changed,max_features_changed
+adaptive_genome,2138,2138,0,0,0,0
+overlay_benign_bytes,2138,2138,0,0,0,0
+overlay_benign_strings,2138,2138,0,0,0,0
+overlay_random,2138,2138,0,0,0,0
+section_inject,2083,2,2081,0.0148315,11,41

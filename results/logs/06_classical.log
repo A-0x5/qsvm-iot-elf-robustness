@@ -1,0 +1,78 @@
+[dyn seed=42 raw  logreg ] bal_acc=0.9221 auc=0.9600 (4.1s)
+[dyn seed=42 raw  svm_rbf] bal_acc=0.8813 auc=0.9577 (58.6s)
+[dyn seed=42 raw  rf     ] bal_acc=0.8053 auc=0.9856 (24.5s)
+[dyn seed=42 pca8 logreg ] bal_acc=0.8353 auc=0.9351 (1.1s)
+[dyn seed=42 pca8 svm_rbf] bal_acc=0.8917 auc=0.9598 (7.0s)
+[dyn seed=42 pca8 rf     ] bal_acc=0.8181 auc=0.9807 (5.7s)
+[dyn seed=123 raw  logreg ] bal_acc=0.9117 auc=0.9739 (2.9s)
+[dyn seed=123 raw  svm_rbf] bal_acc=0.8829 auc=0.9799 (54.9s)
+[dyn seed=123 raw  rf     ] bal_acc=0.8926 auc=0.9866 (24.3s)
+[dyn seed=123 pca8 logreg ] bal_acc=0.8273 auc=0.9156 (1.2s)
+[dyn seed=123 pca8 svm_rbf] bal_acc=0.9180 auc=0.9541 (7.1s)
+[dyn seed=123 pca8 rf     ] bal_acc=0.8798 auc=0.9774 (5.4s)
+[dyn seed=2025 raw  logreg ] bal_acc=0.9173 auc=0.9821 (2.8s)
+[dyn seed=2025 raw  svm_rbf] bal_acc=0.8581 auc=0.9782 (54.1s)
+[dyn seed=2025 raw  rf     ] bal_acc=0.7900 auc=0.9879 (24.1s)
+[dyn seed=2025 pca8 logreg ] bal_acc=0.8321 auc=0.9265 (1.1s)
+[dyn seed=2025 pca8 svm_rbf] bal_acc=0.8668 auc=0.9503 (6.2s)
+[dyn seed=2025 pca8 rf     ] bal_acc=0.7780 auc=0.9807 (5.5s)
+[dyn seed=7 raw  logreg ] bal_acc=0.8995 auc=0.9679 (2.6s)
+[dyn seed=7 raw  svm_rbf] bal_acc=0.9261 auc=0.9804 (56.9s)
+[dyn seed=7 raw  rf     ] bal_acc=0.8942 auc=0.9880 (25.4s)
+[dyn seed=7 pca8 logreg ] bal_acc=0.8297 auc=0.9208 (1.1s)
+[dyn seed=7 pca8 svm_rbf] bal_acc=0.9348 auc=0.9627 (6.6s)
+[dyn seed=7 pca8 rf     ] bal_acc=0.8029 auc=0.9695 (5.5s)
+[dyn seed=999 raw  logreg ] bal_acc=0.9502 auc=0.9868 (3.0s)
+[dyn seed=999 raw  svm_rbf] bal_acc=0.9190 auc=0.9821 (56.5s)
+[dyn seed=999 raw  rf     ] bal_acc=0.8277 auc=0.9890 (24.8s)
+[dyn seed=999 pca8 logreg ] bal_acc=0.8449 auc=0.9315 (1.3s)
+[dyn seed=999 pca8 svm_rbf] bal_acc=0.9436 auc=0.9541 (7.3s)
+[dyn seed=999 pca8 rf     ] bal_acc=0.8397 auc=0.9838 (3.5s)
+[full seed=42 raw  logreg ] bal_acc=0.9683 auc=0.9954 (1.7s)
+[full seed=42 raw  svm_rbf] bal_acc=0.9674 auc=0.9956 (68.1s)
+[full seed=42 raw  rf     ] bal_acc=0.9728 auc=0.9961 (35.8s)
+[full seed=42 pca8 logreg ] bal_acc=0.9309 auc=0.9770 (0.9s)
+[full seed=42 pca8 svm_rbf] bal_acc=0.9641 auc=0.9886 (7.5s)
+[full seed=42 pca8 rf     ] bal_acc=0.9574 auc=0.9939 (5.7s)
+[full seed=123 raw  logreg ] bal_acc=0.9704 auc=0.9963 (1.9s)
+[full seed=123 raw  svm_rbf] bal_acc=0.9721 auc=0.9951 (71.4s)
+[full seed=123 raw  rf     ] bal_acc=0.9686 auc=0.9971 (36.8s)
+[full seed=123 pca8 logreg ] bal_acc=0.9230 auc=0.9731 (1.1s)
+[full seed=123 pca8 svm_rbf] bal_acc=0.9628 auc=0.9855 (7.0s)
+[full seed=123 pca8 rf     ] bal_acc=0.9666 auc=0.9934 (5.5s)
+[full seed=2025 raw  logreg ] bal_acc=0.9803 auc=0.9973 (1.5s)
+[full seed=2025 raw  svm_rbf] bal_acc=0.9745 auc=0.9981 (69.6s)
+[full seed=2025 raw  rf     ] bal_acc=0.9730 auc=0.9981 (37.8s)
+[full seed=2025 pca8 logreg ] bal_acc=0.9267 auc=0.9812 (1.0s)
+[full seed=2025 pca8 svm_rbf] bal_acc=0.9669 auc=0.9901 (6.7s)
+[full seed=2025 pca8 rf     ] bal_acc=0.9620 auc=0.9939 (5.4s)
+[full seed=7 raw  logreg ] bal_acc=0.9760 auc=0.9968 (1.6s)
+[full seed=7 raw  svm_rbf] bal_acc=0.9705 auc=0.9947 (68.9s)
+[full seed=7 raw  rf     ] bal_acc=0.9682 auc=0.9969 (36.1s)
+[full seed=7 pca8 logreg ] bal_acc=0.9301 auc=0.9711 (1.1s)
+[full seed=7 pca8 svm_rbf] bal_acc=0.9582 auc=0.9887 (7.9s)
+[full seed=7 pca8 rf     ] bal_acc=0.9530 auc=0.9923 (5.3s)
+[full seed=999 raw  logreg ] bal_acc=0.9729 auc=0.9969 (1.8s)
+[full seed=999 raw  svm_rbf] bal_acc=0.9777 auc=0.9962 (69.1s)
+[full seed=999 raw  rf     ] bal_acc=0.9754 auc=0.9981 (37.7s)
+[full seed=999 pca8 logreg ] bal_acc=0.9323 auc=0.9694 (1.1s)
+[full seed=999 pca8 svm_rbf] bal_acc=0.9614 auc=0.9878 (7.4s)
+[full seed=999 pca8 rf     ] bal_acc=0.9707 auc=0.9968 (5.4s)
+
+setting space                model  balanced_accuracy_mean  balanced_accuracy_ci95  f1_mean  roc_auc_mean  pr_auc_mean
+    dyn     -       majority_class                  0.5000                  0.0000   0.0000        0.5000       0.0592
+    dyn     - rule_EXEC_is_malware                  0.5000                  0.0000   0.0000        0.5000       0.0592
+    dyn  pca8               logreg                  0.8339                  0.0085   0.4102        0.9259       0.3928
+    dyn  pca8                   rf                  0.8237                  0.0479   0.7277        0.9784       0.8168
+    dyn  pca8              svm_rbf                  0.9110                  0.0393   0.5857        0.9562       0.4871
+    dyn   raw               logreg                  0.9202                  0.0233   0.6479        0.9742       0.7514
+    dyn   raw                   rf                  0.8420                  0.0606   0.7559        0.9874       0.8522
+    dyn   raw              svm_rbf                  0.8935                  0.0353   0.6971        0.9756       0.7711
+   full     -       majority_class                  0.5000                  0.0000   0.0000        0.5000       0.4124
+   full     - rule_EXEC_is_malware                  0.9451                  0.0000   0.9387        0.9451       0.9181
+   full  pca8               logreg                  0.9286                  0.0047   0.9119        0.9744       0.9544
+   full  pca8                   rf                  0.9619                  0.0088   0.9559        0.9941       0.9924
+   full  pca8              svm_rbf                  0.9627                  0.0040   0.9549        0.9882       0.9826
+   full   raw               logreg                  0.9736                  0.0059   0.9677        0.9965       0.9952
+   full   raw                   rf                  0.9716                  0.0038   0.9680        0.9972       0.9964
+   full   raw              svm_rbf                  0.9724                  0.0049   0.9680        0.9959       0.9947

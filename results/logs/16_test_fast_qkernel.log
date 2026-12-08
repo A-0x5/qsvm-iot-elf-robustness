@@ -1,0 +1,5 @@
+fast statevector == Qiskit (max |diff| < 1e-12) for linear/full entanglement, lambda in {0.02, 0.2, 1}
+
+real	0m1.341s
+user	0m1.261s
+sys	0m0.060s

@@ -1,0 +1,13 @@
+scope,cap,model,minus,dua_diff,dua_diff_ci,n_seeds
+"in-family, AT",0.1,qsvm_fidelity|pca8,svm_rbf|pca8,0.021333333333333336,0.05864955057842593,5
+"in-family, AT",0.1,qsvm_projected|pca8,svm_rbf|pca8,0.040000000000000015,0.03926486322955125,5
+"in-family, AT",0.25,qsvm_fidelity|pca8,svm_rbf|pca8,-0.041333333333333354,0.11668412222888228,5
+"in-family, AT",0.25,qsvm_projected|pca8,svm_rbf|pca8,0.03733333333333331,0.13834016770310897,5
+"new sources, undefended",0.1,qsvm_fidelity|pca8,svm_rbf|pca8,0.009333333333333334,0.025243775210929725,5
+"new sources, undefended",0.1,qsvm_projected|pca8,svm_rbf|pca8,0.014666666666666666,0.028912972644058295,5
+"new sources, undefended",0.25,qsvm_fidelity|pca8,svm_rbf|pca8,0.0,0.0,5
+"new sources, undefended",0.25,qsvm_projected|pca8,svm_rbf|pca8,0.0,0.0,5
+"new sources, AT",0.1,qsvm_fidelity|pca8,svm_rbf|pca8,0.026666666666666665,0.03926486322955121,5
+"new sources, AT",0.1,qsvm_projected|pca8,svm_rbf|pca8,0.09733333333333336,0.093212135267751,5
+"new sources, AT",0.25,qsvm_fidelity|pca8,svm_rbf|pca8,0.004,0.0074038536138607966,5
+"new sources, AT",0.25,qsvm_projected|pca8,svm_rbf|pca8,0.021333333333333336,0.018876197026430327,5

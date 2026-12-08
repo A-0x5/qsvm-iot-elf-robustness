@@ -1,0 +1,570 @@
+== Section 3: data and strata
+PASS  raw archive total: paper 5484  data 5484
+PASS  raw archive benign: paper 3214  data 3214
+PASS  raw archive malware: paper 2270  data 2270
+PASS  cleaned total: paper 5395  data 5395
+PASS  cleaned benign: paper 3167  data 3167
+PASS  cleaned malware: paper 2228  data 2228
+PASS  DYN stratum size: paper 3294  data 3294
+PASS  DYN benign: paper 3098  data 3098
+PASS  DYN malware: paper 196  data 196
+PASS  DYN malware Jiagu: paper 94  data 94
+PASS  DYN malware Other: paper 101  data 101
+PASS  DYN malware Generica: paper 1  data 1
+PASS  malware that are EXEC: paper 2032  data 2032
+PASS  every botnet-family file is EXEC 
+PASS  EXEC=>malware rule, full set: paper 0.945  data 0.94510
+PASS  EXEC=>malware rule, DYN: paper 0.5  data 0.50000
+PASS  RF predicts linkage from 549 features (BA): paper 0.985  data 0.98500
+PASS  constant kernel centred... uncentred alignment on DYN: paper 0.776  data 0.77615
+PASS  share of benign files that are VirusShare-named (case-insensitive): paper 0.21  data 0.2138
+PASS  DYN malware that are VirusShare-named (case-insensitive): paper 195  data 195
+PASS  malware named Bazaar_<md5>: paper 25  data 25
+PASS  malware named Contagio_<md5>: paper 11  data 11
+PASS  all Bazaar/Contagio-named files are malware of type EXEC 
+PASS  files with neither bare, VirusShare, Bazaar nor Contagio name: paper 0  data 0
+PASS  malware with a lowercase virusshare_ prefix: paper 43  data 43
+PASS  every benign file is bare-MD5 or VirusShare-named 
+== Section 4/5: protocol and attacks
+PASS  fidelity grid size: paper 36  data 36
+PASS  projected grid size: paper 144  data 144
+PASS  variant slots: paper 53472  data 53472
+PASS  applicable variants verified: paper 51390  data 51390
+PASS  verification failures: paper 0  data 0
+PASS  files not attackable by overlays: paper 73  data 73
+PASS  files not attackable by section injection: paper 128  data 128
+PASS  donor files: paper 300  data 300
+== Section 6.1: clean performance
+PASS  bootstrap diff full qsvm_fidelity|pca8: paper 0.0015  data 0.001495
+PASS    ci low: paper -0.0021  data -0.002143
+PASS    ci high: paper 0.0051  data 0.005136
+PASS  bootstrap diff full qsvm_projected|pca8: paper -0.0006  data -0.000565
+PASS    ci low: paper -0.0042  data -0.004237
+PASS    ci high: paper 0.0031  data 0.003098
+PASS  bootstrap diff dyn qsvm_fidelity|pca8: paper -0.0036  data -0.003613
+PASS    ci low: paper -0.0232  data -0.023160
+PASS    ci high: paper 0.0159  data 0.015920
+PASS  bootstrap diff dyn qsvm_projected|pca8: paper -0.0047  data -0.004746
+PASS    ci low: paper -0.0253  data -0.025320
+PASS    ci high: paper 0.0153  data 0.015280
+PASS  RF-8D minus SVM-RBF, full: paper -0.005  data -0.00496
+PASS  LR-8D minus SVM-RBF, full: paper -0.041  data -0.04113
+PASS  RF-8D minus SVM-RBF, DYN: paper -0.082  data -0.08243
+PASS  LR-8D minus SVM-RBF, DYN: paper -0.068  data -0.06801
+PASS  RF full p (bootstrap): paper 0.041  data 0.04090
+PASS  McNemar full significant seeds qsvm_fidelity|pca8: paper 0  data 0
+PASS  McNemar full significant seeds qsvm_projected|pca8: paper 0  data 0
+PASS  McNemar DYN significant seeds, fidelity: paper 2  data 2
+PASS  McNemar DYN significant seeds, projected: paper 3  data 3
+PASS  549-D classical, full: paper 0.972-0.974  data 0.97160-0.97360
+PASS  8-D quantum kernels, full: paper 0.965-0.967  data 0.96510-0.96710
+PASS  549-D LR, DYN: paper 0.92  data 0.92020
+PASS  549-D SVM-RBF, DYN (unrounded mean of the 5 seeds): paper 0.893  data 0.89348
+PASS  549-D RF, DYN: paper 0.842  data 0.84200
+PASS  8-D quantum kernels, DYN: paper 0.904-0.906  data 0.90440-0.90570
+PASS  8-D models incl. SVM-RBF, DYN (Section 6.2): paper 0.904-0.908  data 0.90440-0.90830
+PASS  QSVM rows use 5 seeds (no double counting) 
+== Section 6.2: threshold-free and dataset structure
+PASS  AUROC full, 8-D kernel models and SVM-RBF: paper 0.987-0.988  data 0.98720-0.98800
+PASS  AUROC full RF 8-D: paper 0.994  data 0.99410
+PASS  AUROC full 549-D: paper 0.996-0.997  data 0.99590-0.99720
+PASS  TPR@1% full QSVM-F (8-D): paper 0.858  data 0.85800
+PASS  TPR@1% full SVM-RBF (8-D): paper 0.879  data 0.87910
+PASS  TPR@1% full QSVM-P (8-D): paper 0.882  data 0.88220
+PASS  TPR@1% full RF (8-D): paper 0.91  data 0.91010
+PASS  DYN RF 8-D AUROC: paper 0.978  data 0.97840
+PASS  DYN RF 8-D AUPRC: paper 0.817  data 0.81680
+PASS  DYN RF 8-D TPR@5%: paper 0.892  data 0.89230
+PASS  DYN AUROC kernel SVMs: paper 0.953-0.958  data 0.95300-0.95800
+PASS  DYN AUPRC kernel SVMs: paper 0.486-0.611  data 0.48580-0.61100
+PASS  DYN TPR@5% kernel SVMs: paper 0.79-0.862  data 0.78970-0.86150
+PASS  1-NN BA full: paper 0.967  data 0.96660
+PASS  share test malware with neighbour >= 0.99, full: paper 0.595  data 0.59460
+PASS  share test benign with neighbour >= 0.99, full: paper 0.251  data 0.25080
+PASS  DYN entropy-only tree: paper 0.773  data 0.77270
+PASS  DYN size-only tree: paper 0.784  data 0.78370
+PASS  full entropy-only tree: paper 0.873  data 0.87320
+PASS  least similar third, 8-D kernel models: paper 0.84-0.85  data 0.8403-0.8516
+PASS  other two thirds, 8-D kernel models: paper 0.97-0.99  data 0.9650-0.9872
+== Section 6.4: kernel diagnostics
+PASS  fidelity off-diag mean at 0.02: paper 0.96  data 0.9615
+PASS  fidelity off-diag mean at 1.0: paper 0.04  data 0.0433
+PASS  fidelity eff. rank at 0.02: paper 1.2  data 1.244
+PASS  fidelity eff. rank at 1.0: paper 179  data 179.18
+PASS  projected off-diag mean: paper 0.39-0.43  data 0.3882-0.4317
+PASS  g_CQ over both settings: paper 1.7-11.4  data 1.692-11.394
+== Section 6.5: robustness
+PASS  benign-bytes ASR full budget 1.0 qsvm_projected|pca8: paper 0.73  data 0.7296
+PASS  benign-bytes ASR full budget 1.0 qsvm_fidelity|pca8: paper 0.88  data 0.8848
+PASS  benign-bytes ASR full budget 1.0 svm_rbf|pca8: paper 0.81  data 0.8086
+PASS  benign-bytes ASR full budget 1.0 rf|pca8: paper 0.87  data 0.8725
+PASS  benign-strings ASR full budget 1.0 qsvm_projected|pca8: paper 0.96  data 0.9647
+PASS  benign-strings ASR full budget 1.0 qsvm_fidelity|pca8: paper 0.97  data 0.9732
+PASS  benign-strings ASR full budget 1.0 svm_rbf|pca8: paper 0.99  data 0.9869
+PASS  benign-strings ASR full budget 1.0 rf|pca8: paper 0.89  data 0.8851
+PASS  LR benign-strings ASR full budget 1.0: paper 0.0  data 0.00000
+PASS  oracle <=0.5 quantum kernels: paper 0.98-0.98  data 0.9782-0.9827
+PASS  oracle <=0.5 SVM-RBF: paper 0.997  data 0.99710
+PASS  oracle <=0.5 RF 8-D: paper 0.85  data 0.8461
+PASS  oracle <=0.5 LR 8-D: paper 0.28  data 0.2831
+PASS  oracle <=1.0 LR raw: paper 0.67  data 0.6693
+PASS  oracle <=1.0: every other model >= 0.92 (min 0.9289)
+PASS  paired comparisons: paper 216  data 216
+PASS  significant after Holm: paper 88  data 88
+PASS  consistent: paper 27  data 27
+PASS  projected vs SVM-RBF, random bytes 0.5: projected: paper 0.066  data 0.06620
+PASS    SVM-RBF: paper 0.415  data 0.41540
+PASS  fidelity vs SVM-RBF, benign bytes 1.0: fidelity: paper 0.889  data 0.88870
+PASS    SVM-RBF: paper 0.804  data 0.80370
+PASS  fidelity vs SVM-RBF, section injection 1.0: fidelity: paper 0.905  data 0.90520
+PASS    SVM-RBF: paper 0.822  data 0.82190
+PASS  DYN strings 0.1 qsvm_fidelity|pca8: paper 0.695  data 0.69520
+PASS    SVM-RBF: paper 0.27  data 0.26990
+PASS  DYN strings 0.1 qsvm_projected|pca8: paper 0.61  data 0.61010
+PASS    SVM-RBF: paper 0.266  data 0.26590
+PASS  oracle <=0.5: three kernel SVMs all >= 0.97 
+PASS  transfer rate, cap 0.05, quantum kernels: paper 0.53-0.53  data 0.5274-0.5294
+PASS  transfer rate, caps 0.1-0.5, quantum kernels: paper 0.7-0.76  data 0.7022-0.7627
+PASS  transfer rate, cap 1.0, quantum kernels: paper 0.9-0.92  data 0.8978-0.9212
+PASS  random-variant rate, caps 0.05-0.5: paper 0.19-0.28  data 0.1936-0.2825
+PASS  random-variant rate, cap 1.0: paper 0.34-0.38  data 0.3399-0.3843
+== Section 6.6: unseen families
+PASS  Mirai/Gafgyt/Tsunami recall >= 0.90 for every model (min 0.9001)
+PASS  quantum kernels on Mirai/Gafgyt/Tsunami: paper 0.965-0.993  data 0.96520-0.99290
+PASS  recall drop 'Other' (points/100): paper 0.08-0.32  data 0.0774-0.3229
+PASS  recall drop 'Jiagu' (points/100): paper 0.01-0.5  data 0.0106-0.5001
+== Section 6.7: provenance
+PASS  FPR VirusShare-named, full: paper 0.11-0.14  data 0.1148-0.1355
+PASS  FPR VirusShare-named, DYN: paper 0.27-0.32  data 0.2728-0.3192
+PASS  FPR bare, full: paper 0.006-0.01  data 0.00605-0.01002
+PASS  FPR bare, DYN: paper 0.005-0.008  data 0.00486-0.00774
+PASS  matched BA full (8-D QSVM, SVM-RBF, RF): paper 0.87-0.89  data 0.8737-0.8900
+PASS  matched BA DYN (8-D QSVM, SVM-RBF, RF): paper 0.79-0.81  data 0.7861-0.8099
+== Section 6.3: ablations
+PASS  depth, linear entanglement: paper 31  data 31
+PASS  CNOT count, linear entanglement: paper 28  data 28
+PASS  depth, full entanglement: paper 67  data 67
+PASS  CNOT count, full entanglement: paper 112  data 112
+PASS  all four ablation cells use 5 seeds 
+PASS  fidelity, full set, full-minus-linear: paper -0.005  data -0.00457
+PASS    seeds where full entanglement is worse: paper 5  data 5
+PASS  other three cells: |difference| <= 0.0025 and interval contains 0 
+PASS  AUROC change <= 0.008 in every cell (max 0.0078)
+PASS  full, 1e4 shots: paper -0.001  data -0.00059
+PASS    interval: paper 0.004  data 0.00353
+PASS  full, 1e3 shots: paper -0.006  data -0.00563
+PASS  full, 1e2 shots: paper -0.024  data -0.02380
+PASS  DYN, 1e5 shots: paper -0.043  data -0.04334
+PASS    interval: paper 0.054  data 0.05383
+PASS  DYN, 1e2 shots: paper -0.12  data -0.1182
+PASS    interval: paper 0.07  data 0.0671
+PASS  DYN entry RMSE at 1e5 shots: paper 0.001  data 0.00113
+PASS  DYN loss across shots (0.04 to 0.12): paper 0.04-0.12  data 0.0433-0.1182
+PASS  selected C on DYN (fidelity): paper 100-10000  data 100.00-10000.00
+PASS  selected C on the full set (fidelity): paper 10-10  data 10.00-10.00
+PASS  exact-shot rerun reproduces stored fidelity result (dyn) 
+PASS  exact-shot rerun reproduces stored fidelity result (full) 
+== Section 6.4: adaptive attacker (E16) and 6.5: RKHS geometry (E17)
+PASS  ES at cap 0.1, full, kernel models (0.97-0.98): paper 0.97-0.98  data 0.9730-0.9804
+PASS  oracle at cap 0.1, full, kernel models (0.34-0.41): paper 0.34-0.41  data 0.3446-0.4146
+PASS  random search at cap 0.1, full (0.940-0.955): paper 0.94-0.955  data 0.93970-0.95500
+PASS  ES at cap 0.05, full (0.68-0.74): paper 0.68-0.74  data 0.6763-0.7411
+PASS  oracle at cap 0.05, full (0.06-0.13): paper 0.06-0.13  data 0.0578-0.1325
+PASS  ES at cap 0.25, full (1.00): paper 1.0-1.0  data 1.0000-1.0000
+PASS  feedback gain at cap 0.05, full (0.03-0.10): paper 0.03-0.1  data 0.0330-0.0952
+PASS    intervals at 0.05 exclude zero 
+PASS  feedback gain at cap 0.1, full (about 0.03): paper 0.03-0.03  data 0.0302-0.0302
+PASS    intervals at 0.1 include zero 
+PASS  QSVM-F minus SVM-RBF, full, cap 0.1: mean: paper -0.002  data -0.00190
+PASS    interval: paper 0.021  data 0.02140
+PASS  QSVM-F minus SVM-RBF, full, cap 0.05: mean: paper -0.067  data -0.06660
+PASS    interval: paper 0.096  data 0.09640
+PASS  QSVM-P minus SVM-RBF, full, cap 0.1: mean: paper 0.006  data 0.00590
+PASS    interval: paper 0.021  data 0.02070
+PASS  QSVM-P minus SVM-RBF, full, cap 0.05: mean: paper -0.007  data -0.00710
+PASS    interval: paper 0.135  data 0.13510
+PASS  pairs QSVM-F vs SVM-RBF (full): paper 2047  data 2047
+PASS  pairs QSVM-P vs SVM-RBF (full): paper 2048  data 2048
+PASS  quantum minus RBF difference is 0 at caps 0.25 and 0.5 (full) 
+PASS  DYN QSVM-F minus RBF, cap 0.1: paper -0.014  data -0.01400
+PASS    interval: paper 0.061  data 0.06100
+PASS  DYN QSVM-P minus RBF, cap 0.1: paper -0.004  data -0.00410
+PASS    interval: paper 0.093  data 0.09300
+PASS  RF-549D ES, full, cap 0.05: paper 0.05  data 0.0474
+PASS  RF-549D ES, full, cap 0.1: paper 0.14  data 0.1408
+PASS  RF-549D ES, full, cap 0.25: paper 0.65  data 0.6548
+PASS  RF-549D ES, full, cap 0.5: paper 0.98  data 0.9838
+PASS  SVM-RBF-549D ES, full (0.80-1.00): paper 0.8-1.0  data 0.7988-1.0000
+PASS  RF minus SVM-RBF-549D, cap 0.1: paper -0.845  data -0.84510
+PASS    interval: paper 0.029  data 0.02930
+PASS  RF-549D, Q=384 estimate at cap 0.1: paper 0.21  data 0.2147
+PASS  RF-549D, Q=384 estimate at cap 0.25: paper 0.91  data 0.9096
+PASS  RF-549D, feedback gain at cap 0.25: mean: paper 0.42  data 0.4195
+PASS    interval: paper 0.08  data 0.0816
+PASS  LR 8-D ES at cap 0.05: paper 0.04  data 0.0373
+PASS  LR 8-D ES at cap 0.1: paper 0.42  data 0.4153
+PASS  LR 8-D Q=384 estimate at cap 0.1: paper 0.58  data 0.5825
+PASS  LR 8-D ES at cap 0.25: paper 0.997  data 0.99710
+PASS  ASR is non-decreasing in the cap for every setting x model x method 
+PASS  adaptive ES is never below random search (paired mean >= 0 in every cell) 
+PASS  Q=384 estimate >= Q=96 in every cell 
+PASS  verified successes: paper 1591  data 1591
+PASS    of which DYN: paper 791  data 791
+PASS  all verified successes semantic_ok and evading on the real pipeline 
+PASS  max |score difference| <= 1.1e-9 (max 1.020e-09)
+PASS  adaptive successes of the three kernels (bound check): paper 24746  data 24746
+PASS    violations of the Cauchy-Schwarz bound: paper 0  data 0
+PASS  full: median RKHS margin (0.044-0.052): paper 0.044-0.052  data 0.04420-0.05200
+PASS  full: d_H of evading files at cap 0.1 (1.25-1.34): paper 1.25-1.34  data 1.2493-1.3360
+PASS  full: median efficiency at cap 0.1 (0.038-0.049): paper 0.038-0.049  data 0.03760-0.04910
+PASS  full: 1/efficiency (20-27): paper 20-27  data 20.37-26.60
+PASS  DYN: median RKHS margin (0.003-0.028): paper 0.003-0.028  data 0.00280-0.02820
+PASS  DYN: d_H at cap 0.1 (0.27-0.66): paper 0.27-0.66  data 0.2694-0.6643
+PASS  full: median retained kernel mass (-8% to 5%): paper -0.08-0.05  data -0.0791-0.0462
+PASS  full: share of evasions keeping < 10% (60-74%): paper 0.6-0.74  data 0.6030-0.7385
+PASS  full: bias (-0.79 to -0.61): paper -0.79--0.61  data -0.7858--0.6096
+PASS  DYN: median retained mass (60-93%): paper 0.6-0.93  data 0.6034-0.9259
+PASS  Spearman margin vs cap needed, full (-0.13 to -0.04): paper -0.13--0.04  data -0.1346--0.0425
+PASS  Spearman margin vs cap needed, DYN (0.00 to 0.39): paper 0.0-0.39  data 0.0018-0.3864
+PASS  E18 qsvm_fidelity|pca8 cap 0.1 undefended DUA: paper 0.03  data 0.0267
+PASS  E18 qsvm_fidelity|pca8 cap 0.1 AT DUA: paper 0.92  data 0.9240
+PASS  E18 qsvm_fidelity|pca8 cap 0.1 paired gain: paper 0.9  data 0.8973
+PASS  E18 qsvm_fidelity|pca8 cap 0.1 paired gain, wider half-width (E20) of the t-CI and the two bootstraps: paper 0.05  data 0.0532
+PASS  E18 qsvm_projected|pca8 cap 0.1 undefended DUA: paper 0.02  data 0.0240
+PASS  E18 qsvm_projected|pca8 cap 0.1 AT DUA: paper 0.94  data 0.9427
+PASS  E18 qsvm_projected|pca8 cap 0.1 paired gain: paper 0.92  data 0.9187
+PASS  E18 qsvm_projected|pca8 cap 0.1 paired gain, wider half-width (E20) of the t-CI and the two bootstraps: paper 0.03  data 0.0338
+PASS  E18 svm_rbf|pca8 cap 0.1 undefended DUA: paper 0.03  data 0.0253
+PASS  E18 svm_rbf|pca8 cap 0.1 AT DUA: paper 0.9  data 0.9027
+PASS  E18 svm_rbf|pca8 cap 0.1 paired gain: paper 0.88  data 0.8773
+PASS  E18 svm_rbf|pca8 cap 0.1 paired gain, wider half-width (E20) of the t-CI and the two bootstraps: paper 0.03  data 0.0256
+PASS  E18 rf|raw cap 0.1 undefended DUA: paper 0.84  data 0.8360
+PASS  E18 rf|raw cap 0.1 AT DUA: paper 0.95  data 0.9547
+PASS  E18 rf|raw cap 0.1 paired gain: paper 0.12  data 0.1187
+PASS  E18 rf|raw cap 0.1 paired gain, wider half-width (E20) of the t-CI and the two bootstraps: paper 0.05  data 0.0491
+PASS  E18 gain condition at 0.1: paired CI excludes 0 and Q384 gain CI excludes 0, all four models 
+PASS  E18 kernels AT DUA at cap 0.25 (0.73-0.80): paper 0.73-0.8  data 0.7253-0.8040
+PASS  E18 kernels AT DUA at cap 0.5 (0.54-0.64): paper 0.54-0.64  data 0.5427-0.6427
+PASS  E18 kernels undefended DUA at 0.25 and 0.5 (0.00): paper 0.0-0.0  data 0.0000-0.0000
+PASS  E18 Q384 kernels cap 0.1 (0.85-0.92): paper 0.85-0.92  data 0.8544-0.9240
+PASS  E18 Q384 kernels cap 0.25 (0.57-0.64): paper 0.57-0.64  data 0.5652-0.6384
+PASS  E18 Q384 kernels cap 0.5 (0.35-0.47): paper 0.35-0.47  data 0.3527-0.4658
+PASS  E18 clean balanced-accuracy change qsvm_fidelity|pca8: paper -0.005  data -0.00476
+PASS    CI: paper 0.004  data 0.00408
+PASS  E18 clean balanced-accuracy change qsvm_projected|pca8: paper -0.008  data -0.00776
+PASS    CI: paper 0.004  data 0.00444
+PASS  E18 clean balanced-accuracy change svm_rbf|pca8: paper -0.004  data -0.00401
+PASS    CI: paper 0.004  data 0.00393
+PASS  E18 clean balanced-accuracy change rf|raw: paper 0.003  data 0.00339
+PASS    CI: paper 0.003  data 0.00311
+PASS  E18 clean FPR change qsvm_fidelity|pca8: paper 0.017  data 0.01672
+PASS    CI: paper 0.01  data 0.00965
+PASS  E18 clean FPR change qsvm_projected|pca8: paper 0.02  data 0.01956
+PASS    CI: paper 0.008  data 0.00778
+PASS  E18 clean FPR change svm_rbf|pca8: paper 0.011  data 0.01073
+PASS    CI: paper 0.005  data 0.00488
+PASS  E18 clean FPR change rf|raw: paper 0.002  data 0.00221
+PASS    CI: paper 0.003  data 0.00297
+PASS  E18 padded-benign FPR (cap 0.25) undefended kernels (0.03): paper 0.03-0.03  data 0.0293-0.0320
+PASS  E18 padded-benign FPR (cap 0.25) AT kernels (0.06-0.07): paper 0.06-0.07  data 0.0587-0.0667
+PASS  E18 padded-benign FPR RF undefended: paper 0.013  data 0.01333
+PASS  E18 padded-benign FPR RF AT: paper 0.024  data 0.02400
+PASS  E18 150 evaluation files per split, 5 splits 
+PASS  E19(A) oracle b<=0.5 undefended qsvm_fidelity|pca8: paper 0.98  data 0.9827
+PASS  E19(A) oracle b<=0.5 AT qsvm_fidelity|pca8: paper 0.17  data 0.1673
+PASS  E19(A) oracle b<=0.5 undefended qsvm_projected|pca8: paper 0.98  data 0.9782
+PASS  E19(A) oracle b<=0.5 AT qsvm_projected|pca8: paper 0.13  data 0.1310
+PASS  E19(A) oracle b<=0.5 undefended svm_rbf|pca8: paper 1.0  data 0.9971
+PASS  E19(A) oracle b<=0.5 AT svm_rbf|pca8: paper 0.13  data 0.1255
+PASS  E19(A) oracle b<=0.5 undefended rf|raw: paper 0.83  data 0.8253
+PASS  E19(A) oracle b<=0.5 AT rf|raw: paper 0.02  data 0.0242
+PASS  E19(A) oracle b<=1 AT qsvm_fidelity|pca8: paper 0.63  data 0.6256
+PASS  E19(A) oracle b<=1 AT qsvm_projected|pca8: paper 0.52  data 0.5196
+PASS  E19(A) oracle b<=1 AT svm_rbf|pca8: paper 0.51  data 0.5145
+PASS  E19(A) oracle b<=1 AT rf|raw: paper 0.08  data 0.0830
+PASS  E19(A) oracle b<=2 AT qsvm_fidelity|pca8: paper 0.96  data 0.9580
+PASS  E19(A) oracle b<=2 AT qsvm_projected|pca8: paper 0.88  data 0.8827
+PASS  E19(A) oracle b<=2 AT svm_rbf|pca8: paper 0.89  data 0.8920
+PASS  E19(A) oracle b<=2 AT rf|raw: paper 0.54  data 0.5399
+PASS  E19(A) oracle b<=2 QSVM-F difference: paper -0.04  data -0.0420
+PASS    CI: paper 0.05  data 0.0482
+PASS  E19(B) qsvm_fidelity|pca8 new sources AT DUA cap 0.1: paper 0.12  data 0.1187
+PASS  E19(B) qsvm_fidelity|pca8 new sources AT DUA cap 0.25: paper 0.01  data 0.0053
+PASS  E19(B) qsvm_fidelity|pca8 in-family AT DUA cap 0.1: paper 0.92  data 0.9240
+PASS  E19(B) qsvm_fidelity|pca8 in-family AT DUA cap 0.25: paper 0.73  data 0.7253
+PASS  E19(B) qsvm_fidelity|pca8 new sources undefended DUA cap 0.1: paper 0.03  data 0.0293
+PASS  E19(B) qsvm_fidelity|pca8 paired gain cap 0.1: paper 0.09  data 0.0893
+PASS    CI: paper 0.03  data 0.0266
+PASS  E19(B) qsvm_projected|pca8 new sources AT DUA cap 0.1: paper 0.19  data 0.1893
+PASS  E19(B) qsvm_projected|pca8 new sources AT DUA cap 0.25: paper 0.02  data 0.0227
+PASS  E19(B) qsvm_projected|pca8 in-family AT DUA cap 0.1: paper 0.94  data 0.9427
+PASS  E19(B) qsvm_projected|pca8 in-family AT DUA cap 0.25: paper 0.8  data 0.8040
+PASS  E19(B) qsvm_projected|pca8 new sources undefended DUA cap 0.1: paper 0.03  data 0.0347
+PASS  E19(B) qsvm_projected|pca8 paired gain cap 0.1: paper 0.15  data 0.1547
+PASS    CI: paper 0.09  data 0.0881
+PASS  E19(B) svm_rbf|pca8 new sources AT DUA cap 0.1: paper 0.09  data 0.0920
+PASS  E19(B) svm_rbf|pca8 new sources AT DUA cap 0.25: paper 0.0  data 0.0013
+PASS  E19(B) svm_rbf|pca8 in-family AT DUA cap 0.1: paper 0.9  data 0.9027
+PASS  E19(B) svm_rbf|pca8 in-family AT DUA cap 0.25: paper 0.77  data 0.7667
+PASS  E19(B) svm_rbf|pca8 new sources undefended DUA cap 0.1: paper 0.02  data 0.0200
+PASS  E19(B) svm_rbf|pca8 paired gain cap 0.1: paper 0.07  data 0.0720
+PASS    CI: paper 0.04  data 0.0367
+PASS  E19(B) random control, new sources, AT DUA cap 0.1 qsvm_fidelity|pca8: paper 0.49  data 0.4867
+PASS  E19(B) random control, new sources, AT DUA cap 0.1 qsvm_projected|pca8: paper 0.6  data 0.6027
+PASS  E19(B) random control, new sources, AT DUA cap 0.1 svm_rbf|pca8: paper 0.34  data 0.3440
+PASS  E19(B) RF AT DUA cap 0.1: paper 0.95  data 0.9507
+PASS  E19(B) RF AT DUA cap 0.25: paper 0.93  data 0.9333
+PASS  E19(B) RF undefended DUA cap 0.1: paper 0.89  data 0.8947
+PASS  E19(B) RF undefended DUA cap 0.25: paper 0.51  data 0.5067
+PASS  E19(B) RF paired gain cap 0.25: paper 0.43  data 0.4267
+PASS    CI: paper 0.05  data 0.0483
+PASS  E19(B) 150 files per split x 5 splits 
+PASS  E19(C) padded FPR, new sources, AT kernels (0.05-0.06): paper 0.05-0.06  data 0.0493-0.0600
+PASS  E19(C) padded FPR, new sources, undefended kernels (0.03-0.04): paper 0.03-0.04  data 0.0280-0.0413
+PASS  E19 quantum minus RBF, in-family, AT, cap 0.1, qsvm_fidelity|pca8: paper 0.02  data 0.0213
+PASS    CI: paper 0.06  data 0.0586
+PASS  E19 quantum minus RBF, in-family, AT, cap 0.1, qsvm_projected|pca8: paper 0.04  data 0.0400
+PASS    CI: paper 0.04  data 0.0393
+PASS  E19 quantum minus RBF, new sources, AT, cap 0.1, qsvm_fidelity|pca8: paper 0.03  data 0.0267
+PASS    CI: paper 0.04  data 0.0393
+PASS  E19 quantum minus RBF, new sources, AT, cap 0.1, qsvm_projected|pca8: paper 0.1  data 0.0973
+PASS    CI: paper 0.09  data 0.0932
+PASS  E19 quantum minus RBF at cap 0.25 at most 0.04 in absolute value (in-family AT and new sources AT) 
+PASS  E19 share of successes dominated by Zipf, AT kernels (0.86-0.98): paper 0.86-0.98  data 0.8624-0.9833
+PASS  E19 training payloads sampled: paper 3000  data 3000
+PASS  E19 training payloads with entropy < 3 bits: paper 0.32  data 0.3217
+PASS  E19 training low-entropy payloads whose top byte is NUL/sled: paper 1.0  data 1.0000
+PASS  E19 number of kernel cells with 300 sampled payloads: paper 6  data 6
+PASS  E19 AT kernels: share of success payloads below 3 bits (0.41-0.54): paper 0.41-0.54  data 0.4100-0.5433
+PASS  E19 AT kernels: top byte NUL/sled in at most 1.5% of low-entropy success payloads 
+PASS  E19 closed form: 960 triples, max relative difference 3e-16 
+PASS  abstract: QSVM-F cap 0.1 undefended -> AT: paper 0.03  data 0.0267
+PASS  conclusion: 8-D models AT DUA at 0.1 (0.90-0.94): paper 0.9-0.94  data 0.9027-0.9427
+PASS  conclusion: max clean balanced-accuracy loss: paper 0.008  data 0.00776
+PASS  conclusion: kernels new-source DUA at 0.1 (0.09-0.19): paper 0.09-0.19  data 0.0920-0.1893
+PASS  E20 8-D models + RF 8-D ASR at cap 0.1 (0.973-0.980): paper 0.973-0.98  data 0.97300-0.98040
+PASS  E20 those models: wider half-width at most 0.020 at cap 0.1 
+PASS  E20 RF 549-D ASR cap 0.1: paper 0.141  data 0.14077
+PASS    wider half-width: paper 0.035  data 0.03516
+PASS  E20 RF 549-D ASR cap 0.25: paper 0.655  data 0.65479
+PASS    wider half-width: paper 0.082  data 0.08186
+PASS  E20 LR 8-D ASR cap 0.1: paper 0.415  data 0.41525
+PASS    wider half-width: paper 0.186  data 0.18559
+PASS  E20 qsvm_fidelity|pca8 minus RBF cap 0.1 wider half-width: paper 0.021  data 0.02140
+PASS  E20 qsvm_fidelity|pca8 minus RBF cap 0.1 interval contains 0 
+PASS  E20 qsvm_projected|pca8 minus RBF cap 0.1 wider half-width: paper 0.021  data 0.02066
+PASS  E20 qsvm_projected|pca8 minus RBF cap 0.1 interval contains 0 
+PASS  E20 fidelity minus RBF cap 0.05 wider half-width: paper 0.096  data 0.09643
+PASS  E20 projected minus RBF cap 0.05 wider half-width: paper 0.135  data 0.13507
+PASS  E20 2x2 RF 549-D minus 8-D cap 0.1: paper -0.855  data -0.85498
+PASS    half: paper 0.027  data 0.02746
+PASS  E20 2x2 SVM-RBF 549-D minus 8-D cap 0.1: paper 0.005  data 0.00520
+PASS    half: paper 0.017  data 0.01726
+PASS  E20 2x2 interaction cap 0.1: paper -0.86  data -0.86018
+PASS    half: paper 0.032  data 0.03176
+PASS  E20 2x2 interaction cap 0.25: paper -0.352  data -0.35187
+PASS    half: paper 0.084  data 0.08388
+PASS  E20 2x2 RF cap 0.25: paper -0.352  data -0.35187
+PASS  E20 2x2 files detected clean by all four models: paper 1376  data 1376
+PASS  E20 kernels AUROC under random padding 0.1 (0.986): paper 0.986-0.986  data 0.98565-0.98590
+PASS  E20 kernels recall@1%FPR clean (0.86-0.89): paper 0.86-0.89  data 0.8620-0.8872
+PASS  E20 kernels recall@1%FPR random padding 0.1 (0.81-0.85): paper 0.81-0.85  data 0.8114-0.8489
+PASS  E20 kernels AUROC benign strings 0.5 (0.87): paper 0.87-0.87  data 0.8665-0.8715
+PASS  E20 kernels recall@1%FPR benign strings 0.5 (0.02-0.03): paper 0.02-0.03  data 0.0177-0.0348
+PASS  E20 RF 549-D AUROC benign strings 0.5: paper 0.98  data 0.9827
+PASS  E20 RF 549-D recall@1%FPR benign strings 0.5: paper 0.46  data 0.4570
+PASS  E20 entropy tree clean balanced accuracy: paper 0.873  data 0.87316
+PASS  E20 entropy tree random padding 0.1: paper 0.61  data 0.6095
+PASS  E20 size tree clean balanced accuracy: paper 0.632  data 0.63166
+PASS  E20 size tree random padding 0.1: paper 0.631  data 0.63091
+PASS  E21 balanced accuracy drop svm_rbf|pca8: paper 0.014  data 0.01385
+PASS    t-half: paper 0.019  data 0.01932
+PASS  E21 balanced accuracy drop qsvm_fidelity|pca8: paper 0.012  data 0.01226
+PASS    t-half: paper 0.014  data 0.01439
+PASS  E21 balanced accuracy drop qsvm_projected|pca8: paper 0.009  data 0.00880
+PASS    t-half: paper 0.012  data 0.01206
+PASS  E21 balanced accuracy drop rf|raw: paper 0.003  data 0.00321
+PASS    t-half: paper 0.009  data 0.00944
+PASS  E21 models with a drop of at least 0.01 (of 8): paper 2  data 2
+PASS  E21 AUROC drops at most 0.008 
+PASS  E21 recall@1%FPR random qsvm_fidelity|pca8: paper 0.86  data 0.8620
+PASS    grouped: paper 0.72  data 0.7238
+PASS  E21 recall@1%FPR random qsvm_projected|pca8: paper 0.89  data 0.8872
+PASS    grouped: paper 0.77  data 0.7667
+PASS  E21 recall@1%FPR random svm_rbf|pca8: paper 0.88  data 0.8836
+PASS    grouped: paper 0.65  data 0.6467
+PASS  E21 recall@1%FPR random rf|raw: paper 0.95  data 0.9461
+PASS    grouped: paper 0.88  data 0.8764
+PASS  E21 recall@1%FPR paired intervals include zero for the three 8-D models and RF 549-D 
+PASS  E21 qsvm_fidelity|pca8 - svm_rbf|pca8 (grouped): paper 0.003  data 0.00295
+PASS    lo: paper -0.004  data -0.00449
+PASS    hi: paper 0.01  data 0.01038
+PASS  E21 qsvm_projected|pca8 - svm_rbf|pca8 (grouped): paper 0.004  data 0.00443
+PASS    lo: paper -0.001  data -0.00139
+PASS    hi: paper 0.01  data 0.01024
+PASS  E21 grouped ASR cap 0.1 qsvm_fidelity|pca8: paper 0.984  data 0.98385
+PASS  E21 grouped ASR cap 0.1 qsvm_projected|pca8: paper 0.98  data 0.97965
+PASS  E21 grouped ASR cap 0.1 svm_rbf|pca8: paper 0.978  data 0.97750
+PASS  E21 grouped ASR RF 549-D cap 0.1: paper 0.165  data 0.16540
+PASS    lo: paper 0.04  data 0.04012
+PASS    hi: paper 0.291  data 0.29069
+PASS  E21 grouped ASR RF 549-D cap 0.25: paper 0.669  data 0.66860
+PASS    lo: paper 0.469  data 0.46879
+PASS    hi: paper 0.868  data 0.86840
+PASS  E21 grouped ASR diff qsvm_fidelity|pca8 cap 0.1: paper 0.007  data 0.00678
+PASS    lo: paper -0.005  data -0.00452
+PASS    hi: paper 0.018  data 0.01807
+PASS  E21 grouped ASR diff qsvm_projected|pca8 cap 0.1: paper 0.002  data 0.00200
+PASS    lo: paper -0.009  data -0.00913
+PASS    hi: paper 0.013  data 0.01312
+PASS  E21 grouped ASR kernels and RBF at cap 0.25 (1.000): paper 1.0-1.0  data 1.00000-1.00000
+PASS  E21 attacked test malware per grouped split (345-397): paper 345-397  data 345.00-397.00
+PASS  E22 product-map clean balanced accuracy: paper 0.961  data 0.96149
+PASS  E22 QSVM-F clean balanced accuracy: paper 0.967  data 0.96713
+PASS  E22 clean balanced accuracy difference: paper -0.006  data -0.00563
+PASS    t-half: paper 0.003  data 0.00329
+PASS  E22 AUROC product: paper 0.986  data 0.98641
+PASS  E22 AUROC fidelity: paper 0.988  data 0.98802
+PASS  E22 ASR diff cap 0.1: paper 0.011  data 0.01103
+PASS    lo: paper -0.009  data -0.00926
+PASS    hi: paper 0.031  data 0.03131
+PASS  E22 files: paper 1406  data 1406
+PASS  E22 ASR diff cap 0.25: paper 0.0  data 0.00000
+PASS  E22 ASR diff cap 0.05 wider half-width (0.20): paper 0.2  data 0.2025
+PASS  E23 QSVM-P mean clean change: paper -0.0005  data -0.000490
+PASS  E23 QSVM-P largest split change: paper 0.003  data 0.002990
+PASS  E23 SVM-RBF mean clean change: paper -0.0003  data -0.000280
+PASS  E23 SVM-RBF largest split change: paper 0.0013  data 0.001340
+PASS  E23 RF mean clean change: paper 0.0006  data 0.000560
+PASS  E23 RF largest split change: paper 0.0037  data 0.003710
+PASS  E23 spread over draws at most 0.002 (rounded) 
+PASS  E23 abstract: clean change at most 0.004 in every split 
+PASS  E23 QSVM-P share of draws with a new configuration (68%): paper 0.68  data 0.6833
+PASS  E23 SVM-RBF share (27%): paper 0.27  data 0.2667
+PASS  E23 QSVM-P ASR change: paper 0.008  data 0.00831
+PASS    lo: paper -0.01  data -0.00957
+PASS    hi: paper 0.026  data 0.02620
+PASS  E23 forest ASR change: paper -0.063  data -0.06348
+PASS    lo: paper -0.106  data -0.10584
+PASS    hi: paper -0.021  data -0.02111
+PASS  E23 forest point estimate inside 0.1, interval not 
+PASS  E23 QSVM-P per-split change (0.012-0.013): paper 0.012-0.013  data 0.01235-0.01259
+PASS  E23 SVM-RBF splits with a new draw-0 configuration: paper 0  data 0
+PASS  E23 forest stored ASR (0.13-0.17): paper 0.13-0.17  data 0.1281-0.1679
+PASS  E23 forest equal-budget ASR (0.06-0.12): paper 0.06-0.12  data 0.0616-0.1228
+PASS  E24 QSVM-F gain cap 0.1: paper -0.006  data -0.00556
+PASS    lo: paper -0.02  data -0.02010
+PASS    hi: paper 0.009  data 0.00898
+PASS  E24 QSVM-F rule not met (interval includes 0) 
+PASS  E24 QSVM-P gain cap 0.1: paper -0.003  data -0.00333
+PASS    lo: paper -0.025  data -0.02485
+PASS    hi: paper 0.018  data 0.01818
+PASS  E24 QSVM-P rule not met (interval includes 0) 
+PASS  E24 SVM-RBF gain cap 0.1: paper -0.015  data -0.01500
+PASS    lo: paper -0.04  data -0.03984
+PASS    hi: paper 0.01  data 0.00984
+PASS  E24 SVM-RBF rule not met (interval includes 0) 
+PASS  E24 RF gain cap 0.1: paper -0.003  data -0.00333
+PASS    lo: paper -0.012  data -0.01161
+PASS    hi: paper 0.005  data 0.00495
+PASS  E24 RF rule not met (interval includes 0) 
+PASS  E24 in-family pooled DUA, 8-D (0.74-0.75): paper 0.74-0.75  data 0.7367-0.7517
+PASS  E24 LOSO pooled DUA, 8-D (0.72-0.75): paper 0.72-0.75  data 0.7217-0.7483
+PASS  E24 undefended pooled DUA, 8-D (0.57-0.63): paper 0.57-0.63  data 0.5672-0.6272
+PASS  E24 forest pooled DUA in-family (0.96): paper 0.96  data 0.9550
+PASS    LOSO (0.95): paper 0.95  data 0.9517
+PASS    undefended (0.91): paper 0.91  data 0.9117
+PASS  E24 zipf undefended kernels (0.02-0.04): paper 0.02-0.04  data 0.0200-0.0378
+PASS  E24 zipf in-family (0.05-0.11): paper 0.05-0.11  data 0.0533-0.1111
+PASS  E24 zipf LOSO (0.06-0.13): paper 0.06-0.13  data 0.0578-0.1333
+PASS  E24 zipf gains (+0.004 to +0.022): paper 0.004-0.022  data 0.00444-0.02222
+PASS  E24 forest zipf LOSO (0.94): paper 0.94  data 0.9444
+PASS    undefended (0.83): paper 0.83  data 0.8333
+PASS  E24 other sources, undefended kernels (0.64-0.96): paper 0.64-0.96  data 0.6378-0.9556
+PASS  E24 other sources, both defences, kernels (0.92-0.97): paper 0.92-0.97  data 0.9178-0.9711
+PASS  E24 qsvm_fidelity|pca8 gain cap 0.25: paper -0.071  data -0.07111
+PASS    lo: paper -0.189  data -0.18890
+PASS    hi: paper 0.047  data 0.04667
+PASS  E24 qsvm_projected|pca8 gain cap 0.25: paper -0.068  data -0.06833
+PASS    lo: paper -0.18  data -0.17966
+PASS    hi: paper 0.043  data 0.04299
+PASS  E24 svm_rbf|pca8 gain cap 0.25: paper -0.14  data -0.14000
+PASS    lo: paper -0.3  data -0.29992
+PASS    hi: paper 0.02  data 0.01992
+PASS  E24 QSVM-F words in-family cap 0.25: paper 0.88  data 0.8822
+PASS    LOSO: paper 0.61  data 0.6133
+PASS  E24 every per-source gain interval at cap 0.25 includes 0 
+PASS  E24 widest per-source half-width at cap 0.25 (up to 0.46 -> 'about 0.4'): paper 0.46  data 0.4602
+PASS  E24 clean balanced accuracy qsvm_fidelity|pca8: paper 0.963  data 0.96328
+PASS  E24 clean balanced accuracy qsvm_projected|pca8: paper 0.959  data 0.95880
+PASS  E24 clean balanced accuracy svm_rbf|pca8: paper 0.962  data 0.96249
+PASS  E24 clean balanced accuracy rf|raw: paper 0.974  data 0.97443
+PASS  E24 padded FPR LOSO kernels (0.05-0.07): paper 0.05-0.07  data 0.0544-0.0678
+PASS  E24 padded FPR in-family kernels (0.05-0.06): paper 0.05-0.06  data 0.0528-0.0617
+PASS  E24 padded FPR undefended kernels (0.02-0.04): paper 0.02-0.04  data 0.0233-0.0350
+PASS  E25 qsvm_fidelity|pca8 minus SVM-RBF 8-D, octaves: paper 0.069  data 0.06914
+PASS    wider half-width: paper 0.091  data 0.09062
+PASS  E25 qsvm_fidelity|pca8: verdict 'indistinguishable' (interval contains 0, half-width <= 0.25) 
+PASS  E25 qsvm_projected|pca8 minus SVM-RBF 8-D, octaves: paper 0.001  data 0.00052
+PASS    wider half-width: paper 0.137  data 0.13709
+PASS  E25 qsvm_projected|pca8: verdict 'indistinguishable' (interval contains 0, half-width <= 0.25) 
+PASS  E25 evaded at the lowest cap, kernels and SVM-RBF 8-D (0.68-0.74): paper 0.68-0.74  data 0.6780-0.7418
+PASS  E25 mean smallest cap RF 549-D (0.32): paper 0.32  data 0.3170
+PASS  E25 mean smallest cap LR 8-D (0.19): paper 0.19  data 0.1868
+PASS  Discussion: features in total (549): paper 549  data 549
+PASS  Discussion: byte-histogram and byte-entropy features (512): paper 512  data 512
+PASS  E26 overlay_random: files (2,138): paper 2138  data 2138
+PASS  E26 overlay_random: identical (2,138): paper 2138  data 2138
+PASS  E26 overlay_random: largest change (0): paper 0.0  data 0.00000
+PASS  E26 overlay_benign_bytes: files (2,138): paper 2138  data 2138
+PASS  E26 overlay_benign_bytes: identical (2,138): paper 2138  data 2138
+PASS  E26 overlay_benign_bytes: largest change (0): paper 0.0  data 0.00000
+PASS  E26 overlay_benign_strings: files (2,138): paper 2138  data 2138
+PASS  E26 overlay_benign_strings: identical (2,138): paper 2138  data 2138
+PASS  E26 overlay_benign_strings: largest change (0): paper 0.0  data 0.00000
+PASS  E26 adaptive_genome: files (2,138): paper 2138  data 2138
+PASS  E26 adaptive_genome: identical (2,138): paper 2138  data 2138
+PASS  E26 adaptive_genome: largest change (0): paper 0.0  data 0.00000
+PASS  E26 section_inject: files (2,083): paper 2083  data 2083
+PASS    largest change (0.015): paper 0.015  data 0.01483
+PASS    median features changed (11): paper 11  data 11
+PASS    most features changed (41): paper 41  data 41
+PASS  E26 candidate malware files in 4 KiB-4 MB (2,210): paper 2210  data 2210
+PASS    excluded: program-header range reaches the end of the file (72): paper 72  data 72
+PASS    applicable (2,138): paper 2138  data 2138
+PASS  E26 bytes outside the image, benign (0.29): paper 0.29  data 0.2920
+PASS    malware (0.17): paper 0.17  data 0.1694
+PASS    share of files with bytes outside (98%): paper 0.98  data 0.9828
+PASS  E26 clean balanced accuracy change, image minus whole file (-0.003 to +0.004): paper -0.003-0.004  data -0.00347-0.00418
+PASS  E26 models with a decrease of 0.01 or more (0 of 8): paper 0  data 0
+PASS  E26 control: no section-based features minus whole file (-0.001 to +0.002): paper -0.001-0.002  data -0.00133-0.00189
+PASS  E26 QSVM-F change (-0.003): paper -0.003  data -0.00347
+PASS    half-width (0.003): paper 0.003  data 0.00282
+PASS  E26 only QSVM-F has an interval that excludes zero 
+PASS  E26 features, image and control (531): paper 531  data 531
+PASS    whole file (549): paper 549  data 549
+PASS  E27 GBDT clean bal_acc full/raw (0.978): paper 0.978  data 0.97818
+PASS  E27 GBDT clean bal_acc full/pca8 (0.963): paper 0.963  data 0.96320
+PASS  E27 GBDT clean bal_acc dyn/raw (0.871): paper 0.871  data 0.87063
+PASS  E27 GBDT clean bal_acc dyn/pca8 (0.884): paper 0.884  data 0.88439
+PASS  E27 GBDT mean ASR full/raw, all budgets (0.221): paper 0.221  data 0.22129
+PASS  E27 GBDT mean ASR full/pca8, all budgets (0.362): paper 0.362  data 0.36150
+PASS  E27 GBDT ASR full/raw at budget 0.5 (0.235): paper 0.235  data 0.23542
+PASS  E27 GBDT ASR full/pca8 at budget 0.5 (0.404): paper 0.404  data 0.40395
+PASS  E26-B (model,seed) pairs scored (16,600): paper 16600  data 16600
+PASS  E26-B clean-detected malware scored (15,999): paper 15999  data 15999
+PASS  E26-B total flips to benign (1): paper 1  data 1
+PASS    flip count in file-level table (1): paper 1  data 1
+PASS    the one flip is QSVM-projected, split 7 
+PASS    its max feature change is at most 1.3e-05 
+PASS  E28 SVM-RBF(8-D) mean smallest cap (0.065): paper 0.065  data 0.06480
+PASS  E28 QSVM-F mean smallest cap (0.067): paper 0.067  data 0.06650
+PASS  E28 QSVM-P mean smallest cap (0.064): paper 0.064  data 0.06410
+PASS  E28 LR(8-D) mean smallest cap (0.186): paper 0.186  data 0.18600
+PASS  E28 RF(549-D) mean smallest cap (0.316): paper 0.316  data 0.31640
+PASS  E28 QSVM-F - SVM-RBF(8-D) (+0.050): paper 0.05  data 0.05020
+PASS    indistinguishable 
+PASS  E28 QSVM-P - SVM-RBF(8-D) (+0.010): paper 0.01  data 0.00970
+PASS    indistinguishable 
+
+0 FAIL

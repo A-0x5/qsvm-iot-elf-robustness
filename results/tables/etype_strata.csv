@@ -1,0 +1,8 @@
+etype,,DYN,DYN,EXEC,EXEC
+metric,,TNR,TPR,TNR,TPR
+model,space,,,,
+logreg,raw,0.976,0.795,0.757,0.994
+qsvm_fidelity,pca8,0.973,0.785,0.857,0.981
+qsvm_projected,pca8,0.97,0.779,0.786,0.982
+rf,raw,0.986,0.703,0.9,0.983
+svm_rbf,pca8,0.968,0.795,0.786,0.984

@@ -1,0 +1,22 @@
+canon - whole    decrease >= 0.01 in 0/8 models; < 0.01 in 8/8 -> R2 verdict: little cost; mean change +0.0004 (range -0.0035 .. +0.0042)
+canon - nosec    decrease >= 0.01 in 0/8 models; < 0.01 in 8/8 -> R2 verdict: little cost; mean change +0.0001 (range -0.0041 .. +0.0055)
+nosec - whole    decrease >= 0.01 in 0/8 models; < 0.01 in 8/8 -> R2 verdict: little cost; mean change +0.0003 (range -0.0013 .. +0.0019)
+         model space  balanced_accuracy_diff_mean  balanced_accuracy_diff_ci95  recall_tpr_diff_mean  roc_auc_diff_mean
+        logreg   raw                       0.0000                       0.0029                0.0022            -0.0015
+       svm_rbf   raw                       0.0032                       0.0052                0.0099            -0.0000
+            rf   raw                       0.0014                       0.0020                0.0018             0.0002
+        logreg  pca8                       0.0042                       0.0061               -0.0090             0.0012
+       svm_rbf  pca8                      -0.0032                       0.0082               -0.0099             0.0015
+            rf  pca8                       0.0026                       0.0040                0.0018             0.0004
+ qsvm_fidelity  pca8                      -0.0035                       0.0028               -0.0000            -0.0004
+qsvm_projected  pca8                      -0.0018                       0.0066                0.0009             0.0005
+               variant  files  identical  changed  max_abs_change  median_features_changed  max_features_changed
+       adaptive_genome   2138       2138        0        0.000000                      0.0                     0
+  overlay_benign_bytes   2138       2138        0        0.000000                      0.0                     0
+overlay_benign_strings   2138       2138        0        0.000000                      0.0                     0
+        overlay_random   2138       2138        0        0.000000                      0.0                     0
+        section_inject   2083          2     2081        0.014832                     11.0                    41
+  group    n   median     mean  share_with_bytes_outside
+    all 5395 0.835163 0.758658                  0.982762
+ benign 3167 0.844392 0.708040                  0.999368
+malware 2228 0.804789 0.830608                  0.959156

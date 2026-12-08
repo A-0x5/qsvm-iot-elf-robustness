@@ -1,0 +1,3 @@
+setting,seed,n_train,n_test,space,model,accuracy,balanced_accuracy,precision,recall_tpr,f1,mcc,roc_auc,pr_auc,best_params,cv_bal_acc,k_offdiag_mean,k_offdiag_var,kernel_target_alignment,fit_seconds,n_features,variant
+full,7,4316,1079,pca8,qsvm_fidelity,0.960148,0.960729,0.940789,0.964045,0.952275,0.918277,0.986740,0.985459,"{""bandwidth"": 0.2, ""C"": 100, ""gamma_mult"": null, ""gamma"": null}",0.966385,0.191547,0.076716,0.332163,60.000000,531,canon
+full,7,4316,1079,pca8,qsvm_projected,0.963855,0.963549,0.951111,0.961798,0.956425,0.925590,0.984355,0.984218,"{""bandwidth"": 0.2, ""C"": 10, ""gamma_mult"": 16, ""gamma"": 10.433388}",0.966197,0.038828,0.019485,0.227130,61.100000,531,canon

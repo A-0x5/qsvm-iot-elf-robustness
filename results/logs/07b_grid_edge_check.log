@@ -1,0 +1,16 @@
+QSVM dyn  fidelity  seed=123  best=0.9237 interior=0.9209 gap=0.0028 (fold std 0.0207)
+QSVM dyn  fidelity  seed=999  best=0.9240 interior=0.9224 gap=0.0016 (fold std 0.0045)
+QSVM dyn  projected seed=42   best=0.9292 interior=0.9284 gap=0.0008 (fold std 0.0053)
+QSVM full projected seed=7    best=0.9658 interior=0.9654 gap=0.0004 (fold std 0.0042)
+QSVM full projected seed=42   best=0.9659 interior=0.9638 gap=0.0021 (fold std 0.0044)
+QSVM full projected seed=123  best=0.9669 interior=0.9652 gap=0.0017 (fold std 0.0030)
+SVM-RBF full seed=42   v2 cv=0.9647  extended cv=0.9652  gain=+0.0004  {'clf__C': 10, 'clf__gamma': 3}
+SVM-RBF full seed=123  v2 cv=0.9653  extended cv=0.9685  gain=+0.0032  {'clf__C': 10, 'clf__gamma': 3}
+SVM-RBF full seed=2025 v2 cv=0.9603  extended cv=0.9628  gain=+0.0025  {'clf__C': 10, 'clf__gamma': 3}
+SVM-RBF full seed=7    v2 cv=0.9671  extended cv=0.9671  gain=+0.0000  {'clf__C': 10000, 'clf__gamma': 0.1}
+SVM-RBF full seed=999  v2 cv=0.9617  extended cv=0.9638  gain=+0.0021  {'clf__C': 10, 'clf__gamma': 10}
+SVM-RBF dyn  seed=42   v2 cv=0.9274  extended cv=0.9298  gain=+0.0024  {'clf__C': 1, 'clf__gamma': 10}
+SVM-RBF dyn  seed=123  v2 cv=0.9228  extended cv=0.9228  gain=+0.0000  {'clf__C': 1000, 'clf__gamma': 0.1}
+SVM-RBF dyn  seed=2025 v2 cv=0.9185  extended cv=0.9185  gain=+0.0000  {'clf__C': 10000, 'clf__gamma': 0.1}
+SVM-RBF dyn  seed=7    v2 cv=0.9221  extended cv=0.9221  gain=+0.0000  {'clf__C': 10, 'clf__gamma': 'scale'}
+SVM-RBF dyn  seed=999  v2 cv=0.9226  extended cv=0.9270  gain=+0.0044  {'clf__C': 10, 'clf__gamma': 3}

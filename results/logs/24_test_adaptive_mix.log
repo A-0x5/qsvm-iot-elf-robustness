@@ -1,0 +1,3 @@
+in-family genomes: render_mix == render (40 genomes)
+mixed genomes: 325 (file, genome) pairs, max relative difference fast vs real extractor = 2.52e-16
+OK

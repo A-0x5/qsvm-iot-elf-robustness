@@ -1,0 +1,18 @@
+seed 42: train 4316 test 1079 (21s)
+seed 123: train 4316 test 1079 (9s)
+seed 2025: train 4316 test 1079 (10s)
+seed 7: train 4316 test 1079 (10s)
+seed 999: train 4316 test 1079 (11s)
+            model exclude  balanced_accuracy  balanced_accuracy_ci95  recall_tpr  recall_tpr_ci95     fpr  fpr_ci95  roc_auc  roc_auc_ci95
+0          logreg    none             0.9286                  0.0047      0.9560           0.0098  0.0987    0.0011   0.9744        0.0059
+1   qsvm_fidelity    none             0.9671                  0.0036      0.9636           0.0156  0.0293    0.0126   0.9880        0.0034
+2  qsvm_projected    none             0.9651                  0.0039      0.9640           0.0122  0.0338    0.0094   0.9872        0.0042
+3              rf    none             0.9619                  0.0098      0.9551           0.0150  0.0312    0.0102   0.9939        0.0019
+4         svm_rbf    none             0.9658                  0.0070      0.9672           0.0092  0.0356    0.0121   0.9876        0.0049
+budget_cap       0.05   0.10   0.25   0.50
+model                                     
+logreg          0.004  0.008  0.034  0.274
+qsvm_fidelity   0.089  0.401  0.764  0.951
+qsvm_projected  0.128  0.373  0.700  0.947
+rf              0.038  0.174  0.500  0.756
+svm_rbf         0.057  0.335  0.769  0.965

@@ -1,0 +1,19 @@
+variant whole: 5395 files, 549 features
+[42 raw  logreg ] bal_acc=0.9683 auc=0.9954 (2.6s)
+[42 raw  svm_rbf] bal_acc=0.9674 auc=0.9956 (182.4s)
+[42 raw  rf     ] bal_acc=0.9728 auc=0.9961 (39.5s)
+[42 pca8 logreg ] bal_acc=0.9309 auc=0.9770 (1.5s)
+[42 pca8 svm_rbf] bal_acc=0.9686 auc=0.9861 (20.6s)
+[42 pca8 rf     ] bal_acc=0.9574 auc=0.9939 (6.4s)
+[full seed=42 fidelity ] bal_acc=0.9658 auc=0.9907 best={"bandwidth": 0.5, "C": 10, "gamma_mult": null, "gamma": null} (59.1s)
+[full seed=42 projected] bal_acc=0.9668 auc=0.9892 best={"bandwidth": 0.02, "C": 10, "gamma_mult": 16, "gamma": 610.593643} (60.2s)
+  check logreg         raw   stored 0.968281 now 0.968281 |diff| 4.20e-07
+  check svm_rbf        raw   stored 0.967394 now 0.967394 |diff| 4.64e-07
+  check rf             raw   stored 0.972796 now 0.972796 |diff| 2.29e-07
+  check logreg         pca8  stored 0.930879 now 0.930879 |diff| 3.82e-07
+  check svm_rbf        pca8  stored 0.968616 now 0.968616 |diff| 4.68e-07
+  check rf             pca8  stored 0.957380 now 0.957380 |diff| 4.23e-07
+  check qsvm_fidelity  pca8  stored 0.965817 now 0.965817 |diff| 0.00e+00
+  check qsvm_projected pca8  stored 0.966822 now 0.966822 |diff| 0.00e+00
+HARNESS CHECK seed 42: largest |diff| = 4.68e-07  ->  PASS
+seed 42 done in 313s

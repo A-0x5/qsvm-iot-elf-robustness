@@ -1,0 +1,4 @@
+samples=5395 features=531 NaN cells=0 (132s)
+image share of the file: median 0.835 mean 0.759; benign 0.708 malware 0.831; files with bytes outside the image 0.983
+validation: 93 files with image == file; shared byte/entropy features differ in 0 cells of 47802
+validation: str_* differ in 0 cells of 1488

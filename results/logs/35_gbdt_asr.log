@@ -1,0 +1,26 @@
+[full raw 42] refit ok (14s), test malware=445
+[full raw 123] refit ok (14s), test malware=445
+[full raw 2025] refit ok (9s), test malware=445
+[full raw 7] refit ok (10s), test malware=445
+[full raw 999] refit ok (8s), test malware=445
+[full pca8 42] refit ok (0s), test malware=445
+[full pca8 123] refit ok (1s), test malware=445
+[full pca8 2025] refit ok (1s), test malware=445
+[full pca8 7] refit ok (1s), test malware=445
+[full pca8 999] refit ok (1s), test malware=445
+[dyn raw 42] refit ok (8s), test malware=39
+[dyn raw 123] refit ok (7s), test malware=39
+[dyn raw 2025] refit ok (5s), test malware=39
+[dyn raw 7] refit ok (5s), test malware=39
+[dyn raw 999] refit ok (7s), test malware=39
+[dyn pca8 42] refit ok (0s), test malware=39
+[dyn pca8 123] refit ok (0s), test malware=39
+[dyn pca8 2025] refit ok (0s), test malware=39
+[dyn pca8 7] refit ok (0s), test malware=39
+[dyn pca8 999] refit ok (0s), test malware=39
+setting  space
+dyn      pca8     0.5135
+         raw      0.4860
+full     pca8     0.3615
+         raw      0.2213
+Name: asr, dtype: float64

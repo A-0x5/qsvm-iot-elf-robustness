@@ -1,0 +1,1 @@
+sources ['zipf', 'hist', 'ramp', 'words']: fast == real extractor on 960 (file, genome, cap) triples (40 files): max relative difference 2.75e-16

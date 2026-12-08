@@ -1,0 +1,6 @@
+model,exclude,balanced_accuracy,balanced_accuracy_ci95,recall_tpr,recall_tpr_ci95,fpr,fpr_ci95,roc_auc,roc_auc_ci95
+logreg,none,0.9286,0.0047,0.9560,0.0098,0.0987,0.0011,0.9744,0.0059
+qsvm_fidelity,none,0.9671,0.0036,0.9636,0.0156,0.0293,0.0126,0.9880,0.0034
+qsvm_projected,none,0.9651,0.0039,0.9640,0.0122,0.0338,0.0094,0.9872,0.0042
+rf,none,0.9619,0.0098,0.9551,0.0150,0.0312,0.0102,0.9939,0.0019
+svm_rbf,none,0.9658,0.0070,0.9672,0.0092,0.0356,0.0121,0.9876,0.0049

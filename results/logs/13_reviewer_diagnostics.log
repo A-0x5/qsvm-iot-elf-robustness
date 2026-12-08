@@ -1,0 +1,51 @@
+A. threshold-free clean metrics (mean over 5 seeds)
+setting           model  auroc_mean  auprc_mean  tpr_fpr1_mean  tpr_fpr5_mean  auroc_ci95  auprc_ci95  tpr_fpr1_ci95  tpr_fpr5_ci95
+   full        LR (8-D)       0.974       0.954          0.535          0.904       0.006       0.017          0.105          0.011
+   full        RF (8-D)       0.994       0.992          0.910          0.968       0.002       0.002          0.015          0.015
+   full   SVM-RBF (8-D)       0.988       0.986          0.879          0.975       0.005       0.007          0.049          0.011
+   full    QSVM-F (8-D)       0.988       0.985          0.858          0.976       0.003       0.005          0.054          0.007
+   full    QSVM-P (8-D)       0.987       0.980          0.882          0.972       0.004       0.012          0.038          0.007
+   full      LR (549-D)       0.997       0.995          0.944          0.988       0.001       0.001          0.016          0.008
+   full      RF (549-D)       0.997       0.996          0.944          0.987       0.001       0.001          0.015          0.007
+   full SVM-RBF (549-D)       0.996       0.995          0.936          0.989       0.002       0.002          0.024          0.008
+    dyn        LR (8-D)       0.926       0.393          0.092          0.621       0.010       0.080          0.114          0.057
+    dyn        RF (8-D)       0.978       0.817          0.641          0.892       0.007       0.032          0.171          0.042
+    dyn   SVM-RBF (8-D)       0.958       0.579          0.262          0.836       0.016       0.194          0.329          0.073
+    dyn    QSVM-F (8-D)       0.953       0.486          0.149          0.790       0.006       0.146          0.255          0.073
+    dyn    QSVM-P (8-D)       0.956       0.611          0.328          0.862       0.010       0.172          0.349          0.100
+    dyn      LR (549-D)       0.974       0.751          0.590          0.903       0.013       0.065          0.148          0.061
+    dyn      RF (549-D)       0.987       0.852          0.738          0.928       0.002       0.023          0.082          0.027
+    dyn SVM-RBF (549-D)       0.976       0.771          0.549          0.882       0.013       0.044          0.080          0.062
+
+B. nearest-train-neighbour similarity (standardised 549-D, cosine) and 1-NN balanced accuracy (mean over seeds)
+setting  nn1_bal_acc  sim_q10_mal  sim_med_mal  sim_q10_ben  sim_med_ben  share_mal_sim_ge_099  share_ben_sim_ge_099  share_mal_sim_ge_0999  share_ben_sim_ge_0999  nn1_bal_acc_ci95
+    dyn       0.8371       0.7840       0.9990       0.6184       0.9139                0.7385                0.2539                 0.5538                 0.1016            0.0420
+   full       0.9666       0.9229       0.9938       0.6639       0.9229                0.5946                0.2508                 0.3829                 0.0946            0.0044
+
+C. single-attribute baselines (depth-3 tree, balanced accuracy, mean over seeds)
+setting    attribute  bal_acc_mean  bal_acc_ci95
+    dyn file_entropy         0.773         0.058
+    dyn    file_size         0.784         0.052
+   full file_entropy         0.873         0.009
+   full    file_size         0.632         0.039
+
+B2. clean accuracy of the 8-D models by nearest-neighbour similarity tercile (pooled over seeds)
+setting         model            tercile    n  sim_lo  sim_hi  bal_acc  n_mal   acc
+   full SVM-RBF (8-D) T1 (least similar) 1799   0.325   0.920    0.852    216 0.939
+   full SVM-RBF (8-D)                 T2 1798   0.920   0.993    0.983    871 0.983
+   full SVM-RBF (8-D)  T3 (most similar) 1798   0.993   1.000    0.967   1138 0.974
+   full  QSVM-F (8-D) T1 (least similar) 1799   0.325   0.920    0.842    216 0.941
+   full  QSVM-F (8-D)                 T2 1798   0.920   0.993    0.987    871 0.987
+   full  QSVM-F (8-D)  T3 (most similar) 1798   0.993   1.000    0.969   1138 0.976
+   full  QSVM-P (8-D) T1 (least similar) 1799   0.325   0.920    0.840    216 0.941
+   full  QSVM-P (8-D)                 T2 1798   0.920   0.993    0.984    871 0.983
+   full  QSVM-P (8-D)  T3 (most similar) 1798   0.993   1.000    0.965   1138 0.972
+    dyn SVM-RBF (8-D) T1 (least similar) 1098   0.375   0.808    0.678     26 0.921
+    dyn SVM-RBF (8-D)                 T2 1098   0.808   0.983    0.743     17 0.951
+    dyn SVM-RBF (8-D)  T3 (most similar) 1099   0.983   1.000    0.955    152 0.923
+    dyn  QSVM-F (8-D) T1 (least similar) 1098   0.375   0.808    0.673     26 0.912
+    dyn  QSVM-F (8-D)                 T2 1098   0.808   0.983    0.767     17 0.941
+    dyn  QSVM-F (8-D)  T3 (most similar) 1099   0.983   1.000    0.951    152 0.920
+    dyn  QSVM-P (8-D) T1 (least similar) 1098   0.375   0.808    0.663     26 0.929
+    dyn  QSVM-P (8-D)                 T2 1098   0.808   0.983    0.714     17 0.951
+    dyn  QSVM-P (8-D)  T3 (most similar) 1099   0.983   1.000    0.958    152 0.927

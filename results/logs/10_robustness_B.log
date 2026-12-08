@@ -1,0 +1,70 @@
+[full seed=7] train=4316 test=1079 test malware=445 adversarial rows=10218
+   logreg         raw   clean reproduces stored metrics (bal_acc=0.9760)  adv: 1548/10218 variants classified benign  (0s)
+   logreg         pca8  clean reproduces stored metrics (bal_acc=0.9301)  adv: 2003/10218 variants classified benign  (0s)
+   svm_rbf        raw   clean reproduces stored metrics (bal_acc=0.9705)  adv: 2734/10218 variants classified benign  (5s)
+   svm_rbf        pca8  clean reproduces stored metrics (bal_acc=0.9582)  adv: 4214/10218 variants classified benign  (1s)
+   rf             raw   clean reproduces stored metrics (bal_acc=0.9682)  adv: 3476/10218 variants classified benign  (15s)
+   rf             pca8  clean reproduces stored metrics (bal_acc=0.9530)  adv: 4079/10218 variants classified benign  (2s)
+   qsvm_fidelity  pca8  clean reproduces stored metrics (bal_acc=0.9639)  adv: 4847/10218 variants classified benign  (28s)
+   qsvm_projected pca8  clean reproduces stored metrics (bal_acc=0.9612)  adv: 3665/10218 variants classified benign  (28s)
+[full seed=7] done in 80s
+[full seed=999] train=4316 test=1079 test malware=445 adversarial rows=10452
+   logreg         raw   clean reproduces stored metrics (bal_acc=0.9729)  adv: 1498/10452 variants classified benign  (0s)
+   logreg         pca8  clean reproduces stored metrics (bal_acc=0.9323)  adv: 2015/10452 variants classified benign  (0s)
+   svm_rbf        raw   clean reproduces stored metrics (bal_acc=0.9777)  adv: 3013/10452 variants classified benign  (5s)
+   svm_rbf        pca8  clean reproduces stored metrics (bal_acc=0.9714)  adv: 5588/10452 variants classified benign  (1s)
+   rf             raw   clean reproduces stored metrics (bal_acc=0.9754)  adv: 3453/10452 variants classified benign  (15s)
+   rf             pca8  clean reproduces stored metrics (bal_acc=0.9707)  adv: 4371/10452 variants classified benign  (2s)
+   qsvm_fidelity  pca8  clean reproduces stored metrics (bal_acc=0.9708)  adv: 4766/10452 variants classified benign  (29s)
+   qsvm_projected pca8  clean reproduces stored metrics (bal_acc=0.9686)  adv: 4421/10452 variants classified benign  (29s)
+[full seed=999] done in 83s
+[dyn seed=42] train=2635 test=659 test malware=39 adversarial rows=888
+   logreg         raw   clean reproduces stored metrics (bal_acc=0.9221)  adv: 224/888 variants classified benign  (0s)
+   logreg         pca8  clean reproduces stored metrics (bal_acc=0.8353)  adv: 249/888 variants classified benign  (0s)
+   svm_rbf        raw   clean reproduces stored metrics (bal_acc=0.8813)  adv: 390/888 variants classified benign  (1s)
+   svm_rbf        pca8  clean reproduces stored metrics (bal_acc=0.8941)  adv: 523/888 variants classified benign  (0s)
+   rf             raw   clean reproduces stored metrics (bal_acc=0.8053)  adv: 655/888 variants classified benign  (5s)
+   rf             pca8  clean reproduces stored metrics (bal_acc=0.8181)  adv: 693/888 variants classified benign  (1s)
+   qsvm_fidelity  pca8  clean reproduces stored metrics (bal_acc=0.8997)  adv: 499/888 variants classified benign  (10s)
+   qsvm_projected pca8  clean reproduces stored metrics (bal_acc=0.8844)  adv: 460/888 variants classified benign  (10s)
+[dyn seed=42] done in 27s
+[dyn seed=123] train=2635 test=659 test malware=39 adversarial rows=924
+   logreg         raw   clean reproduces stored metrics (bal_acc=0.9117)  adv: 215/924 variants classified benign  (0s)
+   logreg         pca8  clean reproduces stored metrics (bal_acc=0.8273)  adv: 240/924 variants classified benign  (0s)
+   svm_rbf        raw   clean reproduces stored metrics (bal_acc=0.8829)  adv: 428/924 variants classified benign  (1s)
+   svm_rbf        pca8  clean reproduces stored metrics (bal_acc=0.9180)  adv: 426/924 variants classified benign  (0s)
+   rf             raw   clean reproduces stored metrics (bal_acc=0.8926)  adv: 601/924 variants classified benign  (4s)
+   rf             pca8  clean reproduces stored metrics (bal_acc=0.8798)  adv: 699/924 variants classified benign  (1s)
+   qsvm_fidelity  pca8  clean reproduces stored metrics (bal_acc=0.8981)  adv: 558/924 variants classified benign  (8s)
+   qsvm_projected pca8  clean reproduces stored metrics (bal_acc=0.8836)  adv: 484/924 variants classified benign  (8s)
+[dyn seed=123] done in 22s
+[dyn seed=2025] train=2635 test=659 test malware=39 adversarial rows=906
+   logreg         raw   clean reproduces stored metrics (bal_acc=0.9173)  adv: 377/906 variants classified benign  (0s)
+   logreg         pca8  clean reproduces stored metrics (bal_acc=0.8321)  adv: 232/906 variants classified benign  (0s)
+   svm_rbf        raw   clean reproduces stored metrics (bal_acc=0.8581)  adv: 449/906 variants classified benign  (1s)
+   svm_rbf        pca8  clean reproduces stored metrics (bal_acc=0.8668)  adv: 393/906 variants classified benign  (0s)
+   rf             raw   clean reproduces stored metrics (bal_acc=0.7900)  adv: 705/906 variants classified benign  (5s)
+   rf             pca8  clean reproduces stored metrics (bal_acc=0.7780)  adv: 756/906 variants classified benign  (1s)
+   qsvm_fidelity  pca8  clean reproduces stored metrics (bal_acc=0.8668)  adv: 442/906 variants classified benign  (8s)
+   qsvm_projected pca8  clean reproduces stored metrics (bal_acc=0.8732)  adv: 416/906 variants classified benign  (8s)
+[dyn seed=2025] done in 23s
+[dyn seed=7] train=2635 test=659 test malware=39 adversarial rows=870
+   logreg         raw   clean reproduces stored metrics (bal_acc=0.8995)  adv: 236/870 variants classified benign  (0s)
+   logreg         pca8  clean reproduces stored metrics (bal_acc=0.8297)  adv: 243/870 variants classified benign  (0s)
+   svm_rbf        raw   clean reproduces stored metrics (bal_acc=0.9261)  adv: 331/870 variants classified benign  (1s)
+   svm_rbf        pca8  clean reproduces stored metrics (bal_acc=0.9348)  adv: 325/870 variants classified benign  (0s)
+   rf             raw   clean reproduces stored metrics (bal_acc=0.8942)  adv: 608/870 variants classified benign  (4s)
+   rf             pca8  clean reproduces stored metrics (bal_acc=0.8029)  adv: 671/870 variants classified benign  (1s)
+   qsvm_fidelity  pca8  clean reproduces stored metrics (bal_acc=0.9179)  adv: 334/870 variants classified benign  (9s)
+   qsvm_projected pca8  clean reproduces stored metrics (bal_acc=0.9397)  adv: 382/870 variants classified benign  (8s)
+[dyn seed=7] done in 23s
+[dyn seed=999] train=2635 test=659 test malware=39 adversarial rows=876
+   logreg         raw   clean reproduces stored metrics (bal_acc=0.9502)  adv: 257/876 variants classified benign  (0s)
+   logreg         pca8  clean reproduces stored metrics (bal_acc=0.8449)  adv: 212/876 variants classified benign  (0s)
+   svm_rbf        raw   clean reproduces stored metrics (bal_acc=0.9190)  adv: 368/876 variants classified benign  (1s)
+   svm_rbf        pca8  clean reproduces stored metrics (bal_acc=0.9278)  adv: 421/876 variants classified benign  (0s)
+   rf             raw   clean reproduces stored metrics (bal_acc=0.8277)  adv: 588/876 variants classified benign  (3s)
+   rf             pca8  clean reproduces stored metrics (bal_acc=0.8397)  adv: 691/876 variants classified benign  (1s)
+   qsvm_fidelity  pca8  clean reproduces stored metrics (bal_acc=0.9396)  adv: 418/876 variants classified benign  (7s)
+   qsvm_projected pca8  clean reproduces stored metrics (bal_acc=0.9477)  adv: 462/876 variants classified benign  (8s)
+[dyn seed=999] done in 20s

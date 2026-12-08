@@ -1,0 +1,72 @@
+A) cleaned manifest: class x file-name pattern x ELF type
+     cls           group e_type    n
+ benign        bare_md5    DYN 2451
+ benign        bare_md5   EXEC   39
+ benign virusshare_name    DYN  647
+ benign virusshare_name   EXEC   30
+malware        bare_md5    DYN    1
+malware        bare_md5   EXEC 1524
+malware      other_name   EXEC   36
+malware virusshare_name    DYN  195
+malware virusshare_name   EXEC  472
+
+B) clean error rate by file-name group (mean over seeds; FPR for benign, TPR for malware)
+metric                           FPR                      TPR                
+group                       bare_md5 virusshare_name bare_md5 virusshare_name
+setting mid                                                                  
+dyn     logreg|pca8            0.027           0.533    1.000           0.798
+        logreg|raw             0.002           0.265    0.500           0.902
+        qsvm_fidelity|pca8     0.008           0.319    0.000           0.891
+        qsvm_projected|pca8    0.005           0.273    0.000           0.881
+        rf|pca8                0.000           0.043    0.000           0.663
+        rf|raw                 0.000           0.041    0.000           0.699
+        svm_rbf|pca8           0.006           0.291    0.000           0.891
+        svm_rbf|raw            0.000           0.161    0.000           0.829
+full    logreg|pca8            0.026           0.368    0.996           0.864
+        logreg|raw             0.008           0.108    1.000           0.923
+        qsvm_fidelity|pca8     0.006           0.115    0.994           0.895
+        qsvm_projected|pca8    0.010           0.121    0.997           0.890
+        rf|pca8                0.005           0.107    0.994           0.855
+        rf|raw                 0.002           0.063    0.999           0.867
+        svm_rbf|pca8           0.008           0.135    0.998           0.897
+        svm_rbf|raw            0.003           0.086    0.995           0.899
+
+C) evasion rate of detected malware by file-name group, budget 1.0 (mean over seeds)
+group                                       bare_md5  virusshare_name
+attack                 mid                                           
+overlay_benign_bytes   logreg|pca8             0.776            0.807
+                       qsvm_fidelity|pca8      0.883            0.889
+                       qsvm_projected|pca8     0.730            0.742
+                       rf|pca8                 0.897            0.809
+                       svm_rbf|pca8            0.814            0.789
+overlay_benign_strings logreg|pca8             0.000            0.000
+                       qsvm_fidelity|pca8      0.968            0.985
+                       qsvm_projected|pca8     0.958            0.979
+                       rf|pca8                 0.912            0.812
+                       svm_rbf|pca8            0.985            0.990
+overlay_random         logreg|pca8             0.002            0.000
+                       qsvm_fidelity|pca8      0.448            0.354
+                       qsvm_projected|pca8     0.108            0.137
+                       rf|pca8                 0.231            0.156
+                       svm_rbf|pca8            0.354            0.502
+section_inject         logreg|pca8             0.810            0.827
+                       qsvm_fidelity|pca8      0.903            0.894
+                       qsvm_projected|pca8     0.714            0.698
+                       rf|pca8                 0.905            0.818
+                       svm_rbf|pca8            0.829            0.791
+
+E) provenance-matched evaluation (VirusShare-named files only): balanced accuracy, mean over seeds
+setting                dyn   full
+mid                              
+logreg|pca8          0.632  0.748
+logreg|raw           0.818  0.908
+qsvm_fidelity|pca8   0.786  0.890
+qsvm_projected|pca8  0.804  0.885
+rf|pca8              0.810  0.874
+rf|raw               0.829  0.902
+svm_rbf|pca8         0.800  0.881
+svm_rbf|raw          0.834  0.907
+   (n per test split, mean:  {'dyn': {'n_malware_mean': 39.0, 'n_benign_mean': 129.0}, 'full': {'n_malware_mean': 136.0, 'n_benign_mean': 135.0}} )
+
+wrote paper/tables/tab_provenance.tex
+wrote paper/tables/tab_provenance_matched.tex
